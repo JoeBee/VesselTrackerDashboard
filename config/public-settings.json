@@ -1,0 +1,26 @@
+{
+  "timeZone": "America/New_York",
+  "maxSnapshotsToKeep": 2,
+  "scheduleCron": "17 * * * *",
+  "scheduleLabel": "Every 1 hour (Every day)",
+  "scheduleEnabled": true,
+  "schedule": {
+    "enabled": true,
+    "mode": "interval",
+    "intervalMinutes": 60,
+    "dailyTimes": [
+      "08:00"
+    ],
+    "daysOfWeek": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "timeZone": "America/New_York"
+  },
+  "updatedAt": "2026-12-12T07:44:31.062Z"
+}

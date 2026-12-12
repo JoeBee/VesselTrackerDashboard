@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vessel Tracker Auto Dashboard</title>
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAARhSURBVFhHvZdtTBt1HMf7cq9sy3Et0MVXS8REFxITX5PoC32nOBGNLhgfNrOJRCeDTeFYx5oVJ2O6IQRbmdMSTFx8YcycQ7dAlkx0MZtBnnq9Xq/Xdh1teWrXbnzN/67X9loovSbjm/xe3Iv28/3/nu5/Ot0mopxCrX5YbNYPigwJ44DIGM8KcnwhMMb+dPQJjPGUwFAkenmGOpkOG89QPTxDWXmGPsY1012+unxGoZzsDr0jYDMMB+KGYRGGIRGGQRHGr0QYz/lhPOuH8Us/Ks74UdEvoKJPQMXnAqhTAqheHyi7D9RJHyptPlSe4FF5nEellQd9jAfNeEF3eUF3ci66i63KR+v0zmCd3hGYNnwdwMODe2H61AvTEU40H2Xrs3Qnu+MRR4DdFvhRjhiAqZ2L0IfSmdA7ggPbCu/gYDrsganN84t0+nJq/vg5EQNTy5jgEnD+vYLnRoJa4TAdYqHTDwXryoFHEw+Qq0RqHfVDAU1w00eSAaFVC5yk/ftbqxnwlYU4onHZzI+3VzXBzR8SA4MiowVOaj4bTklA1z8rUtpPTy5Jz95IShPc3OqWDWiBk4b7eSYuAYPL92G/GsMtMSk9T/H3NMHNH7ihkzacBjjp9sbRO5kS5OrdH8Ka4OYWYkBar6XDlVHbOxZGeFWu/VpyHe9fvKsZXnVQMaARroya6+aKZGCCTZQFrzqwAB15sZQCJ2m3X4tJNZfij2ztvZH76L0SleO3KHovR9EyFt4SXvUeMdAvMFvBLXafNOda9fwZf1F41X7FQBG4knYyahOehJRuJcgUEJE9MLkQz8Z8HBdvruDRNk9RePU+YqBPYLaCb7ZeXX/JPUCgpdY8F179zjx06cuEZjhpOJWBMuDVb89DJ99ktMNJt6sMlAGvfosYINeoTeDfTK1gce0Bun+NYtcJX8GouaaWZQPz8Q3hB8+H4I+kcG16bUN4zZvEgHSHK4S/MBLKdDMRmYLjlyKqOXf9mTWQC2/5LoRgTG5QRZ1j4QJ4TfOcbCAfvssuZDo8V97FlGrJqAzknHxyVn5X5CqRXMez3bwKXrOXGLDxTH7NX7mgPj2RO5xCoyOo6nbXjbSBubiq5s/YeEwL9zK/TaZ3SOfoHRW85g1ioIdnNmo46+Uoms6HMJh+1RJNcQk8YeUzDTeaayAN393hwfi/2fvC6OSSdPLPflpE7QG3Cm55nRiw8kw+fLNuV0SWzL5vQxifXpOeb7gT2O8MYvT6EmJr2ZvS+O1VPNbiLki7Are8Ngsd1c21F4MrNSe7PZrz58VE6n34Qqig4fLhlleJAStfvxVcqflTPTx6L0XgvSvfiPI1JyYxcjWGp9s9JcEtTbPQ6btYQynw/Dl/8hMODf1+NJz2o6HPj91tng3nvBh8Z+MspO8CutP7uxZ4KRuuFPjOPTOsZIDqYmvpI1x8W+Evz8Dy0nT288zcwTbR7Vx82+Av/teagSuiOtha+mPP9YcJt+yZEXNP/j/7t0yieTMlrgAAAABJRU5ErkJggg=="
+    />
+    <link rel="shortcut icon" href="./favicon.ico?v=4" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=4" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <meta name="theme-color" content="#0b1320" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <a href="./" class="brand-icon brand-home-link" title="Go to Vessel Tracker Auto Home" aria-label="Vessel Tracker Auto Home">⚓</a>
+          <div>
+            <h1><a href="./" class="brand-title-link">Vessel Tracker Auto</a></h1>
+            <p class="subtitle">AIS Data Monitor · New York Time · Automated Scheduler</p>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <button id="timerBadgeBtn" class="badge badge-muted badge-btn" title="Open Schedule &amp; Timer controls">
+            Timer: Loading...
+          </button>
+          <span id="modeBadge" class="badge badge-muted">Connecting...</span>
+          <button id="btnAdminUnlock" class="btn btn-secondary hidden" title="Log in to edit schedule, IMOs, and trigger API fetches">
+            Log In
+          </button>
+          <button id="btnRunFetch" class="btn btn-primary" title="Trigger a live API fetch now">
+            Fetch Now
+          </button>
+          <a id="btnOpenSheet" class="btn btn-secondary hidden" target="_blank" rel="noopener noreferrer">
+            Open Google Sheet ↗
+          </a>
+        </div>
+      </header>
+
+      <nav class="tabs" role="tablist">
+        <button class="tab active" data-tab="data" role="tab" aria-selected="true">Data &amp; Sheets</button>
+        <button class="tab" data-tab="history" role="tab" aria-selected="false">
+          History <span id="historyTabCount" class="tab-count">0</span>
+        </button>
+        <button class="tab" data-tab="schedule" role="tab" aria-selected="false">Schedule &amp; Timer</button>
+        <button class="tab" data-tab="parameters" role="tab" aria-selected="false">Request Parameters</button>
+        <button class="tab" data-tab="configs" role="tab" aria-selected="false">
+          Config Files <span id="configsTabCount" class="tab-count">0</span>
+        </button>
+        <button class="tab" data-tab="settings" role="tab" aria-selected="false">Settings &amp; Integration</button>
+      </nav>
+
+      <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+      <div id="globalFetchBanner" class="fetch-banner hidden" role="status" aria-live="polite">
+        <span class="spinner" aria-hidden="true"></span>
+        <span id="globalFetchLabel">Fetching AIS data...</span>
+        <span id="globalFetchElapsed" class="fetch-elapsed">0.0s</span>
+      </div>
+
+      <!-- DATA TAB -->
+      <section id="tab-data" class="tab-panel active">
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <span class="kpi-label">Records Loaded</span>
+            <strong id="kpiRecords" class="kpi-value">0</strong>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Columns</span>
+            <strong id="kpiColumns" class="kpi-value">0</strong>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Active Source</span>
+            <strong id="kpiSource" class="kpi-value kpi-small">None</strong>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Timer Status</span>
+            <strong id="kpiTimerStatus" class="kpi-value kpi-small">Loading...</strong>
+          </div>
+        </div>
+
+        <div class="card toolbar-card">
+          <div class="toolbar-row">
+            <div class="field-inline">
+              <label for="snapshotSelect">CSV Snapshot</label>
+              <select id="snapshotSelect">
+                <option value="">No saved snapshots yet</option>
+              </select>
+            </div>
+            <div class="field-inline grow">
+              <label for="searchInput">Filter Rows</label>
+              <input id="searchInput" type="search" placeholder="Search vessel name, IMO, MMSI, destination..." />
+            </div>
+            <div class="toolbar-buttons">
+              <button id="btnCopyTableFull" class="btn btn-secondary" title="Copy 10-column TSV (with Country Code &amp; raw ETA String)">Copy Table</button>
+              <button id="btnCopyTable5Cols" class="btn btn-secondary" title="Copy 5-column TSV (IMO, Vessel Name, ETA, Destination, Country Code)">Copy 5 Cols</button>
+              <button id="btnCopyImos" class="btn btn-secondary" title="Copy IMOs to clipboard">Copy IMOs</button>
+              <button id="btnExportGoogle" class="btn btn-success">Export to Google Sheets</button>
+              <button id="btnDownloadCsv" class="btn btn-secondary">Download CSV</button>
+              <button id="btnLoadGoogleSheet" class="btn btn-secondary">Load from Google Sheet</button>
+              <button id="btnSampleData" class="btn btn-ghost">Sample Preview</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="pipelineBar" class="card pipeline-bar hidden">
+          <div class="pipeline-row">
+            <div class="pipeline-stats">
+              <span id="pipelineCountBadge" class="pill pill-ok">AIS Data (0/0)</span>
+              <span id="pipelineDurationBadge" class="pill pill-muted hidden">0.00s</span>
+              <button type="button" id="btnCopyBadData" class="pill pill-btn pill-warn" title="Copy auto-removed bad records to clipboard">
+                Bad Removed: 0
+              </button>
+              <span id="pipelinePortFixesBadge" class="pill pill-muted">Port Fixes: 0</span>
+              <button type="button" id="btnCopyCandidates" class="pill pill-btn pill-muted" title="Copy unmatched port lookup candidates to clipboard">
+                Candidates: 0
+              </button>
+              <button type="button" id="btnCopyNotFound" class="pill pill-btn pill-muted" title="Copy Not Found IMOs to clipboard">
+                Not Found: 0
+              </button>
+            </div>
+          </div>
+
+          <div id="aisExclusionsPanel" class="ais-exclusions-panel hidden">
+            <div class="ais-exclusions-grid">
+              <div class="ais-excl-card">
+                <label class="ais-excl-check" title="Apply port exclusions">
+                  <input id="chkPortExclusions" type="checkbox" checked />
+                  <span id="lblPortExclusions">AIS Port Excl. (0)</span>
+                </label>
+                <strong id="portExcludedCount" class="ais-excl-count">0 port exclusions</strong>
+                <div id="portExclCopyActions" class="ais-excl-actions">
+                  <button type="button" id="btnCopyPortExclTable" class="btn btn-secondary btn-xs" title="(Ports) Copy excluded table to clipboard">▦</button>
+                  <button type="button" id="btnCopyPortExclImos" class="btn btn-secondary btn-xs" title="(Ports) Copy excluded IMOs to clipboard">🧾</button>
+                </div>
+              </div>
+
+              <div class="ais-excl-card">
+                <label class="ais-excl-check" title="Apply AIS date filters (-14 day offset auto-applied)">
+                  <input id="chkDateFilters" type="checkbox" checked />
+                  <span class="ais-excl-label-stack">
+                    <span>AIS Date Filters</span>
+                    <em>-14 day offset auto-applied</em>
+                  </span>
+                </label>
+                <strong id="dateExcludedCount" class="ais-excl-count">0 date exclusions</strong>
+                <div id="dateExclCopyActions" class="ais-excl-actions">
+                  <button type="button" id="btnCopyDateExclTable" class="btn btn-secondary btn-xs" title="(Dates) Copy excluded table to clipboard">▦</button>
+                  <button type="button" id="btnCopyDateExclImos" class="btn btn-secondary btn-xs" title="(Dates) Copy excluded IMOs to clipboard">🧾</button>
+                </div>
+              </div>
+            </div>
+
+            <div id="mutualExclusionGroup" class="ais-mutual-bar">
+              <strong id="mutualExcludedCount">Mutually excluded count 0</strong>
+              <div class="ais-excl-actions">
+                <button type="button" id="btnCopyMutualTable" class="btn btn-secondary btn-xs" title="Copy Mutually Excluded Table">▦</button>
+                <button type="button" id="btnCopyMutualImos" class="btn btn-secondary btn-xs" title="Copy Mutually Excluded IMOs">🧾</button>
+              </div>
+            </div>
+          </div>
+
+          <div id="pipelineWarnings" class="pipeline-warnings hidden"></div>
+        </div>
+
+        <div class="card table-card">
+          <div id="tableLoadingOverlay" class="table-loading-overlay hidden" role="status" aria-live="polite">
+            <div class="table-loading-bar"></div>
+            <div class="table-loading-box">
+              <span class="spinner spinner-lg" aria-hidden="true"></span>
+              <div>
+                <div id="tableLoadingLabel" class="table-loading-title">Fetching AIS data...</div>
+                <div id="tableLoadingElapsed" class="table-loading-sub">Elapsed: 0.0s</div>
+              </div>
+            </div>
+          </div>
+          <div id="tableEmpty" class="empty-state">
+            <h3>No AIS snapshot loaded yet</h3>
+            <p>
+              Add your DevTools Payload JSON in the <strong>Request Parameters</strong> tab and click
+              <strong>Fetch Now</strong>, load data from your connected <strong>Google Sheet</strong>, or click
+              <strong>Sample Preview</strong> to explore the table UI.
+            </p>
+          </div>
+          <div id="tableWrapper" class="table-wrapper hidden">
+            <table id="dataTable">
+              <thead id="tableHead"></thead>
+              <tbody id="tableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- HISTORY TAB -->
+      <section id="tab-history" class="tab-panel">
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <span class="kpi-label">Total Runs</span>
+            <strong id="histTotalRuns" class="kpi-value">0</strong>
+            <span id="histSuccessRate" class="helper-text" style="margin-top: 0">—</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Runs (Last 24h)</span>
+            <strong id="histLast24h" class="kpi-value">0</strong>
+            <span id="histLast7d" class="helper-text" style="margin-top: 0">0 in last 7 days</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Avg Run Interval</span>
+            <strong id="histAvgInterval" class="kpi-value kpi-small">—</strong>
+            <span class="helper-text" style="margin-top: 0">Measured between runs</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Last Run (NY Time)</span>
+            <strong id="histLastRun" class="kpi-value kpi-small">None yet</strong>
+            <span id="histLastRunRel" class="helper-text" style="margin-top: 0">—</span>
+          </div>
+        </div>
+
+        <div class="card toolbar-card">
+          <div class="toolbar-row" style="justify-content: space-between; align-items: center">
+            <div class="preset-row" role="group" aria-label="Filter history">
+              <button type="button" class="chip active" data-hist-filter="all">All Runs</button>
+              <button type="button" class="chip" data-hist-filter="scheduled">Scheduled</button>
+              <button type="button" class="chip" data-hist-filter="manual">Manual</button>
+              <button type="button" class="chip" data-hist-filter="error">Errors</button>
+            </div>
+            <div class="toolbar-buttons">
+              <button id="btnPullGitHub" class="btn btn-primary">Pull Latest from GitHub</button>
+              <button id="btnRefreshHistory" class="btn btn-secondary">Refresh</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card table-card">
+          <div id="historyEmpty" class="empty-state">
+            <h3>No run history recorded yet</h3>
+            <p>Click <strong>Fetch Now</strong> or <strong>Pull Latest from GitHub</strong> to view run history.</p>
+          </div>
+          <div id="historyTableWrapper" class="table-wrapper hidden">
+            <table>
+              <thead>
+                <tr>
+                  <th>Time (New York)</th>
+                  <th>When</th>
+                  <th>Status</th>
+                  <th>Trigger</th>
+                  <th>Mode</th>
+                  <th>Records</th>
+                  <th>Duration</th>
+                  <th>Snapshot / Actions</th>
+                </tr>
+              </thead>
+              <tbody id="historyTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- SCHEDULE & TIMER TAB -->
+      <section id="tab-schedule" class="tab-panel">
+        <div class="settings-grid">
+          <div class="card">
+            <div class="timer-header">
+              <div>
+                <h2>Timer &amp; Schedule Control</h2>
+                <p class="muted">
+                  Turn automated runs ON or OFF and configure either a repeating interval or specific times of day.
+                </p>
+              </div>
+              <label class="switch" title="Turn automated timer ON or OFF">
+                <input id="timerEnabledToggle" type="checkbox" checked />
+                <span class="slider"></span>
+                <span id="timerToggleText" class="switch-label">Timer ON</span>
+              </label>
+            </div>
+
+            <div id="scheduleReadOnlyNotice" class="readonly-banner hidden">
+              <span>Read-only view — click <strong>Log In</strong> in the top bar to change and save the timer or schedule.</span>
+            </div>
+
+            <div id="scheduleControlsBody" class="form-stack">
+              <div class="field">
+                <label>Timer Mode</label>
+                <div class="segmented" role="group" aria-label="Timer mode">
+                  <button type="button" id="modeIntervalBtn" class="seg-btn active" data-mode="interval">
+                    Repeating Interval
+                  </button>
+                  <button type="button" id="modeDailyBtn" class="seg-btn" data-mode="daily">
+                    Specific Times of Day
+                  </button>
+                </div>
+              </div>
+
+              <!-- INTERVAL CONTROLS -->
+              <div id="intervalSection" class="sub-panel">
+                <div class="field">
+                  <label for="intervalMinutesInput">Run Every (Minutes)</label>
+                  <div class="preset-row">
+                    <input id="intervalMinutesInput" type="number" min="5" max="1440" step="1" value="60" />
+                    <button type="button" class="chip" data-interval="5">5 min</button>
+                    <button type="button" class="chip" data-interval="10">10 min</button>
+                    <button type="button" class="chip" data-interval="15">15 min</button>
+                    <button type="button" class="chip" data-interval="30">30 min</button>
+                    <button type="button" class="chip" data-interval="60">1 hr</button>
+                    <button type="button" class="chip" data-interval="360">6 hr</button>
+                  </div>
+                  <span class="helper-text">GitHub Actions supports a minimum interval of 5 minutes.</span>
+                </div>
+              </div>
+
+              <!-- SPECIFIC TIMES OF DAY CONTROLS -->
+              <div id="dailySection" class="sub-panel hidden">
+                <div class="card-header">
+                  <div>
+                    <label>Run At Specific Times (<span id="dailyTzLabel">America/New_York</span>)</label>
+                    <p class="helper-text" style="margin-top: 2px">
+                      Add one or more exact times of day. Each time is converted automatically to UTC for GitHub Actions.
+                    </p>
+                  </div>
+                  <button type="button" id="btnAddTime" class="btn btn-secondary">+ Add Time</button>
+                </div>
+                <div id="dailyTimesList" class="times-list"></div>
+              </div>
+
+              <!-- DAYS OF WEEK -->
+              <div class="field">
+                <div class="days-header">
+                  <label>Days of Week</label>
+                  <div class="quick-links">
+                    <button type="button" id="btnAllDays" class="link-btn">Every day</button>
+                    <button type="button" id="btnWeekdays" class="link-btn">Weekdays only</button>
+                  </div>
+                </div>
+                <div id="daysOfWeekRow" class="days-row">
+                  <button type="button" class="day-pill active" data-day="0">Sun</button>
+                  <button type="button" class="day-pill active" data-day="1">Mon</button>
+                  <button type="button" class="day-pill active" data-day="2">Tue</button>
+                  <button type="button" class="day-pill active" data-day="3">Wed</button>
+                  <button type="button" class="day-pill active" data-day="4">Thu</button>
+                  <button type="button" class="day-pill active" data-day="5">Fri</button>
+                  <button type="button" class="day-pill active" data-day="6">Sat</button>
+                </div>
+              </div>
+
+              <!-- TIMEZONE -->
+              <div class="field">
+                <label for="scheduleTimeZoneSelect">Timezone</label>
+                <select id="scheduleTimeZoneSelect">
+                  <option value="America/New_York">America/New_York (Eastern Time)</option>
+                  <option value="America/Chicago">America/Chicago (Central Time)</option>
+                  <option value="America/Denver">America/Denver (Mountain Time)</option>
+                  <option value="America/Los_Angeles">America/Los_Angeles (Pacific Time)</option>
+                  <option value="UTC">UTC</option>
+                </select>
+              </div>
+
+              <!-- HOUSE CLEANING / CSV RETENTION -->
+              <div class="sub-panel">
+                <div class="field">
+                  <label for="maxSnapshotsInput">CSV House Cleaning — Keep Latest Batches (0 = Unlimited)</label>
+                  <div class="preset-row">
+                    <input id="maxSnapshotsInput" type="number" min="0" max="500" step="1" value="2" />
+                    <button type="button" class="chip" data-retention="1">Keep 1</button>
+                    <button type="button" class="chip" data-retention="2">Keep 2</button>
+                    <button type="button" class="chip" data-retention="5">Keep 5</button>
+                    <button type="button" class="chip" data-retention="10">Keep 10</button>
+                    <button type="button" class="chip" data-retention="0">Unlimited</button>
+                  </div>
+                  <span class="helper-text">
+                    Automatically deletes older CSV files after each run while preserving the lightweight History log.
+                  </span>
+                </div>
+              </div>
+
+              <div class="toolbar-buttons" style="margin-top: 6px">
+                <button type="button" id="btnSaveSchedule" class="btn btn-primary">
+                  Save Timer &amp; Update Schedule
+                </button>
+                <button type="button" id="btnPushSchedule" class="btn btn-secondary">
+                  Push Schedule to Cloud
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h2>Live Timer &amp; GitHub Cron Status</h2>
+            <p class="muted">
+              Saving immediately updates both the local background timer and
+              <code>.github/workflows/fetch-ais.yml</code>. Click <strong>Push Schedule to GitHub</strong> to sync
+              changes to GitHub Actions.
+            </p>
+            <ul class="status-list">
+              <li><span>Status</span><span id="timerStatePill" class="pill pill-muted">Loading...</span></li>
+              <li><span>Active Rule</span><span id="timerSummaryValue" class="status-val">—</span></li>
+              <li><span>Next Local Run</span><span id="timerNextRunValue" class="status-val">—</span></li>
+              <li><span>Last Auto Run</span><span id="timerLastRunValue" class="status-val">None yet</span></li>
+            </ul>
+
+            <hr class="divider" />
+            <h3>Generated GitHub Actions Cron (UTC)</h3>
+            <pre id="cronPreview" class="code-preview">Loading...</pre>
+          </div>
+        </div>
+      </section>
+
+      <!-- PARAMETERS TAB -->
+      <section id="tab-parameters" class="tab-panel">
+        <div class="settings-grid">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h2>Dynamic IMO List</h2>
+                <p class="muted">
+                  Enter IMO numbers separated by new lines, commas, or spaces. Leave blank to fall back to the 10
+                  default IMOs.
+                </p>
+              </div>
+              <span id="imoCountBadge" class="pill pill-ok">10 valid IMOs</span>
+            </div>
+
+            <div id="payloadReadOnlyNotice" class="readonly-banner hidden" style="margin-top: 12px">
+              <span>Read-only view — click <strong>Log In</strong> in the top bar to edit and save the IMO list.</span>
+            </div>
+
+            <div class="form-stack">
+              <div class="field">
+                <label>Query Mode</label>
+                <div class="segmented" role="group" aria-label="Query mode">
+                  <button type="button" id="queryModeAisBtn" class="seg-btn active" data-qmode="aisData">
+                    Specific IMO List (POST /AISData)
+                  </button>
+                  <button type="button" id="queryModeUserlistBtn" class="seg-btn" data-qmode="userlist">
+                    Full User List (1 req/hr limit)
+                  </button>
+                </div>
+              </div>
+
+              <div id="imoEditorSection" class="field">
+                <div class="days-header">
+                  <label for="imoListInput">IMO Numbers</label>
+                  <div class="quick-links">
+                    <button type="button" id="btnResetDefaultImos" class="link-btn">Reset to Default 10</button>
+                    <button type="button" id="btnClearImos" class="link-btn">Clear</button>
+                  </div>
+                </div>
+                <textarea
+                  id="imoListInput"
+                  class="code-editor"
+                  style="margin-top: 0"
+                  spellcheck="false"
+                  rows="16"
+                  placeholder="Paste IMO numbers (one per line or comma-separated)..."
+                ></textarea>
+                <div id="imoParseInfo" class="helper-text">10 valid unique IMO numbers ready.</div>
+              </div>
+
+              <div class="toolbar-buttons">
+                <button type="button" id="btnSaveImoList" class="btn btn-primary">Save IMO List</button>
+                <button type="button" id="btnSaveAndFetch" class="btn btn-success">Save &amp; Fetch Now</button>
+                <button type="button" id="btnPushPayload" class="btn btn-secondary">Push IMO List to GitHub</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h2>Advanced Raw JSON</h2>
+                <p class="muted">Stored in <code>config/payload.json</code> (auto-synced with the IMO list editor).</p>
+              </div>
+              <div class="toolbar-buttons">
+                <button type="button" id="btnFormatJson" class="btn btn-secondary btn-sm">Format</button>
+                <button type="button" id="btnSavePayload" class="btn btn-secondary btn-sm">Save JSON</button>
+              </div>
+            </div>
+            <textarea
+              id="payloadEditor"
+              class="code-editor"
+              spellcheck="false"
+              rows="14"
+              placeholder='{"mode": "aisData", "imo": [9811000]}'
+            ></textarea>
+            <div id="payloadStatus" class="helper-text">
+              Tip: You can also pass one-off comma-separated IMOs when clicking <strong>Run workflow</strong> in GitHub
+              Actions.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONFIG FILES TAB -->
+      <section id="tab-configs" class="tab-panel">
+        <div id="configFileCards" class="config-cards-grid" role="tablist" aria-label="Configuration JSON files"></div>
+
+        <div class="card toolbar-card">
+          <div class="toolbar-row">
+            <div class="config-meta-header">
+              <h2 id="configViewerTitle" style="margin: 0">Select a config file</h2>
+              <span id="configViewerSubtitle" class="muted">Click any file above to inspect it.</span>
+            </div>
+            <div class="field-inline grow">
+              <label for="configSearchInput">Search</label>
+              <input id="configSearchInput" type="search" placeholder="Filter keys, ports, country codes, values..." />
+            </div>
+            <div class="segmented" role="group" aria-label="Config view mode">
+              <button type="button" id="btnConfigViewFriendly" class="seg-btn active">Friendly View</button>
+              <button type="button" id="btnConfigViewRaw" class="seg-btn">Raw JSON</button>
+            </div>
+            <div class="toolbar-buttons">
+              <button type="button" id="btnConfigCopyJson" class="btn btn-secondary">Copy JSON</button>
+              <button type="button" id="btnConfigDownloadJson" class="btn btn-secondary">Download</button>
+              <button type="button" id="btnConfigRefresh" class="btn btn-ghost">Refresh</button>
+            </div>
+          </div>
+          <div id="configPagerRow" class="config-pager hidden">
+            <span id="configPagerInfo" class="muted">Showing 0–0 of 0</span>
+            <div class="toolbar-buttons">
+              <button type="button" id="btnConfigPrevPage" class="btn btn-secondary btn-sm">← Prev</button>
+              <button type="button" id="btnConfigNextPage" class="btn btn-secondary btn-sm">Next →</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card config-viewer-card">
+          <div id="configViewerContent" class="config-viewer-body">
+            <div class="empty-state">
+              <h3>Loading configuration files...</h3>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONFIG INFO MODAL -->
+      <div id="configInfoModalBackdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="configInfoModalTitle">
+        <div class="modal-card config-info-modal">
+          <div class="modal-header">
+            <div>
+              <h2 id="configInfoModalTitle" style="margin: 0">Configuration Info</h2>
+              <div id="configInfoModalFile" class="config-card-file" style="margin-top: 2px"></div>
+            </div>
+            <button type="button" id="btnCloseConfigInfoModal" class="btn btn-ghost btn-sm" aria-label="Close">✕</button>
+          </div>
+          <div id="configInfoModalBody" class="config-info-body"></div>
+        </div>
+      </div>
+
+      <!-- SETTINGS TAB -->
+      <section id="tab-settings" class="tab-panel">
+        <div class="settings-grid">
+          <div class="card">
+            <h2>Google Sheets Integration (Optional)</h2>
+            <p class="muted">
+              Connect a Google Sheet later to automatically append each scheduled CSV snapshot and load live sheet data
+              right in this dashboard.
+            </p>
+            <form id="settingsForm" class="form-stack">
+              <div class="field">
+                <label for="googleSheetUrl">Google Sheet URL</label>
+                <input
+                  id="googleSheetUrl"
+                  type="url"
+                  placeholder="https://docs.google.com/spreadsheets/d/YOUR_SHEET_ID/edit"
+                />
+                <span class="helper-text">Sheet ID is extracted automatically from the URL.</span>
+              </div>
+              <div class="field-row">
+                <div class="field">
+                  <label for="googleSheetId">Google Sheet ID</label>
+                  <input id="googleSheetId" type="text" placeholder="Auto-filled from URL" />
+                </div>
+                <div class="field">
+                  <label for="googleSheetTab">Sheet Tab Name</label>
+                  <input id="googleSheetTab" type="text" value="AISData" placeholder="AISData" />
+                </div>
+              </div>
+              <div class="field">
+                <label for="googleSheetsCsvExportUrl">Published Sheet CSV URL (Optional — for static GitHub Pages)</label>
+                <input
+                  id="googleSheetsCsvExportUrl"
+                  type="url"
+                  placeholder="File -> Share -> Publish to web -> CSV link"
+                />
+              </div>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary" id="btnSaveSettings">Save Sheet Settings</button>
+              </div>
+            </form>
+          </div>
+
+          <div class="card">
+            <h2>Environment &amp; Secrets Status</h2>
+            <p class="muted">Secret values are never exposed to the browser; only their configured state is shown.</p>
+            <ul id="envStatusList" class="status-list">
+              <li><span>VESSELTRACKER_API_KEY</span><span class="pill pill-muted">Checking...</span></li>
+              <li><span>GOOGLE_SHEETS_WEBHOOK_URL</span><span class="pill pill-muted">Checking...</span></li>
+              <li><span>GOOGLE_SERVICE_ACCOUNT_JSON</span><span class="pill pill-muted">Checking...</span></li>
+            </ul>
+
+            <hr class="divider" />
+            <h3>Quick 2-Minute Google Sheets Setup</h3>
+            <ol class="setup-steps">
+              <li>Open your Google Sheet and click <strong>Extensions → Apps Script</strong>.</li>
+              <li>Paste <code>google-apps-script/Code.gs</code> from this repository and save.</li>
+              <li>
+                Click <strong>Deploy → New deployment → Web app</strong> (Execute as <em>Me</em>, access
+                <em>Anyone</em>).
+              </li>
+              <li>
+                Add the Web App URL as <code>GOOGLE_SHEETS_WEBHOOK_URL</code> in your local <code>.env</code> and in
+                GitHub <strong>Settings → Secrets and variables → Actions</strong>.
+              </li>
+              <li>Paste your Google Sheet URL on the left and click <strong>Save Sheet Settings</strong>.</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- SIMPLE PASSWORD LOGIN MODAL -->
+    <div id="adminModalBackdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="adminModalTitle">
+      <div class="modal-card" style="max-width: 440px">
+        <div class="card-header">
+          <div>
+            <h2 id="adminModalTitle">Log In</h2>
+            <p class="muted">
+              Enter the shared password to manage the timer, edit IMOs, and run API fetches.
+            </p>
+          </div>
+          <button type="button" id="btnCloseAdminModal" class="btn btn-ghost">✕</button>
+        </div>
+
+        <form id="adminUnlockForm" class="form-stack">
+          <div class="field">
+            <label for="adminPasswordInput">Password</label>
+            <input
+              id="adminPasswordInput"
+              type="password"
+              autocomplete="current-password"
+              placeholder="Enter password..."
+            />
+            <span id="adminDetectedStatus" class="helper-text"></span>
+          </div>
+
+          <label class="remember-row">
+            <input id="adminRememberCheckbox" type="checkbox" checked />
+            <span>Stay logged in on this device</span>
+          </label>
+
+          <div class="toolbar-buttons">
+            <button type="submit" id="btnUnlockSubmit" class="btn btn-primary">Log In</button>
+            <button type="button" id="btnClearAdminCreds" class="btn btn-ghost hidden">Log Out</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- EXPORT TO GOOGLE SHEETS MODAL -->
+    <div id="exportModalBackdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="exportModalTitle">
+      <div class="modal-card">
+        <div class="card-header">
+          <div>
+            <h2 id="exportModalTitle">Export to Google Sheets</h2>
+            <p id="exportModalSummary" class="muted">Export the currently loaded snapshot manually.</p>
+          </div>
+          <button type="button" id="btnCloseExportModal" class="btn btn-ghost">✕</button>
+        </div>
+
+        <div class="export-options">
+          <div class="export-option">
+            <div>
+              <h3>1. Copy &amp; Open Google Sheets (No setup required)</h3>
+              <p class="muted">
+                Copies all visible rows as tab-separated data and opens a new Google Sheet (or your linked Sheet). Just
+                press <strong>Ctrl+V</strong> in cell <code>A1</code>.
+              </p>
+            </div>
+            <button type="button" id="btnExportCopyAndOpen" class="btn btn-success">Copy &amp; Open Sheet ↗</button>
+          </div>
+
+          <div class="export-option">
+            <div>
+              <h3>2. Copy Table to Clipboard Only (TSV)</h3>
+              <p class="muted">Copies visible rows ready to paste into any existing Google Sheet tab.</p>
+            </div>
+            <button type="button" id="btnExportCopyOnly" class="btn btn-secondary">Copy TSV</button>
+          </div>
+
+          <div class="export-option">
+            <div>
+              <h3>3. Download CSV &amp; Open Google Sheets</h3>
+              <p class="muted">
+                Downloads the CSV file and opens Google Sheets so you can use <strong>File → Import → Upload</strong>.
+              </p>
+            </div>
+            <button type="button" id="btnExportCsvAndOpen" class="btn btn-secondary">Download CSV &amp; Open ↗</button>
+          </div>
+
+          <div class="export-option">
+            <div>
+              <h3>4. Push Directly via Webhook / API</h3>
+              <p id="exportApiHint" class="muted">
+                Appends directly to your connected Google Sheet once configured in Settings &amp; Integration.
+              </p>
+            </div>
+            <button type="button" id="btnExportDirectApi" class="btn btn-primary">Push via API</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

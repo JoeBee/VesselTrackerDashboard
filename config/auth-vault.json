@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "alg": "AES-256-GCM",
+  "kdf": "PBKDF2-SHA256",
+  "iterations": 600000,
+  "salt": "O1WZwVfIOPaBZ2NUiMQhtg==",
+  "iv": "AsmHINUfNBrLrBPH",
+  "ciphertext": "Mp98a/u942zHvK/q45aFCTvxwlxaiLlEj7B41wS5Xk9o0OJ37w4Bm8gm9+z0Fvd+GOf4T4P0AoEMJ++SWbvkD6CUfXybwroa4ivoDz4K+aDWP6hYfkdbjUQUFUF1WvW7Vmxv7PBhKS/53DLbcK8ED97VqW5Zw5MpKP/gebx+XFwSQNP76I7Ht7J5HxSuPNCUBMqffh5wFOBcLVbvOU7swUeg4jckEoTksXwGsI7rUIaKaQOIeb/NSXiRyD9kdDwycU39D0PrgkM=",
+  "updatedAt": "2026-12-12T07:44:31.210Z"
+}

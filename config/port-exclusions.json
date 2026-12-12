@@ -1,0 +1,750 @@
+[
+  {
+    "CountryCode": "AO",
+    "Port": "CLOV FPSO Offshore Terminal"
+  },
+  {
+    "CountryCode": "AO",
+    "Port": "Dalia Offshore Terminal"
+  },
+  {
+    "CountryCode": "AO",
+    "Port": "Girassol Offshore Terminal"
+  },
+  {
+    "CountryCode": "AO",
+    "Port": "KIZOMBA"
+  },
+  {
+    "CountryCode": "AO",
+    "Port": "PSVM Offshore Terminal"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "ABBOT POINT"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "ABBOT POINT ANCH"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "AMRUN"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "ASHBURTON"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "Albany (AU)"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "BARROW ISLAND"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "BAYU UNDAN"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "BELL BAY"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "BINGBONG"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "BING BONG"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "BROOME"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "BURNIE"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "Bayu Undan Marine Terminal"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "Booby Island"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "CAIRNS"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "CAPE CUVIER"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "CAPE FLATTERY"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "CAPE PRESTON"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "Cockatoo Island"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "Cockatoo Island Wa"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "DALRYMPLE"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "DAMPIER"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "DARWIN"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "DECEPTION BAY"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "Dalrymple Bay"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "ESPERANCE"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "GERALDTON"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "GOODS ISLAND"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "GOVE"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "HAY POINT"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "KARUMBA"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "KOOLAN"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "LUCINDA"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "MACKAY"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "MILNER BAY"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "Mackay Seaport"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "ONSLOW"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "PORT HEDLAND"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "PORT HEDLAND ANCH"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "PORT LATTA"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "PORT WALCOTT"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "PORT WALCOTT ANCH"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "PRELUDE"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "Point Samson"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "Port Lincoln"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "Pyrenees Venture"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "SKARDON RIVER"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "TOWNSVILLE"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "TUNA"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "Thevenard"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "WEIPA"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "WYNDHAM"
+  },
+  {
+    "CountryCode": "AU",
+    "Port": "Withnell Bay"
+  },
+  {
+    "CountryCode": "BE",
+    "Port": "EXCELLENCE"
+  },
+  {
+    "CountryCode": "BR",
+    "Port": "Rio Cullen"
+  },
+  {
+    "CountryCode": "BR",
+    "Port": "Rio Cullen Marine Terminal"
+  },
+  {
+    "CountryCode": "CA",
+    "Port": "ARGENTIA"
+  },
+  {
+    "CountryCode": "CA",
+    "Port": "Aulds Cove"
+  },
+  {
+    "CountryCode": "CA",
+    "Port": "BAIE VERTE"
+  },
+  {
+    "CountryCode": "CA",
+    "Port": "BAKER LAKE"
+  },
+  {
+    "CountryCode": "CA",
+    "Port": "BASS HAVEN"
+  },
+  {
+    "CountryCode": "CA",
+    "Port": "BAY BULLS"
+  },
+  {
+    "CountryCode": "CA",
+    "Port": "BRUCE MINES"
+  },
+  {
+    "CountryCode": "CA",
+    "Port": "CAMPBELLS BOATS"
+  },
+  {
+    "CountryCode": "CA",
+    "Port": "COME BY CHANCE"
+  },
+  {
+    "CountryCode": "CA",
+    "Port": "Canaport"
+  },
+  {
+    "CountryCode": "CA",
+    "Port": "Catalina"
+  },
+  {
+    "CountryCode": "CA",
+    "Port": "Charlottetown"
+  },
+  {
+    "CountryCode": "CA",
+    "Port": "Churchill"
+  },
+  {
+    "CountryCode": "CA",
+    "Port": "DEEP COVE"
+  },
+  {
+    "CountryCode": "CA",
+    "Port": "GEORGETOWN"
+  },
+  {
+    "CountryCode": "CA",
+    "Port": "GODERICH"
+  },
+  {
+    "CountryCode": "CA",
+    "Port": "HOLYROOD"
+  },
+  {
+    "CountryCode": "CA",
+    "Port": "JOHNSTOWN"
+  },
+  {
+    "CountryCode": "CA",
+    "Port": "Kitimat"
+  },
+  {
+    "CountryCode": "CA",
+    "Port": "LONG POND"
+  },
+  {
+    "CountryCode": "CA",
+    "Port": "Lewisporte"
+  },
+  {
+    "CountryCode": "CA",
+    "Port": "Lower Cove"
+  },
+  {
+    "CountryCode": "CA",
+    "Port": "MILNE INLET"
+  },
+  {
+    "CountryCode": "CA",
+    "Port": "NANTICOKE"
+  },
+  {
+    "CountryCode": "CA",
+    "Port": "OSHAWA"
+  },
+  {
+    "CountryCode": "CA",
+    "Port": "Oakville"
+  },
+  {
+    "CountryCode": "CA",
+    "Port": "PORT AUX BASQUES"
+  },
+  {
+    "CountryCode": "CA",
+    "Port": "PORT HAWKESBURY"
+  },
+  {
+    "CountryCode": "CA",
+    "Port": "PORT PERRY"
+  },
+  {
+    "CountryCode": "CA",
+    "Port": "Point Tupper"
+  },
+  {
+    "CountryCode": "CA",
+    "Port": "Port Aux Basques"
+  },
+  {
+    "CountryCode": "CA",
+    "Port": "SALLUIT"
+  },
+  {
+    "CountryCode": "CA",
+    "Port": "SARNIA"
+  },
+  {
+    "CountryCode": "CA",
+    "Port": "SAULT STE MARIE"
+  },
+  {
+    "CountryCode": "CA",
+    "Port": "STEWART"
+  },
+  {
+    "CountryCode": "CA",
+    "Port": "Saint-John"
+  },
+  {
+    "CountryCode": "CA",
+    "Port": "Saint John"
+  },
+  {
+    "CountryCode": "CA",
+    "Port": "Sault-Sainte-Marie"
+  },
+  {
+    "CountryCode": "CA",
+    "Port": "THUNDER BAY"
+  },
+  {
+    "CountryCode": "CA",
+    "Port": "WHIFFEN HEAD"
+  },
+  {
+    "CountryCode": "CA",
+    "Port": "WINDSOR"
+  },
+  {
+    "CountryCode": "CO",
+    "Port": "Covenas Offshore Terminal"
+  },
+  {
+    "CountryCode": "CO",
+    "Port": "PUERTO BOLIVAR"
+  },
+  {
+    "CountryCode": "CO",
+    "Port": "Puerto Bolivar (COL)"
+  },
+  {
+    "CountryCode": "CO",
+    "Port": "TURBO"
+  },
+  {
+    "CountryCode": "ES",
+    "Port": "ALCUDIA"
+  },
+  {
+    "CountryCode": "ES",
+    "Port": "CEUTA"
+  },
+  {
+    "CountryCode": "ES",
+    "Port": "MELILLA"
+  },
+  {
+    "CountryCode": "ES",
+    "Port": "PALMA DE MALLORCA"
+  },
+  {
+    "CountryCode": "FR",
+    "Port": "Dunkerque"
+  },
+  {
+    "CountryCode": "FR",
+    "Port": "Dunkirk"
+  },
+  {
+    "CountryCode": "GB",
+    "Port": "CANNA"
+  },
+  {
+    "CountryCode": "GB",
+    "Port": "FLOTTA"
+  },
+  {
+    "CountryCode": "GB",
+    "Port": "GLEN LYON"
+  },
+  {
+    "CountryCode": "GB",
+    "Port": "KRAKEN FIELD"
+  },
+  {
+    "CountryCode": "GB",
+    "Port": "SOUTH ARNE"
+  },
+  {
+    "CountryCode": "GR",
+    "Port": "ATHERINOLAKKOS"
+  },
+  {
+    "CountryCode": "ID",
+    "Port": "Adang Bay Offshore Coal Terminal"
+  },
+  {
+    "CountryCode": "ID",
+    "Port": "Muara Pantai Offshore Coal Terminal"
+  },
+  {
+    "CountryCode": "ID",
+    "Port": "Situbondo Offshore LNG"
+  },
+  {
+    "CountryCode": "ID",
+    "Port": "Tanjung Bara Offshore Coal Terminal"
+  },
+  {
+    "CountryCode": "ID",
+    "Port": "Weda"
+  },
+  {
+    "CountryCode": "IL",
+    "Port": "EILAT"
+  },
+  {
+    "CountryCode": "MX",
+    "Port": "Rosarito"
+  },
+  {
+    "CountryCode": "MX",
+    "Port": "Santa Rosalia"
+  },
+  {
+    "CountryCode": "MX",
+    "Port": "Sint Eustatius"
+  },
+  {
+    "CountryCode": "MY",
+    "Port": "LAYANG"
+  },
+  {
+    "CountryCode": "PA",
+    "Port": "LAS MINAS"
+  },
+  {
+    "CountryCode": "PA",
+    "Port": "Puerto Armuelles"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "ADAK"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "ANCHORAGE"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "ASHTABULA"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "Anchorage AK"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "Ashtabula OH"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "BARBER"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "BARBERS POINT"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "BURNS HARBOR"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "Barbers Point"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "Barbers Point Kalaeloa"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "Berkeley"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "Boyne City"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "CALCITE"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "CHARLEVOIX"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "CLEVELAND"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "CONNEAUT"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "Cleveland"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "Crokett"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "DUTCH HARBOR"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "Duluth"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "ECORSE"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "ESCANABA"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "Erie"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "GRAND HAVEN"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "GREEN BAY"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "HOMER"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "HONOLULU"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "Hilo"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "KAHULUI"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "KENAI"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "Kotzebue"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "LACON"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "MARQUETTE"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "MONROE"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "NAWILIWILI"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "NIKISKI"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "Nome"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "OGDENSBURG"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "ORCAS ISLAND"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "OSWEGO"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "Oackland"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "Oakland"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "PEARL HARBOR"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "PETERSBURG"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "PORT WASHINGTON"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "RED DOG"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "RED WING"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "ROCHESTER"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "Richmond"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "SOUTH SHORE BOAT"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "SPIRIT LAKE"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "ST. JOSEPH"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "Sacramento"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "San Francisco"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "Stockton"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "TWO HARBORS"
+  },
+  {
+    "CountryCode": "US",
+    "Port": "Valdez"
+  }
+]
