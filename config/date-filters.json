@@ -1,0 +1,85 @@
+[
+  {
+    "selectedValue": 2,
+    "vesselPositions": true,
+    "aisData": true,
+    "countries": [
+      "BE",
+      "BG",
+      "CY",
+      "EE",
+      "ES",
+      "GB",
+      "GR",
+      "HR",
+      "LT",
+      "LV",
+      "NL",
+      "PL",
+      "RO"
+    ]
+  },
+  {
+    "selectedValue": 4,
+    "vesselPositions": true,
+    "aisData": true,
+    "countries": [
+      "DE",
+      "IE",
+      "IL",
+      "IT",
+      "MT",
+      "MZ",
+      "PT",
+      "SI",
+      "ZA"
+    ]
+  },
+  {
+    "selectedValue": 4,
+    "vesselPositions": true,
+    "aisData": true,
+    "countries": [
+      "AR",
+      "BR",
+      "CA",
+      "CO",
+      "CR",
+      "GI",
+      "GT",
+      "KR",
+      "MX",
+      "NA",
+      "NG",
+      "PA"
+    ]
+  },
+  {
+    "selectedValue": 6,
+    "vesselPositions": true,
+    "aisData": true,
+    "countries": [
+      "AU",
+      "LK",
+      "MU",
+      "NZ",
+      "TH",
+      "TW",
+      "VN"
+    ]
+  },
+  {
+    "selectedValue": 21,
+    "vesselPositions": true,
+    "aisData": true,
+    "countries": []
+  },
+  {
+    "selectedValue": -14,
+    "vesselPositions": true,
+    "aisData": true,
+    "countries": [
+      "US"
+    ]
+  }
+]
