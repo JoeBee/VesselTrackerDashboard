@@ -1,0 +1,969 @@
+{
+  "version": 2,
+  "timestampIso": "2026-12-26T20:54:16.279Z",
+  "timestampNy": "Dec 26, 2026, 03:54:16 PM EST",
+  "timeZone": "America/New_York",
+  "mode": "aisData",
+  "dataFetchType": "aisData",
+  "aisDataDuration": 1664,
+  "imoSource": "google_sheet:IMOs",
+  "imoWarning": null,
+  "inputImosCount": 40,
+  "rawRecordCount": 40,
+  "validRecordCount": 21,
+  "displayedRecordCount": 21,
+  "portLookup": {
+    "totalRules": 27859,
+    "source": "config/port-lookup.json",
+    "correctionsCount": 17
+  },
+  "validation": {
+    "removedVesselsString": "19 bad auto-removed. Bad IMOs (0), Invalid countries (19), Bad ETAs (0)",
+    "badCount": 19,
+    "badImosCount": 0,
+    "invalidCountriesCount": 19,
+    "badEtasCount": 0,
+    "distinctInvalidCountries": [
+      "China",
+      "Djibouti",
+      "Indonesia",
+      "Japan",
+      "Morocco",
+      "N/A",
+      "Oman",
+      "Peru",
+      "Puerto Rico",
+      "Singapore",
+      "Tanzania",
+      "Turkiye",
+      "United Arab Emirates"
+    ]
+  },
+  "exclusions": {
+    "portExclusionsActiveDefault": true,
+    "dateFiltersActiveDefault": true,
+    "enabledPortRulesCount": 187,
+    "portExcluded": [],
+    "dateExcluded": [],
+    "mutuallyExcluded": []
+  },
+  "notFoundImos": [
+    "9620645",
+    "9681314",
+    "1015325",
+    "1015868",
+    "1027469",
+    "8416786",
+    "8701791",
+    "8802090",
+    "8917778",
+    "9014078",
+    "9016492",
+    "9016882",
+    "9046526",
+    "9056076",
+    "9074626",
+    "9075424",
+    "9100126",
+    "9102071",
+    "9128049"
+  ],
+  "badPortCorrections": [
+    {
+      "imo": "1014163",
+      "badPort": "IT RAN",
+      "goodPort": "Ravenna",
+      "goodCountry": "Italy"
+    },
+    {
+      "imo": "1014606",
+      "badPort": "KR KUV",
+      "goodPort": "Gunsan",
+      "goodCountry": "South Korea"
+    },
+    {
+      "imo": "1018585",
+      "badPort": "PORTO SUDESTE",
+      "goodPort": "Brazil",
+      "goodCountry": "Brazil"
+    },
+    {
+      "imo": "1027469",
+      "badPort": "OM SOH",
+      "goodPort": "Oman",
+      "goodCountry": "Oman"
+    },
+    {
+      "imo": "1031783",
+      "badPort": "BRACX",
+      "goodPort": "Acu",
+      "goodCountry": "Brazil"
+    },
+    {
+      "imo": "1039357",
+      "badPort": "BR PRM",
+      "goodPort": "Tubarao",
+      "goodCountry": "Brazil"
+    },
+    {
+      "imo": "1044508",
+      "badPort": "KR PUS",
+      "goodPort": "Busan",
+      "goodCountry": "South Korea"
+    },
+    {
+      "imo": "8404496",
+      "badPort": "GRRET",
+      "goodPort": "Greece",
+      "goodCountry": "Greece"
+    },
+    {
+      "imo": "8701791",
+      "badPort": "JP KZU",
+      "goodPort": "Japan",
+      "goodCountry": "Japan"
+    },
+    {
+      "imo": "8913708",
+      "badPort": "PL GDN",
+      "goodPort": "Gdynia",
+      "goodCountry": "Poland"
+    },
+    {
+      "imo": "9050125",
+      "badPort": "PL SZZ",
+      "goodPort": "Poland",
+      "goodCountry": "Poland"
+    },
+    {
+      "imo": "9064906",
+      "badPort": "GBWPT",
+      "goodPort": "Warrenpoint",
+      "goodCountry": "United Kingdom"
+    },
+    {
+      "imo": "9074626",
+      "badPort": "AE KLF",
+      "goodPort": "UAE",
+      "goodCountry": "United Arab Emirates"
+    },
+    {
+      "imo": "9116515",
+      "badPort": "MT MLA",
+      "goodPort": "malta",
+      "goodCountry": "Malta"
+    },
+    {
+      "imo": "9128049",
+      "badPort": "PECHY",
+      "goodPort": "Peru",
+      "goodCountry": "Peru"
+    },
+    {
+      "imo": "9620645",
+      "badPort": "JP UKB",
+      "goodPort": "Japan",
+      "goodCountry": "Japan"
+    },
+    {
+      "imo": "9981740",
+      "badPort": "USGLC",
+      "goodPort": "Gloucester",
+      "goodCountry": "United States of America"
+    }
+  ],
+  "portLookupCandidates": [
+    {
+      "port": "SEOTT",
+      "count": 1,
+      "imos": [
+        "8416786"
+      ]
+    },
+    {
+      "port": "LONGSHAN\\SHIPYARD",
+      "count": 1,
+      "imos": [
+        "8917778"
+      ]
+    },
+    {
+      "port": "RU_LED",
+      "count": 1,
+      "imos": [
+        "9016882"
+      ]
+    },
+    {
+      "port": "PTP __ _",
+      "count": 1,
+      "imos": [
+        "9075424"
+      ]
+    }
+  ],
+  "badDataSet": [
+    {
+      "aisStatic": {
+        "imo": 1015325,
+        "name": "ANNELIESE",
+        "flag": "Liberia"
+      },
+      "aisVoyage": {
+        "eta": "2027-01-10T01:00:00Z",
+        "dest": "PRSJU"
+      },
+      "voyageDetails": {
+        "destination": "San Juan",
+        "portCountry": "Puerto Rico"
+      },
+      "vesselDetails": {
+        "deadWeight": 40398,
+        "shipType": "bulk_carrier"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1015868,
+        "name": "GEM RUBY",
+        "flag": "Marshall Islands"
+      },
+      "aisVoyage": {
+        "eta": "2026-12-28T12:00:00Z",
+        "dest": "IDMRK"
+      },
+      "voyageDetails": {
+        "destination": "Merak",
+        "portCountry": "Indonesia"
+      },
+      "vesselDetails": {
+        "deadWeight": 49999,
+        "shipType": "oil_and_chemical_tanker>chemical_oil_products_tanker"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1027469,
+        "name": "HONG DA XIN 768",
+        "flag": "Panama"
+      },
+      "aisVoyage": {
+        "eta": "2026-12-26T04:00:00Z",
+        "dest": "OM SOH"
+      },
+      "voyageDetails": {
+        "destination": "Oman",
+        "portCountry": "Oman"
+      },
+      "vesselDetails": {
+        "deadWeight": 51087,
+        "shipType": "container_ship"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 8416786,
+        "name": "ORANESS",
+        "flag": "Denmark"
+      },
+      "aisVoyage": {
+        "eta": "2026-12-25T15:00:00Z",
+        "dest": "SEOTT"
+      },
+      "voyageDetails": {
+        "destination": "N/A",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": 2586,
+        "shipType": "oil_and_chemical_tanker>chemical_tanker"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 8701791,
+        "name": "LNG MALEO",
+        "flag": "Japan"
+      },
+      "aisVoyage": {
+        "eta": "2026-12-26T01:15:00Z",
+        "dest": "JP KZU"
+      },
+      "voyageDetails": {
+        "destination": "Japan",
+        "portCountry": "Japan"
+      },
+      "vesselDetails": {
+        "deadWeight": 66892,
+        "shipType": "gas_tanker>lng_tanker"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 8802090,
+        "name": "BALTIC SUMMER",
+        "flag": "Bahamas"
+      },
+      "aisVoyage": {
+        "eta": "2027-01-15T06:00:00Z",
+        "dest": "TANGA"
+      },
+      "voyageDetails": {
+        "destination": "Tanga",
+        "portCountry": "Tanzania"
+      },
+      "vesselDetails": {
+        "deadWeight": 12350,
+        "shipType": "general_cargo_ship>refrigerated_cargo_ship"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 8917778,
+        "name": "MSC ELOISE",
+        "flag": "Liberia"
+      },
+      "aisVoyage": {
+        "eta": "2026-11-13T05:30:00Z",
+        "dest": "LONGSHAN\\SHIPYARD"
+      },
+      "voyageDetails": {
+        "destination": "N/A",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": 44541,
+        "shipType": "container_ship"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 9014078,
+        "name": "SPANACO ADVENTURE",
+        "flag": "Liberia"
+      },
+      "aisVoyage": {
+        "eta": "2027-01-23T00:01:00Z",
+        "dest": "CNRZH"
+      },
+      "voyageDetails": {
+        "destination": "Rizhao",
+        "portCountry": "China"
+      },
+      "vesselDetails": {
+        "deadWeight": 47029,
+        "shipType": "general_cargo_ship"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 9016492,
+        "name": "LUCIA AMBITION",
+        "flag": "Panama"
+      },
+      "aisVoyage": {
+        "eta": "2026-12-28T04:00:00Z",
+        "dest": "MACUN,CHINA"
+      },
+      "voyageDetails": {
+        "destination": "Macun",
+        "portCountry": "China"
+      },
+      "vesselDetails": {
+        "deadWeight": 11001,
+        "shipType": "gas_tanker>lng_tanker"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 9016882,
+        "name": "PHAETHON",
+        "flag": "Russia"
+      },
+      "aisVoyage": {
+        "eta": "2026-12-07T14:00:00Z",
+        "dest": "RU_KNG>RU_LED"
+      },
+      "voyageDetails": {
+        "destination": "N/A",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": 5797,
+        "shipType": "oil_and_chemical_tanker>chemical_oil_products_tanker"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 9046526,
+        "name": "DOLE ASIA",
+        "flag": "Bahamas"
+      },
+      "aisVoyage": {
+        "eta": "2027-01-04T10:00:00Z",
+        "dest": "PRSJU"
+      },
+      "voyageDetails": {
+        "destination": "San Juan",
+        "portCountry": "Puerto Rico"
+      },
+      "vesselDetails": {
+        "deadWeight": 10288,
+        "shipType": "general_cargo_ship>refrigerated_cargo_ship"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 9056076,
+        "name": "MICHAEL A.",
+        "flag": "Antigua and Barbuda"
+      },
+      "aisVoyage": {
+        "eta": "2027-01-20T22:00:00Z",
+        "dest": "TRTEK"
+      },
+      "voyageDetails": {
+        "destination": "Tekirdag",
+        "portCountry": "Turkiye"
+      },
+      "vesselDetails": {
+        "deadWeight": 3560,
+        "shipType": "general_cargo_ship>multi_purpose_carrier"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 9074626,
+        "name": "MUBARAZ",
+        "flag": "Liberia"
+      },
+      "aisVoyage": {
+        "eta": "2026-12-10T23:23:00Z",
+        "dest": "IN ENR>AE KLF"
+      },
+      "voyageDetails": {
+        "destination": "UAE",
+        "portCountry": "United Arab Emirates"
+      },
+      "vesselDetails": {
+        "deadWeight": 72950,
+        "shipType": "gas_tanker>lng_tanker"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 9075424,
+        "name": "COUGAR SATU",
+        "flag": "Malaysia"
+      },
+      "aisVoyage": {
+        "eta": "2026-12-26T06:00:00Z",
+        "dest": "PTP __ _"
+      },
+      "voyageDetails": {
+        "destination": "N/A",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": 12210,
+        "shipType": "oil_and_chemical_tanker>oil_products_tanker"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 9100126,
+        "name": "SWAMI",
+        "flag": "Bahamas"
+      },
+      "aisVoyage": {
+        "eta": "2026-12-13T15:00:00Z",
+        "dest": "MAJFL"
+      },
+      "voyageDetails": {
+        "destination": "Jorf Lasfar",
+        "portCountry": "Morocco"
+      },
+      "vesselDetails": {
+        "deadWeight": 4304,
+        "shipType": "general_cargo_ship>multi_purpose_carrier"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 9102071,
+        "name": "STOLT CONFIDENCE",
+        "flag": "Cayman Islands"
+      },
+      "aisVoyage": {
+        "eta": "2026-11-05T01:30:00Z",
+        "dest": "SGSIN FOR ORDERS"
+      },
+      "voyageDetails": {
+        "destination": "Singapore",
+        "portCountry": "Singapore"
+      },
+      "vesselDetails": {
+        "deadWeight": 37090,
+        "shipType": "oil_and_chemical_tanker>chemical_oil_products_tanker"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 9128049,
+        "name": "CROWN GARNET",
+        "flag": "Bahamas"
+      },
+      "aisVoyage": {
+        "eta": "2026-12-20T15:00:00Z",
+        "dest": "PECHY"
+      },
+      "voyageDetails": {
+        "destination": "Peru",
+        "portCountry": "Peru"
+      },
+      "vesselDetails": {
+        "deadWeight": 10334,
+        "shipType": "general_cargo_ship>refrigerated_cargo_ship"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 9620645,
+        "name": "VITTORIA",
+        "flag": "Malaysia"
+      },
+      "aisVoyage": {
+        "eta": "2026-12-28T16:00:00Z",
+        "dest": "JP UKB"
+      },
+      "voyageDetails": {
+        "destination": "Japan",
+        "portCountry": "Japan"
+      },
+      "vesselDetails": {
+        "deadWeight": 78259,
+        "shipType": "bulk_carrier"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 9681314,
+        "name": "KOTA SINGA",
+        "flag": "Singapore"
+      },
+      "aisVoyage": {
+        "eta": "2026-12-26T00:30:00Z",
+        "dest": "DJJIB"
+      },
+      "voyageDetails": {
+        "destination": "Djibouti",
+        "portCountry": "Djibouti"
+      },
+      "vesselDetails": {
+        "deadWeight": 51783,
+        "shipType": "container_ship"
+      }
+    }
+  ],
+  "validVessels": [
+    {
+      "aisStatic": {
+        "imo": 1031783,
+        "name": "BURAN",
+        "flag": "Marshall Islands"
+      },
+      "aisVoyage": {
+        "eta": "2026-12-21T09:00:00Z",
+        "dest": "BRSSO >> BRACX"
+      },
+      "voyageDetails": {
+        "destination": "Acu",
+        "portCountry": "Brazil"
+      },
+      "vesselDetails": {
+        "deadWeight": 18656,
+        "shipType": "oil_and_chemical_tanker>chemical_oil_products_tanker"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1014163,
+        "name": "CRIMSON SAPPHIRE",
+        "flag": "Singapore"
+      },
+      "aisVoyage": {
+        "eta": "2027-01-06T12:00:00Z",
+        "dest": "IT RAN"
+      },
+      "voyageDetails": {
+        "destination": "Ravenna",
+        "portCountry": "Italy"
+      },
+      "vesselDetails": {
+        "deadWeight": 40435,
+        "shipType": "bulk_carrier"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 8908791,
+        "name": "GLORY",
+        "flag": "Barbados"
+      },
+      "aisVoyage": {
+        "eta": "2026-12-18T10:00:00Z",
+        "dest": "CYVAS"
+      },
+      "voyageDetails": {
+        "destination": "Vasilikos",
+        "portCountry": "Cyprus"
+      },
+      "vesselDetails": {
+        "deadWeight": 3504,
+        "shipType": "general_cargo_ship"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 8404496,
+        "name": "JENNIFER",
+        "flag": "San Marino"
+      },
+      "aisVoyage": {
+        "eta": "2026-12-27T06:00:00Z",
+        "dest": "GRRET"
+      },
+      "voyageDetails": {
+        "destination": "Greece",
+        "portCountry": "Greece"
+      },
+      "vesselDetails": {
+        "deadWeight": 1576,
+        "shipType": "general_cargo_ship"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1039357,
+        "name": "JNS LAKE",
+        "flag": "Hong Kong"
+      },
+      "aisVoyage": {
+        "eta": "2026-12-25T17:00:00Z",
+        "dest": "BR PRM"
+      },
+      "voyageDetails": {
+        "destination": "Tubarao",
+        "portCountry": "Brazil"
+      },
+      "vesselDetails": {
+        "deadWeight": 40489,
+        "shipType": "bulk_carrier"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1045227,
+        "name": "JNS RIVER",
+        "flag": "Hong Kong"
+      },
+      "aisVoyage": {
+        "eta": "2026-12-25T22:30:00Z",
+        "dest": "COATZACOALCOS"
+      },
+      "voyageDetails": {
+        "destination": "Coatzacoalcos",
+        "portCountry": "Mexico"
+      },
+      "vesselDetails": {
+        "deadWeight": 40503,
+        "shipType": "bulk_carrier"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 8913708,
+        "name": "KEY FJORD",
+        "flag": "Norway"
+      },
+      "aisVoyage": {
+        "eta": "2026-12-27T17:00:00Z",
+        "dest": "PL GDN"
+      },
+      "voyageDetails": {
+        "destination": "Gdynia",
+        "portCountry": "Poland"
+      },
+      "vesselDetails": {
+        "deadWeight": 6519,
+        "shipType": "oil_and_chemical_tanker>chemical_oil_products_tanker"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 9064750,
+        "name": "MSC ELEONORA III",
+        "flag": "Panama"
+      },
+      "aisVoyage": {
+        "eta": "2026-12-26T19:00:00Z",
+        "dest": "PIRAEUS"
+      },
+      "voyageDetails": {
+        "destination": "Piraeus",
+        "portCountry": "Greece"
+      },
+      "vesselDetails": {
+        "deadWeight": 41667,
+        "shipType": "container_ship"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 9116515,
+        "name": "NACC AFRICAN",
+        "flag": "Panama"
+      },
+      "aisVoyage": {
+        "eta": "2026-12-25T10:00:00Z",
+        "dest": "MT MLA"
+      },
+      "voyageDetails": {
+        "destination": "malta",
+        "portCountry": "Malta"
+      },
+      "vesselDetails": {
+        "deadWeight": 16325,
+        "shipType": "bulk_carrier>cement_carrier"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1044508,
+        "name": "REGGIE RUSS",
+        "flag": "Portugal"
+      },
+      "aisVoyage": {
+        "eta": "2026-12-26T19:00:00Z",
+        "dest": "KR PUS"
+      },
+      "voyageDetails": {
+        "destination": "Busan",
+        "portCountry": "South Korea"
+      },
+      "vesselDetails": {
+        "deadWeight": 40495,
+        "shipType": "bulk_carrier"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 9017410,
+        "name": "RIX BAY",
+        "flag": "Cyprus"
+      },
+      "aisVoyage": {
+        "eta": "2026-12-24T11:00:00Z",
+        "dest": "LVLPX"
+      },
+      "voyageDetails": {
+        "destination": "Liepaja",
+        "portCountry": "Latvia"
+      },
+      "vesselDetails": {
+        "deadWeight": 4279,
+        "shipType": "general_cargo_ship"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 9050125,
+        "name": "RIX CRYSTAL",
+        "flag": "Cyprus"
+      },
+      "aisVoyage": {
+        "eta": "2026-12-22T19:00:00Z",
+        "dest": "PL SZZ"
+      },
+      "voyageDetails": {
+        "destination": "Poland",
+        "portCountry": "Poland"
+      },
+      "vesselDetails": {
+        "deadWeight": 3833,
+        "shipType": "general_cargo_ship>deck_cargo_ship"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1014606,
+        "name": "SEA GOAT",
+        "flag": "Panama"
+      },
+      "aisVoyage": {
+        "eta": "2027-01-11T06:00:00Z",
+        "dest": "KR KUV"
+      },
+      "voyageDetails": {
+        "destination": "Gunsan",
+        "portCountry": "South Korea"
+      },
+      "vesselDetails": {
+        "deadWeight": 40255,
+        "shipType": "bulk_carrier"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1018755,
+        "name": "SEA LYRA",
+        "flag": "Marshall Islands"
+      },
+      "aisVoyage": {
+        "eta": "2027-01-08T01:00:00Z",
+        "dest": "AUNTL"
+      },
+      "voyageDetails": {
+        "destination": "Newcastle",
+        "portCountry": "Australia"
+      },
+      "vesselDetails": {
+        "deadWeight": 82276,
+        "shipType": "bulk_carrier"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 9981740,
+        "name": "SEABOARD VALOR",
+        "flag": "Liberia"
+      },
+      "aisVoyage": {
+        "eta": "2026-12-26T20:00:00Z",
+        "dest": "USGLC"
+      },
+      "voyageDetails": {
+        "destination": "Gloucester",
+        "portCountry": "United States of America"
+      },
+      "vesselDetails": {
+        "deadWeight": 52545,
+        "shipType": "container_ship"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 9101730,
+        "name": "SPLITTNES",
+        "flag": "Antigua and Barbuda"
+      },
+      "aisVoyage": {
+        "eta": "2026-12-26T15:00:00Z",
+        "dest": "DERSK"
+      },
+      "voyageDetails": {
+        "destination": "Rostock",
+        "portCountry": "Germany"
+      },
+      "vesselDetails": {
+        "deadWeight": 18886,
+        "shipType": "bulk_carrier>self_discharging_bulk_carrier"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 9005742,
+        "name": "WILSON DVINA",
+        "flag": "Bahamas"
+      },
+      "aisVoyage": {
+        "eta": "2026-12-28T09:00:00Z",
+        "dest": "DENHA"
+      },
+      "voyageDetails": {
+        "destination": "Nordenham",
+        "portCountry": "Germany"
+      },
+      "vesselDetails": {
+        "deadWeight": 3269,
+        "shipType": "general_cargo_ship>multi_purpose_carrier"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 9060675,
+        "name": "WILSON ELBE",
+        "flag": "Bahamas"
+      },
+      "aisVoyage": {
+        "eta": "2026-12-26T09:00:00Z",
+        "dest": "BEANR"
+      },
+      "voyageDetails": {
+        "destination": "Antwerp",
+        "portCountry": "Belgium"
+      },
+      "vesselDetails": {
+        "deadWeight": 2665,
+        "shipType": "general_cargo_ship>multi_purpose_carrier"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 9064906,
+        "name": "WILSON HAWK",
+        "flag": "Bahamas"
+      },
+      "aisVoyage": {
+        "eta": "2026-12-23T15:00:00Z",
+        "dest": "GBWPT"
+      },
+      "voyageDetails": {
+        "destination": "Warrenpoint",
+        "portCountry": "United Kingdom"
+      },
+      "vesselDetails": {
+        "deadWeight": 4284,
+        "shipType": "general_cargo_ship>multi_purpose_carrier"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1018585,
+        "name": "XH ATOP",
+        "flag": "Singapore"
+      },
+      "aisVoyage": {
+        "eta": "2027-01-07T18:00:00Z",
+        "dest": "PORTO SUDESTE"
+      },
+      "voyageDetails": {
+        "destination": "Brazil",
+        "portCountry": "Brazil"
+      },
+      "vesselDetails": {
+        "deadWeight": 207989,
+        "shipType": "bulk_carrier"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 8912297,
+        "name": "YEOMAN BONTRUP",
+        "flag": "Bahamas"
+      },
+      "aisVoyage": {
+        "eta": "2026-12-29T00:01:00Z",
+        "dest": "GBGSA"
+      },
+      "voyageDetails": {
+        "destination": "Glensanda",
+        "portCountry": "United Kingdom"
+      },
+      "vesselDetails": {
+        "deadWeight": 96772,
+        "shipType": "bulk_carrier>self_discharging_bulk_carrier"
+      }
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+[
+  {
+    "CountryCode": "FJ",
+    "CountryFullName": "Fiji"
+  },
+  {
+    "CountryCode": "AL",
+    "CountryFullName": "Albania"
+  },
+  {
+    "CountryCode": "DZ",
+    "CountryFullName": "Algeria"
+  },
+  {
+    "CountryCode": "AO",
+    "CountryFullName": "Angola"
+  },
+  {
+    "CountryCode": "AR",
+    "CountryFullName": "Argentina"
+  },
+  {
+    "CountryCode": "AW",
+    "CountryFullName": "Aruba"
+  },
+  {
+    "CountryCode": "AU",
+    "CountryFullName": "Australia"
+  },
+  {
+    "CountryCode": "BS",
+    "CountryFullName": "BAHAMAS"
+  },
+  {
+    "CountryCode": "BD",
+    "CountryFullName": "Bangladesh"
+  },
+  {
+    "CountryCode": "BE",
+    "CountryFullName": "Belgium"
+  },
+  {
+    "CountryCode": "BR",
+    "CountryFullName": "Brazil"
+  },
+  {
+    "CountryCode": "BG",
+    "CountryFullName": "Bulgaria"
+  },
+  {
+    "CountryCode": "KH",
+    "CountryFullName": "Cambodia"
+  },
+  {
+    "CountryCode": "CM",
+    "CountryFullName": "Cameroon"
+  },
+  {
+    "CountryCode": "CA",
+    "CountryFullName": "Canada"
+  },
+  {
+    "CountryCode": "CL",
+    "CountryFullName": "Chile"
+  },
+  {
+    "CountryCode": "CN",
+    "CountryFullName": "China"
+  },
+  {
+    "CountryCode": "CO",
+    "CountryFullName": "Colombia"
+  },
+  {
+    "CountryCode": "CR",
+    "CountryFullName": "Costa Rica"
+  },
+  {
+    "CountryCode": "HR",
+    "CountryFullName": "Croatia"
+  },
+  {
+    "CountryCode": "CY",
+    "CountryFullName": "Cyprus"
+  },
+  {
+    "CountryCode": "DK",
+    "CountryFullName": "Denmark"
+  },
+  {
+    "CountryCode": "DJ",
+    "CountryFullName": "Djibouti"
+  },
+  {
+    "CountryCode": "EC",
+    "CountryFullName": "Ecuador"
+  },
+  {
+    "CountryCode": "EG",
+    "CountryFullName": "Egypt"
+  },
+  {
+    "CountryCode": "EE",
+    "CountryFullName": "Estonia"
+  },
+  {
+    "CountryCode": "FR",
+    "CountryFullName": "France"
+  },
+  {
+    "CountryCode": "GE",
+    "CountryFullName": "Georgia"
+  },
+  {
+    "CountryCode": "DE",
+    "CountryFullName": "Germany"
+  },
+  {
+    "CountryCode": "GH",
+    "CountryFullName": "Ghana"
+  },
+  {
+    "CountryCode": "GI",
+    "CountryFullName": "Gibraltar"
+  },
+  {
+    "CountryCode": "GR",
+    "CountryFullName": "Greece"
+  },
+  {
+    "CountryCode": "GT",
+    "CountryFullName": "Guatemala"
+  },
+  {
+    "CountryCode": "GN",
+    "CountryFullName": "Guinea"
+  },
+  {
+    "CountryCode": "HK",
+    "CountryFullName": "Hong Kong"
+  },
+  {
+    "CountryCode": "IN",
+    "CountryFullName": "India"
+  },
+  {
+    "CountryCode": "ID",
+    "CountryFullName": "Indonesia"
+  },
+  {
+    "CountryCode": "IE",
+    "CountryFullName": "Ireland"
+  },
+  {
+    "CountryCode": "IL",
+    "CountryFullName": "Israel"
+  },
+  {
+    "CountryCode": "IT",
+    "CountryFullName": "Italy"
+  },
+  {
+    "CountryCode": "CI",
+    "CountryFullName": "Ivory Coast"
+  },
+  {
+    "CountryCode": "JM",
+    "CountryFullName": "Jamaica"
+  },
+  {
+    "CountryCode": "JP",
+    "CountryFullName": "Japan"
+  },
+  {
+    "CountryCode": "LV",
+    "CountryFullName": "Latvia"
+  },
+  {
+    "CountryCode": "LB",
+    "CountryFullName": "Lebanon"
+  },
+  {
+    "CountryCode": "LT",
+    "CountryFullName": "Lithuania"
+  },
+  {
+    "CountryCode": "MY",
+    "CountryFullName": "Malaysia"
+  },
+  {
+    "CountryCode": "MT",
+    "CountryFullName": "Malta"
+  },
+  {
+    "CountryCode": "MU",
+    "CountryFullName": "Mauritius"
+  },
+  {
+    "CountryCode": "MX",
+    "CountryFullName": "Mexico"
+  },
+  {
+    "CountryCode": "MA",
+    "CountryFullName": "Morocco"
+  },
+  {
+    "CountryCode": "MZ",
+    "CountryFullName": "Mozambique"
+  },
+  {
+    "CountryCode": "NA",
+    "CountryFullName": "Namibia"
+  },
+  {
+    "CountryCode": "NL",
+    "CountryFullName": "Netherlands"
+  },
+  {
+    "CountryCode": "NZ",
+    "CountryFullName": "New Zealand"
+  },
+  {
+    "CountryCode": "NO",
+    "CountryFullName": "Norway"
+  },
+  {
+    "CountryCode": "OM",
+    "CountryFullName": "Oman"
+  },
+  {
+    "CountryCode": "PA",
+    "CountryFullName": "Panama"
+  },
+  {
+    "CountryCode": "PE",
+    "CountryFullName": "Peru"
+  },
+  {
+    "CountryCode": "PH",
+    "CountryFullName": "Philippines"
+  },
+  {
+    "CountryCode": "PL",
+    "CountryFullName": "Poland"
+  },
+  {
+    "CountryCode": "PT",
+    "CountryFullName": "Portugal"
+  },
+  {
+    "CountryCode": "QA",
+    "CountryFullName": "Qatar"
+  },
+  {
+    "CountryCode": "RO",
+    "CountryFullName": "Romania"
+  },
+  {
+    "CountryCode": "SA",
+    "CountryFullName": "Saudi Arabia"
+  },
+  {
+    "CountryCode": "SG",
+    "CountryFullName": "Singapore"
+  },
+  {
+    "CountryCode": "ZA",
+    "CountryFullName": "South Africa"
+  },
+  {
+    "CountryCode": "KR",
+    "CountryFullName": "South Korea"
+  },
+  {
+    "CountryCode": "ES",
+    "CountryFullName": "Spain"
+  },
+  {
+    "CountryCode": "LK",
+    "CountryFullName": "Sri Lanka"
+  },
+  {
+    "CountryCode": "SR",
+    "CountryFullName": "Suriname"
+  },
+  {
+    "CountryCode": "SI",
+    "CountryFullName": "Slovenia"
+  },
+  {
+    "CountryCode": "TW",
+    "CountryFullName": "Taiwan"
+  },
+  {
+    "CountryCode": "TH",
+    "CountryFullName": "Thailand"
+  },
+  {
+    "CountryCode": "TG",
+    "CountryFullName": "Togo"
+  },
+  {
+    "CountryCode": "TT",
+    "CountryFullName": "Trinidad Tobago"
+  },
+  {
+    "CountryCode": "TN",
+    "CountryFullName": "Tunisia"
+  },
+  {
+    "CountryCode": "TR",
+    "CountryFullName": "Turkey"
+  },
+  {
+    "CountryCode": "AE",
+    "CountryFullName": "United Arab Emirates"
+  },
+  {
+    "CountryCode": "US",
+    "CountryFullName": "United States of America"
+  },
+  {
+    "CountryCode": "GB",
+    "CountryFullName": "United Kingdom"
+  },
+  {
+    "CountryCode": "UY",
+    "CountryFullName": "Uruguay"
+  },
+  {
+    "CountryCode": "VN",
+    "CountryFullName": "Vietnam"
+  },
+  {
+    "CountryCode": "NG",
+    "CountryFullName": "Nigeria"
+  }
+]
