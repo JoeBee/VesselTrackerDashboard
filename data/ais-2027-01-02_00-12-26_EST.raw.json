@@ -1,0 +1,5754 @@
+{
+  "timestampIso": "2027-01-02T05:12:26.426Z",
+  "mode": "aisData",
+  "records": [
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "cargo_ships",
+        "callsign": "VRWI4",
+        "dimA": 151,
+        "dimB": 28,
+        "dimC": 18,
+        "dimD": 12,
+        "flag": "Hong Kong",
+        "imo": 1045227,
+        "length": 179,
+        "mmsi": 477019500,
+        "name": "JNS RIVER",
+        "typeOfShipAndCargo": 70,
+        "updateTime": "2026-09-23T08:24:37Z",
+        "width": 30
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "COATZACOALCOS",
+        "draught": 6.9,
+        "eta": "2026-12-25T22:30:00Z",
+        "source": "T-AIS",
+        "updateTime": "2027-01-02T05:11:23Z"
+      },
+      "geoDetails": {
+        "area": "Mexico",
+        "currentBerth": "Coatzacoalcos Port",
+        "currentPort": "Coatzacoalcos",
+        "currentPortLocode": "MXCOA",
+        "portCountry": "Mexico",
+        "status": "moored",
+        "timeOfATChange": "2026-12-27T05:12:07Z"
+      },
+      "vesselDetails": {
+        "deadWeight": 40503,
+        "grossTonnage": 25171,
+        "shipDBName": "JNS RIVER",
+        "shipType": "bulk_carrier",
+        "sizeClass": "Handymax",
+        "teu": null
+      },
+      "voyageDetails": {
+        "destination": "Coatzacoalcos",
+        "lastPort": "Rio Haina",
+        "lastPortCountry": "Dominican Republic",
+        "lastPortDepartureTime": "2026-12-20T04:58:06Z",
+        "lastPortLocode": "DOHAI",
+        "locode": "MXCOA",
+        "portCountry": "Mexico"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "AAAAAA",
+        "dimA": 30,
+        "dimB": 20,
+        "dimC": 4,
+        "dimD": 4,
+        "flag": "Bahamas",
+        "imo": 1111111,
+        "length": 50,
+        "mmsi": 311000000,
+        "name": "AAAAA",
+        "typeOfShipAndCargo": 0,
+        "updateTime": "2026-11-18T03:25:47Z",
+        "width": 8
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "AAAAAAA",
+        "draught": 15.6,
+        "eta": "2026-11-26T11:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2026-11-19T05:26:49Z"
+      },
+      "geoDetails": {
+        "area": "China",
+        "status": "waiting",
+        "timeOfATChange": "2026-11-17T02:39:45Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Shanghai",
+        "lastPortCountry": "China",
+        "lastPortDepartureTime": "2026-11-16T20:52:33Z",
+        "lastPortLocode": "CNSHG"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "dredgers",
+        "callsign": "5LZP9",
+        "dimA": 37,
+        "dimB": 60,
+        "dimC": 13,
+        "dimD": 13,
+        "flag": "Liberia",
+        "imo": 1111111,
+        "length": 97,
+        "mmsi": 636025887,
+        "name": "GABRIELLE",
+        "typeOfShipAndCargo": 33,
+        "updateTime": "2026-08-13T14:56:11Z",
+        "width": 26
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "",
+        "draught": null,
+        "eta": null,
+        "source": "S-AIS",
+        "updateTime": "2026-12-31T18:58:53Z"
+      },
+      "geoDetails": {
+        "area": "Golfo San Mat’as",
+        "status": "waiting",
+        "timeOfATChange": "2026-12-19T17:12:26Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "San Antonio Este",
+        "lastPortCountry": "Argentina",
+        "lastPortDepartureTime": "2026-10-01T19:14:09Z",
+        "lastPortLocode": "ARSAE"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "cargo_ships",
+        "callsign": "FSO",
+        "dimA": 146,
+        "dimB": 20,
+        "dimC": 19,
+        "dimD": 19,
+        "flag": "Malaysia",
+        "imo": 1111111,
+        "length": 166,
+        "mmsi": 533111111,
+        "name": "FSO PUTERICAKERAWALA",
+        "typeOfShipAndCargo": 70,
+        "updateTime": "2026-08-09T15:05:39Z",
+        "width": 38
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "",
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2026-08-31T22:44:18Z"
+      },
+      "geoDetails": {
+        "area": "Gulf of Thailand",
+        "status": "waiting",
+        "timeOfATChange": "2026-08-31T22:08:35Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "",
+        "dimA": 3,
+        "dimB": 5,
+        "dimC": 1,
+        "dimD": 2,
+        "imo": 1111111,
+        "length": 8,
+        "mmsi": 111111118,
+        "name": "QQQQQQQQQQQQQQQQQ",
+        "typeOfShipAndCargo": 0,
+        "updateTime": "2026-12-27T10:37:18Z",
+        "width": 3
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": null,
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2026-11-24T20:24:21Z"
+      },
+      "geoDetails": {
+        "area": "Bo Hai",
+        "currentBerth": "Caofeidian Port",
+        "currentPort": "Caofeidian",
+        "currentPortLocode": "CNCFD",
+        "portCountry": "China",
+        "status": "moored",
+        "timeOfATChange": "2026-12-27T12:33:57Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Caofeidian",
+        "lastPortCountry": "China",
+        "lastPortDepartureTime": "2026-12-31T18:25:00Z",
+        "lastPortLocode": "CNCFD"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "",
+        "dimA": 45,
+        "dimB": 96,
+        "dimC": 2,
+        "dimD": 12,
+        "flag": "Spain",
+        "imo": 1111111,
+        "length": 141,
+        "mmsi": 225988522,
+        "name": "SPANISH WARSHIP F85",
+        "typeOfShipAndCargo": 0,
+        "updateTime": "2026-12-27T16:35:13Z",
+        "width": 14
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "",
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2027-01-02T03:04:33Z"
+      },
+      "geoDetails": {
+        "area": "Spain",
+        "currentAnchorage": "Cadiz Anchorage",
+        "currentPort": "Rota",
+        "currentPortLocode": "ES ROT",
+        "portCountry": "Spain",
+        "status": "moored",
+        "timeOfATChange": "2026-12-12T11:48:49Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Rota",
+        "lastPortCountry": "Spain",
+        "lastPortDepartureTime": "2027-01-01T22:05:01Z",
+        "lastPortLocode": "ES ROT"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "B",
+        "aisShiptype": "fishing_boats",
+        "callsign": "",
+        "dimA": 14,
+        "dimB": 7,
+        "dimC": 2,
+        "dimD": 2,
+        "flag": "China",
+        "imo": 1111111,
+        "length": 21,
+        "mmsi": 413112597,
+        "name": "LUHAIYU68865",
+        "typeOfShipAndCargo": 30,
+        "updateTime": "2026-10-23T07:52:55Z",
+        "width": 4
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "1111",
+        "draught": 0.2,
+        "eta": "2026-08-17T00:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2026-12-01T02:09:01Z"
+      },
+      "geoDetails": {
+        "area": "Yellow Sea",
+        "status": "moving",
+        "timeOfATChange": "2026-12-01T01:57:46Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Yantai",
+        "lastPortCountry": "China",
+        "lastPortDepartureTime": "2026-12-01T02:07:32Z",
+        "lastPortLocode": "CNYTG"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "63",
+        "dimA": 190,
+        "dimB": 30,
+        "dimC": 20,
+        "dimD": 23,
+        "imo": 1111111,
+        "length": 220,
+        "mmsi": 999991111,
+        "name": "9999--1",
+        "typeOfShipAndCargo": 0,
+        "updateTime": "2026-12-23T19:47:45Z",
+        "width": 43
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": null,
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2024-12-02T18:02:52Z"
+      },
+      "geoDetails": {
+        "area": "China",
+        "status": "waiting",
+        "timeOfATChange": "2026-12-14T04:35:47Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Basuo",
+        "lastPortCountry": "China",
+        "lastPortDepartureTime": "2026-12-16T04:33:53Z",
+        "lastPortLocode": "CNBAS"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "B",
+        "aisShiptype": "others",
+        "callsign": "1158",
+        "dimA": 50,
+        "dimB": 50,
+        "dimC": 25,
+        "dimD": 25,
+        "imo": 1111111,
+        "length": 100,
+        "mmsi": 1002,
+        "name": "MM NET 2",
+        "typeOfShipAndCargo": 0,
+        "updateTime": "2026-12-04T05:54:38Z",
+        "width": 50
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": null,
+        "draught": null,
+        "eta": null,
+        "source": "S-AIS",
+        "updateTime": "2027-01-01T20:30:58Z"
+      },
+      "geoDetails": {
+        "area": "Taiwan",
+        "status": "waiting",
+        "timeOfATChange": "2025-12-20T02:13:51Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Linkou",
+        "lastPortCountry": "Taiwan region",
+        "lastPortDepartureTime": "2025-04-09T08:45:27Z",
+        "lastPortLocode": "XXXXX"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "B",
+        "aisShiptype": "others",
+        "callsign": "",
+        "dimA": 17,
+        "dimB": 14,
+        "dimC": 6,
+        "dimD": 1,
+        "imo": 1111111,
+        "length": 31,
+        "mmsi": 2222222,
+        "name": "SHARJAH OPS ROOM",
+        "typeOfShipAndCargo": 35,
+        "updateTime": "2026-12-19T18:22:01Z",
+        "width": 7
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "",
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2027-01-02T05:10:03Z"
+      },
+      "geoDetails": {
+        "area": "Persian Gulf",
+        "currentBerth": "Sharjah Port",
+        "currentPort": "Sharjah",
+        "currentPortLocode": "AESHJ",
+        "portCountry": "United Arab Emirates",
+        "status": "moored",
+        "timeOfATChange": "2027-01-02T05:10:30Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Sharjah",
+        "lastPortCountry": "United Arab Emirates",
+        "lastPortDepartureTime": "2027-01-02T02:59:12Z",
+        "lastPortLocode": "AESHJ"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "NB258",
+        "dimA": 0,
+        "dimB": 0,
+        "dimC": 0,
+        "dimD": 0,
+        "flag": "Turkiye",
+        "imo": 1111111,
+        "length": 0,
+        "mmsi": 271035088,
+        "name": "NB258",
+        "typeOfShipAndCargo": 35,
+        "updateTime": "2026-12-18T07:33:53Z",
+        "width": 0
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "TUZLA",
+        "draught": 2.5,
+        "eta": "2026-12-21T16:30:00Z",
+        "source": "T-AIS",
+        "updateTime": "2026-12-25T11:45:38Z"
+      },
+      "geoDetails": {
+        "area": "Sea of Marmara",
+        "status": "waiting",
+        "timeOfATChange": "2026-12-25T11:49:03Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "destination": "Tuzla",
+        "lastPort": "Tuzla",
+        "lastPortCountry": "Turkiye",
+        "lastPortDepartureTime": "2026-12-25T06:32:57Z",
+        "lastPortLocode": "TRTUZ",
+        "locode": "TRTUZ",
+        "portCountry": "Turkiye"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "CGAL",
+        "dimA": 0,
+        "dimB": 0,
+        "dimC": 0,
+        "dimD": 0,
+        "flag": "Canada",
+        "imo": 1111111,
+        "length": 0,
+        "name": "HMCS OTTAWA",
+        "typeOfShipAndCargo": 35,
+        "updateTime": "2026-04-01T09:56:42Z",
+        "width": 0
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "A",
+        "draught": 7.4,
+        "eta": "2018-07-11T10:00:00Z",
+        "source": "S-AIS",
+        "updateTime": "2018-07-22T19:36:43Z"
+      },
+      "geoDetails": {
+        "area": "NORTH PACIFIC OCEAN",
+        "status": "moving",
+        "timeOfATChange": "2018-07-10T22:38:19Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Pearl Harbor",
+        "lastPortCountry": "United States",
+        "lastPortDepartureTime": "2018-07-10T23:13:01Z",
+        "lastPortLocode": "USPEA"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "cargo_ships",
+        "callsign": "BPLC9",
+        "dimA": 100,
+        "dimB": 23,
+        "dimC": 15,
+        "dimD": 8,
+        "flag": "China",
+        "imo": 1111111,
+        "length": 123,
+        "mmsi": 413569610,
+        "name": "BAIDE663",
+        "typeOfShipAndCargo": 70,
+        "updateTime": "2025-12-05T12:59:42Z",
+        "width": 23
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "DONG GUAN",
+        "draught": 5.8,
+        "eta": "2026-12-02T05:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2027-01-02T04:31:10Z"
+      },
+      "geoDetails": {
+        "area": "South China Sea",
+        "status": "anchorage",
+        "timeOfATChange": "2027-01-01T12:16:03Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "destination": "Dongguan",
+        "lastPort": "Huangpu",
+        "lastPortCountry": "China",
+        "lastPortDepartureTime": "2026-12-31T05:11:54Z",
+        "lastPortLocode": "CNHUA",
+        "locode": "CNDGG",
+        "portCountry": "China"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "A",
+        "dimA": 5,
+        "dimB": 5,
+        "dimC": 5,
+        "dimD": 5,
+        "imo": 1111111,
+        "length": 10,
+        "mmsi": 1111111,
+        "name": "NET-LX-D5-P1",
+        "typeOfShipAndCargo": 0,
+        "updateTime": "2026-11-23T13:55:41Z",
+        "width": 10
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": null,
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2026-11-14T10:03:22Z"
+      },
+      "geoDetails": {
+        "area": "Bo Hai",
+        "status": "moving",
+        "timeOfATChange": "2026-11-14T10:04:22Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Tuzla",
+        "lastPortCountry": "Turkiye",
+        "lastPortDepartureTime": "2025-10-10T19:16:12Z",
+        "lastPortLocode": "TRTUZ"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "passenger_ships",
+        "callsign": "",
+        "dimA": 13,
+        "dimB": 111,
+        "dimC": 10,
+        "dimD": 9,
+        "flag": "China",
+        "imo": 1111111,
+        "length": 124,
+        "mmsi": 413786099,
+        "name": "CHUTIANCHANJIANGRUGE",
+        "typeOfShipAndCargo": 60,
+        "updateTime": "2026-10-28T04:53:05Z",
+        "width": 19
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "MAOPING",
+        "draught": 3,
+        "eta": "2027-01-02T23:30:00Z",
+        "source": "T-AIS",
+        "updateTime": "2027-01-01T19:10:05Z"
+      },
+      "geoDetails": {
+        "area": "China",
+        "status": "moving",
+        "timeOfATChange": "2027-01-01T03:34:21Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Chongqing",
+        "lastPortCountry": "China",
+        "lastPortDepartureTime": "2026-12-31T14:25:47Z",
+        "lastPortLocode": "CNCQI"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "coast_guard_ships",
+        "callsign": "BTXU",
+        "dimA": 10,
+        "dimB": 18,
+        "dimC": 1,
+        "dimD": 5,
+        "flag": "China",
+        "imo": 1111111,
+        "length": 28,
+        "mmsi": 413015180,
+        "name": "HAIXUN15036",
+        "typeOfShipAndCargo": 55,
+        "updateTime": "2022-07-06T04:40:26Z",
+        "width": 6
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "HUANG HUA",
+        "draught": 1.8,
+        "eta": "2026-12-16T17:30:00Z",
+        "source": "T-AIS",
+        "updateTime": "2026-12-30T21:37:48Z"
+      },
+      "geoDetails": {
+        "area": "Bo Hai",
+        "currentBerth": "Huanghua Port",
+        "currentPort": "Huanghua",
+        "currentPortLocode": "CNHHA",
+        "portCountry": "China",
+        "status": "moored",
+        "timeOfATChange": "2026-12-16T09:30:00Z"
+      },
+      "msg27": {
+        "cog": 0,
+        "hdg": 511,
+        "lat": 38.315,
+        "lon": 117.87833333333333,
+        "navStatus": 5,
+        "rot": 128,
+        "sog": 0,
+        "src": "S-AIS",
+        "timeReceived": "2027-01-02T01:00:31Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "destination": "Huanghua",
+        "lastPort": "Huanghua",
+        "lastPortCountry": "China",
+        "lastPortDepartureTime": "2027-01-01T17:46:40Z",
+        "lastPortLocode": "CNHHA",
+        "locode": "CNHHA",
+        "portCountry": "China"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "tugboats",
+        "callsign": "8TRQ",
+        "dimA": 0,
+        "dimB": 17,
+        "dimC": 0,
+        "dimD": 6,
+        "imo": 1111111,
+        "length": 17,
+        "name": "GODAVARI",
+        "typeOfShipAndCargo": 52,
+        "updateTime": "2022-03-27T12:56:16Z",
+        "width": 6
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "MUM",
+        "draught": 2.6,
+        "eta": "2018-01-04T00:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2017-12-13T04:06:28Z"
+      },
+      "geoDetails": {
+        "area": "Laccadive Sea",
+        "status": "moving",
+        "timeOfATChange": "2017-12-13T04:02:54Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "destination": "Mumbai",
+        "lastPort": "Mumbai",
+        "lastPortCountry": "India",
+        "lastPortDepartureTime": "2017-12-07T06:02:41Z",
+        "lastPortLocode": "INBOM",
+        "locode": "INBOM",
+        "portCountry": "India"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "cargo_ships",
+        "callsign": "UUBG3",
+        "dimA": 0,
+        "dimB": 94,
+        "dimC": 6,
+        "dimD": 7,
+        "flag": "Ukraine",
+        "imo": 1111111,
+        "length": 94,
+        "mmsi": 272747000,
+        "name": "BRAVATTEN",
+        "typeOfShipAndCargo": 70,
+        "updateTime": "2020-05-27T13:37:31Z",
+        "width": 13
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "KHERSON",
+        "draught": 1.8,
+        "eta": "2022-12-31T12:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2022-09-20T08:06:35Z"
+      },
+      "geoDetails": {
+        "area": "Mediterranean Sea",
+        "currentBerth": "Kherson Port",
+        "currentPort": "Kherson",
+        "currentPortLocode": "UAKHE",
+        "portCountry": "Ukraine",
+        "status": "moored",
+        "timeOfATChange": "2022-08-10T07:40:57Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "destination": "Kherson",
+        "lastPort": "Kherson",
+        "lastPortCountry": "Ukraine",
+        "lastPortDepartureTime": "2022-09-20T20:16:54Z",
+        "lastPortLocode": "UAKHE",
+        "locode": "UAKHE",
+        "portCountry": "Ukraine"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "8TRO",
+        "dimA": 0,
+        "dimB": 18,
+        "dimC": 0,
+        "dimD": 6,
+        "flag": "India",
+        "imo": 1111111,
+        "length": 18,
+        "mmsi": 419901136,
+        "name": "SANT GYANESHWAR",
+        "typeOfShipAndCargo": 90,
+        "updateTime": "2016-03-31T09:34:53Z",
+        "width": 6
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "MUM",
+        "draught": 1.3,
+        "eta": "2016-01-04T00:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2016-05-08T11:29:32Z"
+      },
+      "geoDetails": {
+        "area": "Arabian Sea",
+        "status": "waiting",
+        "timeOfATChange": "2016-05-08T10:28:52Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "destination": "Mumbai",
+        "lastPort": "Mumbai",
+        "lastPortCountry": "India",
+        "lastPortDepartureTime": "2016-05-08T10:28:52Z",
+        "lastPortLocode": "INBOM",
+        "locode": "INBOM",
+        "portCountry": "India"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "tugboats",
+        "callsign": "",
+        "dimA": 21,
+        "dimB": 36,
+        "dimC": 6,
+        "dimD": 10,
+        "flag": "Russia",
+        "imo": 1111111,
+        "length": 57,
+        "mmsi": 273111111,
+        "name": "SB-738",
+        "typeOfShipAndCargo": 52,
+        "updateTime": "2021-04-28T04:19:33Z",
+        "width": 16
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "SEA",
+        "draught": 3.2,
+        "eta": "2019-07-19T15:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2019-07-04T03:33:41Z"
+      },
+      "geoDetails": {
+        "area": "Caspian Sea",
+        "status": "moving",
+        "timeOfATChange": "2019-07-04T06:37:17Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "cargo_ships",
+        "callsign": "LW3331",
+        "dimA": 38,
+        "dimB": 15,
+        "dimC": 5,
+        "dimD": 6,
+        "flag": "Argentina",
+        "imo": 1111111,
+        "length": 53,
+        "mmsi": 701006271,
+        "name": "PARANA",
+        "typeOfShipAndCargo": 70,
+        "updateTime": "2022-01-01T05:50:42Z",
+        "width": 11
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "DIQUE LUJAN",
+        "draught": 3,
+        "eta": "2027-02-01T13:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2026-12-22T06:35:52Z"
+      },
+      "geoDetails": {
+        "area": "Argentina",
+        "status": "waiting",
+        "timeOfATChange": "2026-12-18T05:07:42Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Zarate",
+        "lastPortCountry": "Argentina",
+        "lastPortDepartureTime": "2026-10-03T19:22:43Z",
+        "lastPortLocode": "ARZAE"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "cargo_ships",
+        "callsign": "A",
+        "dimA": 135,
+        "dimB": 16,
+        "dimC": 9,
+        "dimD": 11,
+        "imo": 1111111,
+        "length": 151,
+        "name": "A",
+        "typeOfShipAndCargo": 70,
+        "updateTime": "2018-04-18T07:54:06Z",
+        "width": 20
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "LAS PALMAS",
+        "draught": 8.1,
+        "eta": "2016-06-13T06:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2016-08-10T12:57:07Z"
+      },
+      "geoDetails": {
+        "area": "Bay of Biscay",
+        "status": "moving",
+        "timeOfATChange": "2018-04-18T07:52:00Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "destination": "Las Palmas",
+        "locode": "ESLPA",
+        "portCountry": "Spain"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "pleasure_crafts",
+        "callsign": "ABCD",
+        "dimA": 5,
+        "dimB": 5,
+        "dimC": 1,
+        "dimD": 2,
+        "imo": 1111111,
+        "length": 10,
+        "mmsi": 983192076,
+        "name": "PASCOE",
+        "typeOfShipAndCargo": 37,
+        "updateTime": "2017-06-10T17:40:24Z",
+        "width": 3
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "TEST",
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2021-08-07T07:43:28Z"
+      },
+      "geoDetails": {
+        "area": "Mediterranean Sea",
+        "status": "moving",
+        "timeOfATChange": "2018-09-24T12:08:51Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": 174,
+        "shipDBName": "Roland 10",
+        "shipType": "service_ship>dredger",
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Beaulieu-sur-Mer",
+        "lastPortCountry": "France",
+        "lastPortDepartureTime": "2018-09-23T14:01:43Z",
+        "lastPortLocode": "FRBZM"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "AUNQ",
+        "dimA": 10,
+        "dimB": 14,
+        "dimC": 5,
+        "dimD": 1,
+        "imo": 1111111,
+        "length": 24,
+        "mmsi": 41907540,
+        "name": "DANSTAR",
+        "typeOfShipAndCargo": 90,
+        "updateTime": "2016-10-05T06:20:24Z",
+        "width": 6
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": null,
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2016-10-09T04:28:17Z"
+      },
+      "geoDetails": {
+        "area": "Gulf of Kutch",
+        "status": "moving",
+        "timeOfATChange": "2016-10-06T20:26:23Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "8URR",
+        "dimA": 32,
+        "dimB": 20,
+        "dimC": 6,
+        "dimD": 5,
+        "flag": "India",
+        "imo": 1111111,
+        "length": 52,
+        "mmsi": 419000008,
+        "name": "M.V.RIVER PEARL 2",
+        "typeOfShipAndCargo": 90,
+        "updateTime": "2022-01-13T03:53:09Z",
+        "width": 11
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "KOLKATAA",
+        "draught": 2.1,
+        "eta": "2022-01-07T08:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2021-09-16T06:23:56Z"
+      },
+      "geoDetails": {
+        "area": "India",
+        "currentBerth": "Kolkata Port",
+        "currentPort": "Kolkata",
+        "currentPortLocode": "INCCU",
+        "portCountry": "India",
+        "status": "moored",
+        "timeOfATChange": "2021-09-16T06:32:43Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Kolkata",
+        "lastPortCountry": "India",
+        "lastPortDepartureTime": "2021-09-16T18:46:19Z",
+        "lastPortLocode": "INCCU"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "ESN",
+        "dimA": 0,
+        "dimB": 0,
+        "dimC": 0,
+        "dimD": 0,
+        "imo": 1111111,
+        "length": 0,
+        "name": "ESN",
+        "typeOfShipAndCargo": 0,
+        "updateTime": "2019-08-29T14:52:16Z",
+        "width": 0
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": null,
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2017-01-18T16:03:18Z"
+      },
+      "geoDetails": {
+        "area": "France",
+        "status": "waiting",
+        "timeOfATChange": "2019-08-28T14:41:00Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Toulon",
+        "lastPortCountry": "France",
+        "lastPortDepartureTime": "2019-08-28T14:41:00Z",
+        "lastPortLocode": "FRTLN"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "BABA",
+        "dimA": 0,
+        "dimB": 0,
+        "dimC": 0,
+        "dimD": 0,
+        "flag": "Indonesia",
+        "imo": 1111111,
+        "length": 0,
+        "mmsi": 525222320,
+        "name": "DAVAO DE SUR",
+        "typeOfShipAndCargo": 0,
+        "updateTime": "2017-02-27T01:56:15Z",
+        "width": 0
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": null,
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2017-03-02T09:33:34Z"
+      },
+      "geoDetails": {
+        "area": "Java Sea",
+        "currentBerth": "Surabaya Port",
+        "currentPort": "Surabaya",
+        "currentPortLocode": "IDSUB",
+        "portCountry": "Indonesia",
+        "status": "moored",
+        "timeOfATChange": "2017-02-02T10:20:21Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Surabaya",
+        "lastPortCountry": "Indonesia",
+        "lastPortDepartureTime": "2017-03-02T21:44:32Z",
+        "lastPortLocode": "IDSUB"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "cargo_ships",
+        "callsign": "8TMK",
+        "dimA": 50,
+        "dimB": 20,
+        "dimC": 7,
+        "dimD": 7,
+        "flag": "India",
+        "imo": 1111111,
+        "length": 70,
+        "mmsi": 419901005,
+        "name": "M.V. ABHISHREE",
+        "typeOfShipAndCargo": 70,
+        "updateTime": "2019-11-01T17:10:54Z",
+        "width": 14
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "NAULAKHI",
+        "draught": 1.5,
+        "eta": "2019-11-14T06:29:00Z",
+        "source": "T-AIS",
+        "updateTime": "2020-03-24T05:31:38Z"
+      },
+      "geoDetails": {
+        "area": "Arabian Sea",
+        "status": "moving",
+        "timeOfATChange": "2019-11-15T13:18:37Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Mumbai",
+        "lastPortCountry": "India",
+        "lastPortDepartureTime": "2019-11-15T09:06:38Z",
+        "lastPortLocode": "INBOM"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "cargo_ships",
+        "callsign": "3WP4",
+        "dimA": 0,
+        "dimB": 0,
+        "dimC": 0,
+        "dimD": 0,
+        "imo": 1111111,
+        "length": 0,
+        "name": "TAN CANG P4",
+        "typeOfShipAndCargo": 70,
+        "updateTime": "2018-02-09T10:02:01Z",
+        "width": 0
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": null,
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2017-03-11T02:42:15Z"
+      },
+      "geoDetails": {
+        "area": "South China Sea",
+        "currentBerth": "Vung Tau Port",
+        "currentPort": "Cai Mep",
+        "currentPortLocode": "VNCMT",
+        "portCountry": "Vietnam",
+        "status": "moored",
+        "timeOfATChange": "2018-02-09T09:48:46Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Cai Mep",
+        "lastPortCountry": "Vietnam",
+        "lastPortDepartureTime": "2018-02-09T22:04:13Z",
+        "lastPortLocode": "VNCMT"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "",
+        "dimA": 0,
+        "dimB": 0,
+        "dimC": 0,
+        "dimD": 0,
+        "imo": 1111111,
+        "length": 0,
+        "mmsi": 222999999,
+        "name": "FRENCH WARSHIP",
+        "typeOfShipAndCargo": 0,
+        "updateTime": "2021-05-18T02:05:22Z",
+        "width": 0
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "",
+        "draught": null,
+        "eta": "2018-01-01T00:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2017-08-09T13:35:47Z"
+      },
+      "geoDetails": {
+        "area": "Malaysia",
+        "status": "moving",
+        "timeOfATChange": "2018-03-21T14:36:25Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Djibouti",
+        "lastPortCountry": "Djibouti",
+        "lastPortDepartureTime": "2018-03-21T14:36:25Z",
+        "lastPortLocode": "DJJIB"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "8TZF",
+        "dimA": 0,
+        "dimB": 69,
+        "dimC": 0,
+        "dimD": 13,
+        "imo": 1111111,
+        "length": 69,
+        "name": "OM DATTA JALARANI",
+        "typeOfShipAndCargo": 90,
+        "updateTime": "2021-01-20T08:12:14Z",
+        "width": 13
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "SIKKA",
+        "draught": 2.2,
+        "eta": "2017-05-24T00:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2017-05-25T13:45:56Z"
+      },
+      "geoDetails": {
+        "area": "Arabian Sea",
+        "currentBerth": "Porbandar Port",
+        "currentPort": "Porbandar",
+        "currentPortLocode": "INPBD",
+        "portCountry": "India",
+        "status": "moored",
+        "timeOfATChange": "2021-01-20T07:35:14Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "destination": "Sikka",
+        "lastPort": "Porbandar",
+        "lastPortCountry": "India",
+        "lastPortDepartureTime": "2021-01-20T20:15:23Z",
+        "lastPortLocode": "INPBD",
+        "locode": "INSIK",
+        "portCountry": "India"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "cargo_ships",
+        "callsign": "TC",
+        "dimA": 120,
+        "dimB": 30,
+        "dimC": 10,
+        "dimD": 10,
+        "flag": "Turkiye",
+        "imo": 1111111,
+        "length": 150,
+        "mmsi": 271000000,
+        "name": "EDEL",
+        "typeOfShipAndCargo": 70,
+        "updateTime": "2017-08-04T11:56:03Z",
+        "width": 20
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "",
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2017-08-08T14:40:48Z"
+      },
+      "geoDetails": {
+        "area": "Turkey",
+        "currentBerth": "Tuzla Port",
+        "currentPort": "Tuzla",
+        "currentPortLocode": "TRTUZ",
+        "portCountry": "Turkiye",
+        "status": "moored",
+        "timeOfATChange": "2017-08-04T12:17:00Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Tuzla",
+        "lastPortCountry": "Turkiye",
+        "lastPortDepartureTime": "2017-08-11T22:28:43Z",
+        "lastPortLocode": "TRTUZ"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "cargo_ships",
+        "callsign": "D11233",
+        "dimA": 40,
+        "dimB": 10,
+        "dimC": 5,
+        "dimD": 5,
+        "imo": 1111111,
+        "length": 50,
+        "name": "M.V. JAL KAMAL",
+        "typeOfShipAndCargo": 70,
+        "updateTime": "2020-02-09T04:56:57Z",
+        "width": 10
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "MUMBAI",
+        "draught": 2.5,
+        "eta": "2018-01-22T00:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2018-01-29T14:05:46Z"
+      },
+      "geoDetails": {
+        "area": "Arabian Sea",
+        "status": "moving",
+        "timeOfATChange": "2020-02-09T04:54:17Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "destination": "Mumbai",
+        "lastPort": "Mumbai",
+        "lastPortCountry": "India",
+        "lastPortDepartureTime": "2020-02-09T04:54:17Z",
+        "lastPortLocode": "INBOM",
+        "locode": "INBOM",
+        "portCountry": "India"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "B",
+        "aisShiptype": "fishing_boats",
+        "callsign": "QHUONG",
+        "dimA": 16,
+        "dimB": 10,
+        "dimC": 4,
+        "dimD": 2,
+        "flag": "Vietnam",
+        "imo": 1111111,
+        "length": 26,
+        "mmsi": 574561591,
+        "name": "THU MUA DUY A 30",
+        "typeOfShipAndCargo": 30,
+        "updateTime": "2026-09-17T14:53:28Z",
+        "width": 6
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "",
+        "draught": null,
+        "eta": "2026-12-31T00:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2026-09-21T03:44:17Z"
+      },
+      "geoDetails": {
+        "area": "South China Sea",
+        "status": "moving",
+        "timeOfATChange": "2026-09-17T19:35:19Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "cargo_ships",
+        "callsign": "AWWI",
+        "dimA": 61,
+        "dimB": 16,
+        "dimC": 9,
+        "dimD": 6,
+        "flag": "India",
+        "imo": 1111111,
+        "length": 77,
+        "mmsi": 419001319,
+        "name": "M.V.AAI",
+        "typeOfShipAndCargo": 70,
+        "updateTime": "2021-03-20T05:11:57Z",
+        "width": 15
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "KOLKATA",
+        "draught": 2.5,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2026-10-15T11:27:36Z"
+      },
+      "geoDetails": {
+        "area": "Bay of Bengal",
+        "status": "moving",
+        "timeOfATChange": "2026-10-15T11:15:57Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "destination": "Kolkata",
+        "lastPort": "Kolkata",
+        "lastPortCountry": "India",
+        "lastPortDepartureTime": "2026-11-11T06:09:03Z",
+        "lastPortLocode": "INCCU",
+        "locode": "INCCU",
+        "portCountry": "India"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "cargo_ships",
+        "callsign": "D11233",
+        "dimA": 50,
+        "dimB": 8,
+        "dimC": 6,
+        "dimD": 4,
+        "flag": "India",
+        "imo": 1111111,
+        "length": 58,
+        "mmsi": 419900703,
+        "name": "JEET-II",
+        "typeOfShipAndCargo": 70,
+        "updateTime": "2021-04-18T01:31:51Z",
+        "width": 10
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "MUM",
+        "draught": 3.6,
+        "eta": "2018-01-14T07:06:00Z",
+        "source": "T-AIS",
+        "updateTime": "2018-05-15T16:44:41Z"
+      },
+      "geoDetails": {
+        "area": "Arabian Sea",
+        "status": "moving",
+        "timeOfATChange": "2022-11-08T03:30:26Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "destination": "Mumbai",
+        "locode": "INBOM",
+        "portCountry": "India"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "BE47419",
+        "dimA": 0,
+        "dimB": 0,
+        "dimC": 0,
+        "dimD": 0,
+        "flag": "Jordan",
+        "imo": 1111111,
+        "length": 0,
+        "mmsi": 438384862,
+        "name": "SISCO2",
+        "typeOfShipAndCargo": 90,
+        "updateTime": "2018-04-02T17:49:57Z",
+        "width": 0
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "",
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2018-05-16T02:12:53Z"
+      },
+      "geoDetails": {
+        "area": "Gulf of Mexico",
+        "currentBerth": "Port O'Connor",
+        "currentPort": "Port O'Connor",
+        "currentPortLocode": "XXXXX",
+        "portCountry": "United States",
+        "status": "moored",
+        "timeOfATChange": "2018-08-26T21:05:57Z"
+      },
+      "msg27": {
+        "cog": 511,
+        "hdg": 511,
+        "lat": 28.315,
+        "lon": -96.67,
+        "navStatus": 0,
+        "rot": 128,
+        "sog": 0,
+        "src": "S-AIS",
+        "timeReceived": "2018-08-27T04:04:37Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Port Lavaca",
+        "lastPortCountry": "United States",
+        "lastPortDepartureTime": "2018-08-14T03:56:40Z",
+        "lastPortLocode": "USPLV"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "ABCD",
+        "dimA": 0,
+        "dimB": 0,
+        "dimC": 0,
+        "dimD": 0,
+        "flag": "Ukraine",
+        "imo": 1111111,
+        "length": 0,
+        "mmsi": 272111919,
+        "name": "EE",
+        "typeOfShipAndCargo": 0,
+        "updateTime": "2018-05-21T10:39:15Z",
+        "width": 0
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "",
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2018-05-21T12:10:44Z"
+      },
+      "geoDetails": {
+        "currentBerth": "Kherson Port",
+        "currentPort": "Kherson",
+        "currentPortLocode": "UAKHE",
+        "portCountry": "Ukraine",
+        "status": "moored",
+        "timeOfATChange": "2018-05-21T10:39:14Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Kherson",
+        "lastPortCountry": "Ukraine",
+        "lastPortDepartureTime": "2018-05-21T23:46:41Z",
+        "lastPortLocode": "UAKHE"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "8TFB",
+        "dimA": 26,
+        "dimB": 12,
+        "dimC": 5,
+        "dimD": 6,
+        "imo": 1111111,
+        "length": 38,
+        "name": "MALDAR III",
+        "typeOfShipAndCargo": 90,
+        "updateTime": "2021-08-31T03:14:53Z",
+        "width": 11
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "MUMBAI",
+        "draught": 2.5,
+        "eta": "2020-03-17T08:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2020-06-11T12:44:41Z"
+      },
+      "geoDetails": {
+        "area": "Laccadive Sea",
+        "status": "moving",
+        "timeOfATChange": "2021-08-31T03:08:26Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "destination": "Mumbai",
+        "lastPort": "Mumbai",
+        "lastPortCountry": "India",
+        "lastPortDepartureTime": "2020-07-12T02:12:56Z",
+        "lastPortLocode": "INBOM",
+        "locode": "INBOM",
+        "portCountry": "India"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "CNAB9",
+        "dimA": 0,
+        "dimB": 0,
+        "dimC": 0,
+        "dimD": 0,
+        "flag": "Morocco",
+        "imo": 1111111,
+        "length": 0,
+        "mmsi": 242880300,
+        "name": "TITAN",
+        "typeOfShipAndCargo": 0,
+        "updateTime": "2019-07-17T08:25:43Z",
+        "width": 0
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "",
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2026-07-22T12:14:59Z"
+      },
+      "geoDetails": {
+        "area": "West Africa",
+        "currentBerth": "Casablanca Port",
+        "currentPort": "Casablanca",
+        "currentPortLocode": "MACAS",
+        "portCountry": "Morocco",
+        "status": "moored",
+        "timeOfATChange": "2023-02-13T15:17:18Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Casablanca",
+        "lastPortCountry": "Morocco",
+        "lastPortDepartureTime": "2026-09-09T18:19:38Z",
+        "lastPortLocode": "MACAS"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "fishing_boats",
+        "callsign": "1234567",
+        "dimA": 0,
+        "dimB": 0,
+        "dimC": 0,
+        "dimD": 0,
+        "flag": "Turkiye",
+        "imo": 1111111,
+        "length": 0,
+        "mmsi": 271000413,
+        "name": "YARD413",
+        "typeOfShipAndCargo": 30,
+        "updateTime": "2019-10-21T08:20:48Z",
+        "width": 0
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "IZMIR",
+        "draught": 10,
+        "eta": "2020-01-01T01:01:00Z",
+        "source": "T-AIS",
+        "updateTime": "2019-10-23T11:03:46Z"
+      },
+      "geoDetails": {
+        "area": "Turkey",
+        "status": "moving",
+        "timeOfATChange": "2023-01-17T08:22:50Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "destination": "Izmir",
+        "locode": "TRIZM",
+        "portCountry": "Turkiye"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "cargo_ships",
+        "callsign": "UUBG3",
+        "dimA": 0,
+        "dimB": 94,
+        "dimC": 0,
+        "dimD": 13,
+        "imo": 1111111,
+        "length": 94,
+        "mmsi": 27274700,
+        "name": "SVYATIY.PETRO",
+        "typeOfShipAndCargo": 70,
+        "updateTime": "2019-11-12T15:04:05Z",
+        "width": 13
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "ZAPOROZHYE",
+        "draught": 1.8,
+        "eta": "2019-11-15T00:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2019-11-13T19:43:22Z"
+      },
+      "geoDetails": {
+        "area": "Ukraine",
+        "status": "moving",
+        "timeOfATChange": "2019-11-13T17:53:27Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Kherson",
+        "lastPortCountry": "Ukraine",
+        "lastPortDepartureTime": "2019-11-13T19:17:37Z",
+        "lastPortLocode": "UAKHE"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "",
+        "dimA": 0,
+        "dimB": 0,
+        "dimC": 0,
+        "dimD": 0,
+        "flag": "Russia",
+        "imo": 1111111,
+        "length": 0,
+        "mmsi": 273111111,
+        "name": "NOT DEFINED",
+        "typeOfShipAndCargo": 0,
+        "updateTime": "2021-04-28T04:19:33Z",
+        "width": 0
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "",
+        "draught": null,
+        "eta": "2021-01-01T01:01:00Z",
+        "source": "T-AIS",
+        "updateTime": "2020-07-28T07:42:03Z"
+      },
+      "geoDetails": {
+        "area": "Germany",
+        "status": "moored",
+        "timeOfATChange": "2020-07-27T13:21:22Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "dredgers",
+        "callsign": "AAAA",
+        "dimA": 45,
+        "dimB": 5,
+        "dimC": 10,
+        "dimD": 10,
+        "imo": 1111111,
+        "length": 50,
+        "mmsi": 690000000,
+        "name": "ASTAKOS",
+        "typeOfShipAndCargo": 33,
+        "updateTime": "2022-01-27T14:45:07Z",
+        "width": 20
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "",
+        "draught": 1.5,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2026-11-10T13:42:28Z"
+      },
+      "geoDetails": {
+        "area": "Sea of Crete",
+        "status": "moving",
+        "timeOfATChange": "2026-11-09T11:20:15Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Perama",
+        "lastPortCountry": "Greece",
+        "lastPortDepartureTime": "2026-11-09T10:23:18Z",
+        "lastPortLocode": "GRPER"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "high-speed_crafts",
+        "callsign": "FTYG",
+        "dimA": 16,
+        "dimB": 17,
+        "dimC": 3,
+        "dimD": 4,
+        "imo": 1111111,
+        "length": 33,
+        "mmsi": 384000002,
+        "name": "HSI 325",
+        "typeOfShipAndCargo": 40,
+        "updateTime": "2021-01-28T07:12:34Z",
+        "width": 7
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "\\",
+        "draught": 1.8,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2021-08-18T17:11:58Z"
+      },
+      "geoDetails": {
+        "area": "Persian Gulf",
+        "status": "moving",
+        "timeOfATChange": "2021-08-18T16:20:52Z"
+      },
+      "msg27": {
+        "cog": 344,
+        "hdg": 511,
+        "lat": 28.113333333333333,
+        "lon": 48.635,
+        "navStatus": 5,
+        "rot": 128,
+        "sog": 0,
+        "src": "S-AIS",
+        "timeReceived": "2021-09-15T14:47:45Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Ras al Mishab",
+        "lastPortCountry": "Saudi Arabia",
+        "lastPortDepartureTime": "2021-08-10T15:05:30Z",
+        "lastPortLocode": "SARAM"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "cargo_ships",
+        "callsign": "LW2815",
+        "dimA": 22,
+        "dimB": 5,
+        "dimC": 3,
+        "dimD": 4,
+        "flag": "Argentina",
+        "imo": 1111111,
+        "length": 27,
+        "mmsi": 701001046,
+        "name": "FORTALEZA",
+        "typeOfShipAndCargo": 70,
+        "updateTime": "2021-02-26T19:04:57Z",
+        "width": 7
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "CORPUS",
+        "draught": null,
+        "eta": null,
+        "source": "S-AIS",
+        "updateTime": "2026-08-05T19:28:48Z"
+      },
+      "geoDetails": {
+        "area": "Argentina",
+        "status": "waiting",
+        "timeOfATChange": "2026-10-09T18:25:53Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "destination": "Corpus Christi",
+        "locode": "USCRP",
+        "portCountry": "United States"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "AVRZ",
+        "dimA": 35,
+        "dimB": 70,
+        "dimC": 20,
+        "dimD": 5,
+        "flag": "India",
+        "imo": 1111111,
+        "length": 105,
+        "mmsi": 419000511,
+        "name": "J186",
+        "typeOfShipAndCargo": 0,
+        "updateTime": "2023-04-25T15:01:21Z",
+        "width": 25
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "",
+        "draught": 6,
+        "eta": "2023-03-23T00:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2023-04-26T13:03:52Z"
+      },
+      "geoDetails": {
+        "area": "South Asia",
+        "currentBerth": "Visakhapatnam Port",
+        "currentPort": "Visakhapatnam",
+        "currentPortLocode": "INVTZ",
+        "portCountry": "India",
+        "status": "moored",
+        "timeOfATChange": "2023-04-20T11:13:33Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Visakhapatnam",
+        "lastPortCountry": "India",
+        "lastPortDepartureTime": "2023-04-27T01:27:21Z",
+        "lastPortLocode": "INVTZ"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "A4LL",
+        "dimA": 75,
+        "dimB": 0,
+        "dimC": 13,
+        "dimD": 0,
+        "flag": "Oman",
+        "imo": 1111111,
+        "length": 75,
+        "mmsi": 461000404,
+        "name": "KHASAB",
+        "typeOfShipAndCargo": 35,
+        "updateTime": "2021-05-24T02:24:00Z",
+        "width": 13
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "",
+        "draught": 12.6,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2021-05-30T01:26:04Z"
+      },
+      "geoDetails": {
+        "area": "Oman",
+        "status": "waiting",
+        "timeOfATChange": "2021-05-24T02:24:23Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "",
+        "dimA": 0,
+        "dimB": 0,
+        "dimC": 0,
+        "dimD": 0,
+        "flag": "Ukraine",
+        "imo": 1111111,
+        "length": 0,
+        "mmsi": 272795000,
+        "name": "PROBA",
+        "typeOfShipAndCargo": 0,
+        "updateTime": "2021-07-19T00:31:33Z",
+        "width": 0
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "",
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2021-06-18T10:02:49Z"
+      },
+      "geoDetails": {
+        "area": "Bosporus",
+        "status": "moving",
+        "timeOfATChange": "2021-06-18T16:16:06Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Kherson",
+        "lastPortCountry": "Ukraine",
+        "lastPortDepartureTime": "2021-06-29T13:12:33Z",
+        "lastPortLocode": "UAKHE"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "pilot_vessels",
+        "callsign": "01002",
+        "dimA": 18,
+        "dimB": 13,
+        "dimC": 3,
+        "dimD": 3,
+        "imo": 1111111,
+        "length": 31,
+        "mmsi": 21106868,
+        "name": "01002....4582",
+        "typeOfShipAndCargo": 50,
+        "updateTime": "2024-12-04T11:49:45Z",
+        "width": 6
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "",
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2025-04-03T07:27:37Z"
+      },
+      "geoDetails": {
+        "area": "Yellow Sea",
+        "status": "moving",
+        "timeOfATChange": "2025-04-01T03:52:06Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Shidao",
+        "lastPortCountry": "China",
+        "lastPortDepartureTime": "2025-04-01T03:57:23Z",
+        "lastPortLocode": "CNSHD"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "cargo_ships",
+        "callsign": "V4ZT",
+        "dimA": 133,
+        "dimB": 42,
+        "dimC": 13,
+        "dimD": 13,
+        "imo": 1111111,
+        "length": 175,
+        "mmsi": 222111000,
+        "name": "WIN",
+        "typeOfShipAndCargo": 70,
+        "updateTime": "2023-06-26T07:49:39Z",
+        "width": 26
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "CAPETOWN",
+        "draught": 6.5,
+        "eta": "2023-04-25T07:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2023-06-26T09:35:29Z"
+      },
+      "geoDetails": {
+        "area": "Ukraine",
+        "status": "waiting",
+        "timeOfATChange": "2023-05-26T09:03:12Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "destination": "Cape Town",
+        "lastPort": "Chornomorsk",
+        "lastPortCountry": "Ukraine",
+        "lastPortDepartureTime": "2021-12-17T08:30:53Z",
+        "lastPortLocode": "UAILK",
+        "locode": "ZACPT",
+        "portCountry": "South Africa"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "TBOE",
+        "dimA": 0,
+        "dimB": 0,
+        "dimC": 0,
+        "dimD": 0,
+        "flag": "Turkiye",
+        "imo": 1111111,
+        "length": 0,
+        "mmsi": 271035204,
+        "name": "TURKISH WARSHIP 1",
+        "typeOfShipAndCargo": 90,
+        "updateTime": "2026-03-27T10:58:08Z",
+        "width": 0
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "0",
+        "draught": null,
+        "eta": "2026-01-01T01:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2026-03-28T11:28:18Z"
+      },
+      "geoDetails": {
+        "area": "INDIAN OCEAN",
+        "status": "moving",
+        "timeOfATChange": "2024-07-29T05:39:20Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Istanbul",
+        "lastPortCountry": "Turkiye",
+        "lastPortDepartureTime": "2024-07-29T07:03:47Z",
+        "lastPortLocode": "TRIST"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "US",
+        "dimA": 0,
+        "dimB": 0,
+        "dimC": 0,
+        "dimD": 0,
+        "flag": "United States",
+        "imo": 1111111,
+        "length": 0,
+        "mmsi": 368926612,
+        "name": "US GOVT VESSEL",
+        "typeOfShipAndCargo": 0,
+        "updateTime": "2025-11-10T20:06:37Z",
+        "width": 0
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "",
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2025-11-24T14:44:09Z"
+      },
+      "geoDetails": {
+        "area": "Chesapeake Bay",
+        "status": "moving",
+        "timeOfATChange": "2025-11-11T18:53:34Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Port Canaveral",
+        "lastPortCountry": "United States",
+        "lastPortDepartureTime": "2025-11-11T19:02:23Z",
+        "lastPortLocode": "USPCV"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "coast_guard_ships",
+        "callsign": "4QPS",
+        "dimA": 0,
+        "dimB": 0,
+        "dimC": 0,
+        "dimD": 0,
+        "imo": 1111111,
+        "length": 0,
+        "mmsi": 222998000,
+        "name": "CG 60",
+        "typeOfShipAndCargo": 55,
+        "updateTime": "2022-11-26T09:17:59Z",
+        "width": 0
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "COLOMBO",
+        "draught": 3.8,
+        "eta": "2025-01-01T01:01:00Z",
+        "source": "T-AIS",
+        "updateTime": "2025-03-04T01:09:23Z"
+      },
+      "geoDetails": {
+        "area": "Laccadive Sea",
+        "currentAnchorage": "Colombo Anchorage",
+        "status": "anchorage",
+        "timeOfATChange": "2025-03-04T01:40:42Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "destination": "Colombo",
+        "lastPort": "Colombo",
+        "lastPortCountry": "Sri Lanka",
+        "lastPortDepartureTime": "2024-12-31T02:01:40Z",
+        "lastPortLocode": "LKCMB",
+        "locode": "LKCMB",
+        "portCountry": "Sri Lanka"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "4QRH",
+        "dimA": 0,
+        "dimB": 0,
+        "dimC": 0,
+        "dimD": 0,
+        "flag": "Germany",
+        "imo": 1111111,
+        "length": 0,
+        "mmsi": 211110000,
+        "name": "SL NAVY SHIP P702",
+        "typeOfShipAndCargo": 90,
+        "updateTime": "2022-10-23T09:25:16Z",
+        "width": 0
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "",
+        "draught": null,
+        "eta": "2023-01-01T01:01:00Z",
+        "source": "T-AIS",
+        "updateTime": "2022-10-23T09:55:05Z"
+      },
+      "geoDetails": {
+        "area": "Sri Lanka",
+        "status": "waiting",
+        "timeOfATChange": "2022-10-23T09:25:24Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "4QRF",
+        "dimA": 0,
+        "dimB": 0,
+        "dimC": 0,
+        "dimD": 0,
+        "flag": "Germany",
+        "imo": 1111111,
+        "length": 0,
+        "mmsi": 211110000,
+        "name": "SLNS SAYURA",
+        "typeOfShipAndCargo": 35,
+        "updateTime": "2023-02-12T14:57:23Z",
+        "width": 0
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "",
+        "draught": 4.5,
+        "eta": "2025-01-01T01:01:00Z",
+        "source": "T-AIS",
+        "updateTime": "2024-11-10T11:30:05Z"
+      },
+      "geoDetails": {
+        "area": "INDIAN OCEAN",
+        "status": "moving",
+        "timeOfATChange": "2024-11-10T01:11:33Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Colombo",
+        "lastPortCountry": "Sri Lanka",
+        "lastPortDepartureTime": "2024-11-10T02:11:23Z",
+        "lastPortLocode": "LKCMB"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "TBDL",
+        "dimA": 0,
+        "dimB": 0,
+        "dimC": 0,
+        "dimD": 0,
+        "flag": "Turkiye",
+        "imo": 1111111,
+        "length": 0,
+        "mmsi": 271035135,
+        "name": "TURK HARP GEMISI",
+        "typeOfShipAndCargo": 0,
+        "updateTime": "2024-07-31T04:22:10Z",
+        "width": 0
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "-",
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2024-08-21T18:28:27Z"
+      },
+      "geoDetails": {
+        "area": "Mediterranean Sea",
+        "status": "moving",
+        "timeOfATChange": "2024-08-21T17:51:11Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Golcuk",
+        "lastPortCountry": "Turkiye",
+        "lastPortDepartureTime": "2024-08-12T08:33:55Z",
+        "lastPortLocode": "TRGOK"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "coast_guard_ships",
+        "callsign": "TEST001",
+        "dimA": 45,
+        "dimB": 54,
+        "dimC": 7,
+        "dimD": 7,
+        "flag": "Pakistan",
+        "imo": 1111111,
+        "length": 99,
+        "mmsi": 463555555,
+        "name": "MILGEM",
+        "typeOfShipAndCargo": 55,
+        "updateTime": "2023-12-12T06:13:09Z",
+        "width": 14
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "IZMIR",
+        "draught": null,
+        "eta": "2023-12-05T10:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2023-12-27T16:58:33Z"
+      },
+      "geoDetails": {
+        "area": "Sea of Marmara",
+        "status": "moving",
+        "timeOfATChange": "2023-12-27T16:58:05Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "destination": "Izmir",
+        "lastPort": "Tuzla",
+        "lastPortCountry": "Turkiye",
+        "lastPortDepartureTime": "2023-12-25T06:46:06Z",
+        "lastPortLocode": "TRTUZ",
+        "locode": "TRIZM",
+        "portCountry": "Turkiye"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "fishing_boats",
+        "callsign": "EEEE",
+        "dimA": 20,
+        "dimB": 46,
+        "dimC": 10,
+        "dimD": 4,
+        "flag": "South Korea",
+        "imo": 1111111,
+        "length": 66,
+        "mmsi": 441111111,
+        "name": "AAAAAAAAAA",
+        "typeOfShipAndCargo": 30,
+        "updateTime": "2023-10-13T01:23:32Z",
+        "width": 14
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "ABIDJAN",
+        "draught": 8.6,
+        "eta": "2023-11-08T17:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2023-10-16T02:23:38Z"
+      },
+      "geoDetails": {
+        "area": "NORTH ATLANTIC OCEAN",
+        "currentBerth": "Mole 10 Fishing Terminal",
+        "currentPort": "Dakar",
+        "currentPortLocode": "SNDKR",
+        "portCountry": "Senegal",
+        "status": "moored",
+        "timeOfATChange": "2023-10-14T17:49:11Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "destination": "Abidjan",
+        "lastPort": "Dakar",
+        "lastPortCountry": "Senegal",
+        "lastPortDepartureTime": "2023-10-16T14:28:13Z",
+        "lastPortLocode": "SNDKR",
+        "locode": "CIABJ",
+        "portCountry": "Cote d'Ivoire"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "cargo_ships",
+        "callsign": "UBT05",
+        "dimA": 37,
+        "dimB": 45,
+        "dimC": 10,
+        "dimD": 2,
+        "flag": "Russia",
+        "imo": 1111111,
+        "length": 82,
+        "mmsi": 273286640,
+        "name": "TTESTT",
+        "typeOfShipAndCargo": 70,
+        "updateTime": "2024-06-20T03:05:16Z",
+        "width": 12
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "ST.PETERSBURG",
+        "draught": 2.4,
+        "eta": "2024-10-05T03:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2024-06-21T01:23:03Z"
+      },
+      "geoDetails": {
+        "area": "Russia",
+        "currentPort": "Vladivostok",
+        "currentPortLocode": "RUVVO",
+        "portCountry": "Russia",
+        "status": "moored",
+        "timeOfATChange": "2024-06-20T02:37:52Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "destination": "St. Petersburg",
+        "lastPort": "Vladivostok",
+        "lastPortCountry": "Russia",
+        "lastPortDepartureTime": "2024-06-21T13:34:13Z",
+        "lastPortLocode": "RUVVO",
+        "locode": "RULED",
+        "portCountry": "Russia"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "AWFA",
+        "dimA": 72,
+        "dimB": 91,
+        "dimC": 11,
+        "dimD": 7,
+        "flag": "India",
+        "imo": 1111111,
+        "length": 163,
+        "mmsi": 419000008,
+        "name": "T111",
+        "typeOfShipAndCargo": 0,
+        "updateTime": "2025-10-07T16:09:31Z",
+        "width": 18
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "2",
+        "draught": 9,
+        "eta": "2025-06-28T10:47:00Z",
+        "source": "T-AIS",
+        "updateTime": "2025-10-23T01:41:50Z"
+      },
+      "geoDetails": {
+        "area": "Arabian Sea",
+        "currentBerth": "Lions Gate",
+        "currentPort": "Mumbai",
+        "currentPortLocode": "INBOM",
+        "portCountry": "India",
+        "status": "moored",
+        "timeOfATChange": "2025-10-21T07:04:20Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Mumbai",
+        "lastPortCountry": "India",
+        "lastPortDepartureTime": "2025-10-23T13:51:05Z",
+        "lastPortLocode": "INBOM"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "towing_vessels",
+        "callsign": "DENEME",
+        "dimA": 5,
+        "dimB": 5,
+        "dimC": 5,
+        "dimD": 5,
+        "imo": 1111111,
+        "length": 10,
+        "mmsi": 456270875,
+        "name": "DENEMEE",
+        "typeOfShipAndCargo": 32,
+        "updateTime": "2024-11-13T12:14:47Z",
+        "width": 10
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "DENEME1",
+        "draught": 5,
+        "eta": "2024-11-14T20:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2024-11-13T12:44:48Z"
+      },
+      "geoDetails": {
+        "area": "Turkey",
+        "status": "moving",
+        "timeOfATChange": "2024-11-13T11:15:02Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "pleasure_crafts",
+        "callsign": "VRS8896",
+        "dimA": 12,
+        "dimB": 11,
+        "dimC": 1,
+        "dimD": 4,
+        "flag": "Hong Kong",
+        "imo": 1111111,
+        "length": 23,
+        "mmsi": 477991965,
+        "name": "MD141650",
+        "typeOfShipAndCargo": 37,
+        "updateTime": "2026-08-26T02:13:25Z",
+        "width": 5
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "",
+        "draught": 1.7,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2026-12-06T03:50:05Z"
+      },
+      "geoDetails": {
+        "area": "Malaysia",
+        "currentBerth": "Kuala Terengganu Port",
+        "currentPort": "Kuala Terengganu",
+        "currentPortLocode": "MYTGG",
+        "portCountry": "Malaysia",
+        "status": "moored",
+        "timeOfATChange": "2026-08-26T02:01:27Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Kuala Terengganu",
+        "lastPortCountry": "Malaysia",
+        "lastPortDepartureTime": "2026-12-06T15:52:37Z",
+        "lastPortLocode": "MYTGG"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "TST111",
+        "dimA": 10,
+        "dimB": 5,
+        "dimC": 3,
+        "dimD": 2,
+        "imo": 1111111,
+        "length": 15,
+        "mmsi": 222000222,
+        "name": "TURKISH SUBMARINE 8",
+        "typeOfShipAndCargo": 35,
+        "updateTime": "2025-04-04T10:14:16Z",
+        "width": 5
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "GOLCUK",
+        "draught": 10,
+        "eta": "2025-01-03T21:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2025-04-04T10:16:12Z"
+      },
+      "geoDetails": {
+        "area": "Sea of Marmara",
+        "status": "moving",
+        "timeOfATChange": "2025-01-16T21:24:48Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "destination": "Golcuk",
+        "locode": "TRGOK",
+        "portCountry": "Turkiye"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "coast_guard_ships",
+        "callsign": "4QPS",
+        "dimA": 0,
+        "dimB": 0,
+        "dimC": 0,
+        "dimD": 0,
+        "flag": "Sri Lanka",
+        "imo": 1111111,
+        "length": 0,
+        "mmsi": 417222440,
+        "name": "SLCGS SURAKSHA CG60",
+        "typeOfShipAndCargo": 55,
+        "updateTime": "2026-11-10T15:22:59Z",
+        "width": 0
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "COLOMBO",
+        "draught": 3.8,
+        "eta": "2027-01-01T01:01:00Z",
+        "source": "T-AIS",
+        "updateTime": "2026-11-25T12:57:06Z"
+      },
+      "geoDetails": {
+        "area": "Laccadive Sea",
+        "status": "moving",
+        "timeOfATChange": "2026-12-27T12:22:28Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "destination": "Colombo",
+        "lastPort": "Colombo",
+        "lastPortCountry": "Sri Lanka",
+        "lastPortDepartureTime": "2026-12-27T12:22:28Z",
+        "lastPortLocode": "LKCMB",
+        "locode": "LKCMB",
+        "portCountry": "Sri Lanka"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "TBZK",
+        "dimA": 0,
+        "dimB": 0,
+        "dimC": 0,
+        "dimD": 0,
+        "flag": "Turkiye",
+        "imo": 1111111,
+        "length": 0,
+        "mmsi": 271035122,
+        "name": "TCG ISTANBUL",
+        "typeOfShipAndCargo": 0,
+        "updateTime": "2025-04-04T11:21:25Z",
+        "width": 0
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "",
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2025-04-10T05:47:22Z"
+      },
+      "geoDetails": {
+        "area": "Egypt",
+        "status": "moving",
+        "timeOfATChange": "2025-04-10T02:18:03Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Jeddah",
+        "lastPortCountry": "Saudi Arabia",
+        "lastPortDepartureTime": "2025-04-08T13:35:28Z",
+        "lastPortLocode": "SAJED"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "B",
+        "aisShiptype": "fishing_boats",
+        "callsign": "0",
+        "dimA": 40,
+        "dimB": 10,
+        "dimC": 5,
+        "dimD": 3,
+        "flag": "China",
+        "imo": 1111111,
+        "length": 50,
+        "mmsi": 412418639,
+        "name": "ZHELINGYU58195",
+        "typeOfShipAndCargo": 30,
+        "updateTime": "2025-12-03T18:16:57Z",
+        "width": 8
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": null,
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2026-12-09T07:14:59Z"
+      },
+      "geoDetails": {
+        "area": "East China Sea",
+        "status": "moving",
+        "timeOfATChange": "2026-11-27T21:09:26Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "FW",
+        "dimA": 511,
+        "dimB": 511,
+        "dimC": 63,
+        "dimD": 63,
+        "flag": "France",
+        "imo": 1111111,
+        "length": 1022,
+        "mmsi": 228123459,
+        "name": "FRENCH WARSHIP",
+        "typeOfShipAndCargo": 35,
+        "updateTime": "2026-03-02T10:29:14Z",
+        "width": 126
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "?",
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2026-03-04T18:21:26Z"
+      },
+      "geoDetails": {
+        "area": "Norwegian Sea",
+        "status": "moving",
+        "timeOfATChange": "2026-03-04T18:12:37Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Bergen",
+        "lastPortCountry": "Norway",
+        "lastPortDepartureTime": "2026-03-02T15:29:12Z",
+        "lastPortLocode": "NOBGO"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "",
+        "dimA": 5,
+        "dimB": 5,
+        "dimC": 5,
+        "dimD": 5,
+        "flag": "Spain",
+        "imo": 1111111,
+        "length": 10,
+        "mmsi": 224102700,
+        "name": "AP CEUTA",
+        "typeOfShipAndCargo": 90,
+        "updateTime": "2025-09-18T10:40:08Z",
+        "width": 10
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "",
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2027-01-02T05:07:15Z"
+      },
+      "geoDetails": {
+        "area": "Spain",
+        "currentBerth": "Ceuta Port",
+        "currentPort": "Ceuta",
+        "currentPortLocode": "ESCEU",
+        "portCountry": "Spain",
+        "status": "moored",
+        "timeOfATChange": "2026-05-13T19:31:38Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Ceuta",
+        "lastPortCountry": "Spain",
+        "lastPortDepartureTime": "2026-02-07T19:41:39Z",
+        "lastPortLocode": "ESCEU"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "AAAA",
+        "dimA": 0,
+        "dimB": 0,
+        "dimC": 0,
+        "dimD": 0,
+        "flag": "Japan",
+        "imo": 1111111,
+        "length": 0,
+        "mmsi": 431000000,
+        "name": "AAA",
+        "typeOfShipAndCargo": 0,
+        "updateTime": "2025-12-17T02:49:45Z",
+        "width": 0
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "",
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2026-01-15T05:59:36Z"
+      },
+      "geoDetails": {
+        "area": "Japan",
+        "status": "waiting",
+        "timeOfATChange": "2025-12-17T02:50:12Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "fishing_boats",
+        "callsign": "",
+        "dimA": 14,
+        "dimB": 10,
+        "dimC": 4,
+        "dimD": 2,
+        "flag": "China",
+        "imo": 1111111,
+        "length": 24,
+        "mmsi": 412109999,
+        "name": "QIONGLINYU11060",
+        "typeOfShipAndCargo": 30,
+        "updateTime": "2025-12-18T23:50:56Z",
+        "width": 6
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "",
+        "draught": null,
+        "eta": "2025-12-31T00:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2025-12-19T01:25:55Z"
+      },
+      "geoDetails": {
+        "area": "Gulf of Tonkin",
+        "status": "moving",
+        "timeOfATChange": "2025-12-24T09:04:22Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "TBJY",
+        "dimA": 116,
+        "dimB": 17,
+        "dimC": 10,
+        "dimD": 22,
+        "flag": "Turkiye",
+        "imo": 1111111,
+        "length": 133,
+        "mmsi": 271035023,
+        "name": "ORUCREIS",
+        "typeOfShipAndCargo": 35,
+        "updateTime": "2026-09-23T10:56:54Z",
+        "width": 32
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "-",
+        "draught": 6,
+        "eta": "2026-09-27T21:10:00Z",
+        "source": "T-AIS",
+        "updateTime": "2026-09-24T14:41:38Z"
+      },
+      "geoDetails": {
+        "area": "Dardanelles",
+        "status": "moving",
+        "timeOfATChange": "2026-09-23T11:02:03Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Istanbul",
+        "lastPortCountry": "Turkiye",
+        "lastPortDepartureTime": "2026-08-31T05:22:16Z",
+        "lastPortLocode": "TRIST"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "NB254",
+        "dimA": 0,
+        "dimB": 0,
+        "dimC": 0,
+        "dimD": 0,
+        "flag": "Turkiye",
+        "imo": 1111111,
+        "length": 0,
+        "mmsi": 271035027,
+        "name": "NB254",
+        "typeOfShipAndCargo": 35,
+        "updateTime": "2026-02-05T06:45:56Z",
+        "width": 0
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "TUZLA",
+        "draught": 3,
+        "eta": "2026-06-05T17:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2026-02-20T12:04:18Z"
+      },
+      "geoDetails": {
+        "area": "Turkey",
+        "status": "moving",
+        "timeOfATChange": "2026-02-20T12:22:29Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "destination": "Tuzla",
+        "lastPort": "Tuzla",
+        "lastPortCountry": "Turkiye",
+        "lastPortDepartureTime": "2026-02-20T06:36:17Z",
+        "lastPortLocode": "TRTUZ",
+        "locode": "TRTUZ",
+        "portCountry": "Turkiye"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "tankships",
+        "callsign": "KKKK",
+        "dimA": 70,
+        "dimB": 13,
+        "dimC": 9,
+        "dimD": 4,
+        "flag": "Argentina",
+        "imo": 1111111,
+        "length": 83,
+        "mmsi": 701012345,
+        "name": "XXXX",
+        "typeOfShipAndCargo": 81,
+        "updateTime": "2026-04-06T16:12:24Z",
+        "width": 13
+      },
+      "aisVoyage": {
+        "cargotype": 1,
+        "dest": "CAMPANA",
+        "draught": 3.7,
+        "eta": "2026-03-25T20:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2026-04-06T17:12:23Z"
+      },
+      "geoDetails": {
+        "area": "Argentina",
+        "currentBerth": "Buenos Aires Port",
+        "currentPort": "Buenos Aires",
+        "currentPortLocode": "ARBUE",
+        "portCountry": "Argentina",
+        "status": "moored",
+        "timeOfATChange": "2026-04-06T16:12:29Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "destination": "Campana",
+        "lastPort": "Buenos Aires",
+        "lastPortCountry": "Argentina",
+        "lastPortDepartureTime": "2026-04-07T05:14:07Z",
+        "lastPortLocode": "ARBUE",
+        "locode": "ARCMP",
+        "portCountry": "Argentina"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "NB255",
+        "dimA": 0,
+        "dimB": 0,
+        "dimC": 0,
+        "dimD": 0,
+        "flag": "Turkiye",
+        "imo": 1111111,
+        "length": 0,
+        "mmsi": 271035031,
+        "name": "NB255",
+        "typeOfShipAndCargo": 35,
+        "updateTime": "2026-04-20T13:12:39Z",
+        "width": 0
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "TUZLA",
+        "draught": null,
+        "eta": "2026-04-28T19:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2026-05-05T16:35:39Z"
+      },
+      "geoDetails": {
+        "area": "Turkey",
+        "currentBerth": "Desan Shipyard - Berth Area 01",
+        "currentPort": "Tuzla",
+        "currentPortLocode": "TRTUZ",
+        "portCountry": "Turkiye",
+        "status": "moored",
+        "timeOfATChange": "2026-05-05T15:53:59Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "destination": "Tuzla",
+        "lastPort": "Tuzla",
+        "lastPortCountry": "Turkiye",
+        "lastPortDepartureTime": "2026-05-06T04:41:25Z",
+        "lastPortLocode": "TRTUZ",
+        "locode": "TRTUZ",
+        "portCountry": "Turkiye"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "NB256",
+        "dimA": 10,
+        "dimB": 10,
+        "dimC": 10,
+        "dimD": 9,
+        "imo": 1111111,
+        "length": 20,
+        "mmsi": 222112233,
+        "name": "NB256",
+        "typeOfShipAndCargo": 35,
+        "updateTime": "2026-07-13T08:15:35Z",
+        "width": 19
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "TUZLA",
+        "draught": null,
+        "eta": "2026-07-09T18:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2026-07-13T09:02:45Z"
+      },
+      "geoDetails": {
+        "area": "Sea of Marmara",
+        "status": "moving",
+        "timeOfATChange": "2026-07-13T08:15:35Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "destination": "Tuzla",
+        "lastPort": "Tuzla",
+        "lastPortCountry": "Turkiye",
+        "lastPortDepartureTime": "2026-07-13T08:15:35Z",
+        "lastPortLocode": "TRTUZ",
+        "locode": "TRTUZ",
+        "portCountry": "Turkiye"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "TBOE",
+        "dimA": 0,
+        "dimB": 0,
+        "dimC": 0,
+        "dimD": 0,
+        "flag": "Turkiye",
+        "imo": 1111111,
+        "length": 0,
+        "mmsi": 271035032,
+        "name": "TCG GAZIANTEP",
+        "typeOfShipAndCargo": 90,
+        "updateTime": "2026-07-18T10:17:59Z",
+        "width": 0
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "0",
+        "draught": null,
+        "eta": "2027-01-01T01:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2026-07-18T20:00:09Z"
+      },
+      "geoDetails": {
+        "area": "Gulf of Aden",
+        "status": "moving",
+        "timeOfATChange": "2026-07-18T19:45:09Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "WQKT",
+        "flag": "United States",
+        "imo": 2222222,
+        "length": 150,
+        "mmsi": 338124562,
+        "name": "SPERRY",
+        "typeOfShipAndCargo": 0,
+        "updateTime": "2014-05-07T07:34:13Z",
+        "width": 40
+      },
+      "aisVoyage": {
+        "cargotype": null,
+        "dest": null,
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": null
+      },
+      "geoDetails": {
+        "area": "United States",
+        "status": "waiting",
+        "timeOfATChange": "2014-05-07T07:40:06Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": "MEC1A",
+        "shipType": "other",
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "New Orleans",
+        "lastPortCountry": "United States",
+        "lastPortDepartureTime": "2014-05-03T15:28:50Z",
+        "lastPortLocode": "USMSY"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "",
+        "dimA": 16,
+        "dimB": 10,
+        "dimC": 4,
+        "dimD": 2,
+        "imo": 2222222,
+        "length": 26,
+        "mmsi": 888888889,
+        "name": "SUGANYU02206-59-98%",
+        "typeOfShipAndCargo": 0,
+        "updateTime": "2026-09-21T21:09:13Z",
+        "width": 6
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": null,
+        "draught": null,
+        "eta": null,
+        "source": "S-AIS",
+        "updateTime": "2026-08-19T07:58:35Z"
+      },
+      "geoDetails": {
+        "area": "NORTH PACIFIC OCEAN",
+        "status": "waiting",
+        "timeOfATChange": "2026-10-23T22:33:08Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Yangjiia",
+        "lastPortCountry": "China",
+        "lastPortDepartureTime": "2026-03-12T15:37:30Z"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "OUVL2",
+        "dimA": 12,
+        "dimB": 9,
+        "dimC": 49,
+        "dimD": 51,
+        "flag": "Denmark",
+        "imo": 2222222,
+        "length": 21,
+        "mmsi": 219033078,
+        "name": "IVY2",
+        "typeOfShipAndCargo": 90,
+        "updateTime": "2027-01-02T04:39:31Z",
+        "width": 100
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "RODBYHAV",
+        "draught": 4.5,
+        "eta": "2026-12-31T02:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2027-01-02T05:03:31Z"
+      },
+      "geoDetails": {
+        "area": "Mecklenburger Bucht",
+        "status": "anchorage",
+        "timeOfATChange": "2027-01-02T05:10:44Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Gdynia",
+        "lastPortCountry": "Poland",
+        "lastPortDepartureTime": "2024-09-25T08:24:37Z",
+        "lastPortLocode": "PLGDY"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "WQKT",
+        "dimA": 100,
+        "dimB": 50,
+        "dimC": 20,
+        "dimD": 20,
+        "flag": "United States",
+        "imo": 2222222,
+        "length": 150,
+        "mmsi": 338096263,
+        "name": "SPERRY",
+        "typeOfShipAndCargo": 90,
+        "updateTime": "2014-05-07T08:18:45Z",
+        "width": 40
+      },
+      "aisVoyage": {
+        "cargotype": null,
+        "dest": null,
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2014-06-10T13:01:15Z"
+      },
+      "geoDetails": {
+        "area": "United States",
+        "status": "waiting",
+        "timeOfATChange": "2014-05-07T08:19:00Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "B",
+        "aisShiptype": "fishing_boats",
+        "callsign": "",
+        "dimA": 10,
+        "dimB": 35,
+        "dimC": 4,
+        "dimD": 4,
+        "imo": 2222222,
+        "length": 45,
+        "mmsi": 111111222,
+        "name": "258",
+        "typeOfShipAndCargo": 30,
+        "updateTime": "2026-12-18T17:54:04Z",
+        "width": 8
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": null,
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2027-01-02T01:18:37Z"
+      },
+      "geoDetails": {
+        "area": "West Africa",
+        "status": "waiting",
+        "timeOfATChange": "2026-11-24T08:39:56Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Nouadhibou",
+        "lastPortCountry": "Mauritania",
+        "lastPortDepartureTime": "2026-12-02T14:34:37Z",
+        "lastPortLocode": "MRNDB"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "cargo_ships",
+        "callsign": "1234567",
+        "dimA": 64,
+        "dimB": 20,
+        "dimC": 6,
+        "dimD": 7,
+        "flag": "China",
+        "imo": 2222222,
+        "length": 84,
+        "mmsi": 412417360,
+        "name": "XINJININ6",
+        "typeOfShipAndCargo": 70,
+        "updateTime": "2021-10-26T17:57:49Z",
+        "width": 13
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "",
+        "draught": null,
+        "eta": "2020-12-31T00:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2020-11-26T04:11:02Z"
+      },
+      "geoDetails": {
+        "area": "Yangtze River",
+        "status": "moving",
+        "timeOfATChange": "2022-03-04T07:01:38Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": "XIN JIN LIN 6",
+        "shipType": "general_cargo_ship",
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Zhoushan",
+        "lastPortCountry": "China",
+        "lastPortDepartureTime": "2021-10-25T02:14:51Z",
+        "lastPortLocode": "CNZOS"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "714",
+        "dimA": 11,
+        "dimB": 13,
+        "dimC": 1,
+        "dimD": 4,
+        "flag": "Qatar",
+        "imo": 2222222,
+        "length": 24,
+        "mmsi": 466100123,
+        "name": "QC714",
+        "typeOfShipAndCargo": 35,
+        "updateTime": "2017-10-25T09:33:27Z",
+        "width": 5
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "",
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2018-01-02T14:30:02Z"
+      },
+      "geoDetails": {
+        "area": "Persian Gulf",
+        "status": "anchorage",
+        "timeOfATChange": "2023-07-17T09:22:13Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Doha (QA)",
+        "lastPortCountry": "Qatar",
+        "lastPortDepartureTime": "2018-01-02T13:24:58Z",
+        "lastPortLocode": "QADOH"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "fishing_boats",
+        "callsign": "",
+        "dimA": 15,
+        "dimB": 0,
+        "dimC": 5,
+        "dimD": 2,
+        "imo": 2222222,
+        "length": 15,
+        "mmsi": 999999777,
+        "name": "DA 02-D29",
+        "typeOfShipAndCargo": 30,
+        "updateTime": "2026-07-01T15:52:10Z",
+        "width": 7
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": null,
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2026-07-30T21:41:15Z"
+      },
+      "geoDetails": {
+        "area": "Gulf of Tonkin",
+        "status": "moving",
+        "timeOfATChange": "2026-07-30T21:20:56Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": "TST777",
+        "shipType": "general_cargo_ship",
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Szczecin",
+        "lastPortCountry": "Poland",
+        "lastPortDepartureTime": "2021-01-21T08:18:05Z",
+        "lastPortLocode": "PLSZZ"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "cargo_ships",
+        "callsign": "BHQL5",
+        "dimA": 70,
+        "dimB": 29,
+        "dimC": 9,
+        "dimD": 7,
+        "flag": "China",
+        "imo": 2222222,
+        "length": 99,
+        "mmsi": 413358190,
+        "name": "KANGQI68",
+        "typeOfShipAndCargo": 70,
+        "updateTime": "2026-12-16T04:32:36Z",
+        "width": 16
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "GZ",
+        "draught": 5.8,
+        "eta": "2026-12-29T13:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2027-01-02T05:09:40Z"
+      },
+      "geoDetails": {
+        "area": "South China Sea",
+        "currentAnchorage": "Zhanjiang Anchorage",
+        "status": "anchorage",
+        "timeOfATChange": "2027-01-02T03:50:35Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": "ZHONGJIN51",
+        "shipType": "general_cargo_ship",
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Zhanjiang",
+        "lastPortCountry": "China",
+        "lastPortDepartureTime": "2027-01-02T03:50:35Z",
+        "lastPortLocode": "CNZNG "
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "cargo_ships",
+        "callsign": "ABCD5",
+        "dimA": 141,
+        "dimB": 36,
+        "dimC": 9,
+        "dimD": 21,
+        "imo": 2222222,
+        "length": 177,
+        "mmsi": 111222333,
+        "name": "DAEDONG NO.5",
+        "typeOfShipAndCargo": 70,
+        "updateTime": "2022-01-27T11:36:29Z",
+        "width": 30
+      },
+      "aisVoyage": {
+        "cargotype": null,
+        "dest": "BHAVNAGAR",
+        "draught": 7.6,
+        "eta": "2014-04-22T10:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2014-08-27T06:25:19Z"
+      },
+      "geoDetails": {
+        "area": "S. Korea",
+        "currentBerth": "Songdo 3 Sam-Dong",
+        "currentPort": "Incheon",
+        "currentPortLocode": "KRINC",
+        "portCountry": "South Korea",
+        "status": "moored",
+        "timeOfATChange": "2014-05-08T06:48:13Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "destination": "Bhavnagar",
+        "locode": "INBHU",
+        "portCountry": "India"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "fishing_boats",
+        "callsign": "WQHE224",
+        "dimA": 5,
+        "dimB": 6,
+        "dimC": 7,
+        "dimD": 8,
+        "flag": "United States",
+        "imo": 2222222,
+        "length": 11,
+        "mmsi": 338124562,
+        "name": "NAVICO",
+        "typeOfShipAndCargo": 30,
+        "updateTime": "2015-06-04T08:54:43Z",
+        "width": 15
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "TOR",
+        "draught": 1,
+        "eta": "2015-01-01T00:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2015-06-16T21:00:31Z"
+      },
+      "geoDetails": {
+        "area": "United States",
+        "status": "waiting",
+        "timeOfATChange": "2014-12-08T02:01:03Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "TJM974",
+        "dimA": 55,
+        "dimB": 55,
+        "dimC": 5,
+        "dimD": 5,
+        "flag": "Somalia",
+        "imo": 2222222,
+        "length": 110,
+        "mmsi": 666661111,
+        "name": "BAYRAK",
+        "typeOfShipAndCargo": 0,
+        "updateTime": "2021-05-16T01:21:41Z",
+        "width": 10
+      },
+      "aisVoyage": {
+        "cargotype": null,
+        "dest": "OSMAR MARINE",
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2015-04-07T08:54:57Z"
+      },
+      "geoDetails": {
+        "area": "Turkey",
+        "currentBerth": "Tuzla Port",
+        "currentPort": "Tuzla",
+        "currentPortLocode": "TRTUZ",
+        "portCountry": "Turkiye",
+        "status": "moored",
+        "timeOfATChange": "2015-04-06T14:24:29Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Tuzla",
+        "lastPortCountry": "Turkiye",
+        "lastPortDepartureTime": "2015-04-07T21:01:03Z",
+        "lastPortLocode": "TRTUZ"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "tankships",
+        "callsign": "9HHE9",
+        "dimA": 180,
+        "dimB": 20,
+        "dimC": 20,
+        "dimD": 20,
+        "imo": 2222222,
+        "length": 200,
+        "name": "RADII 6536",
+        "typeOfShipAndCargo": 80,
+        "updateTime": "2020-01-20T11:16:46Z",
+        "width": 40
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": null,
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2016-11-15T09:56:15Z"
+      },
+      "geoDetails": {
+        "area": "Strait of Singapore",
+        "status": "moving",
+        "timeOfATChange": "2020-01-20T10:40:05Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Port Klang",
+        "lastPortCountry": "Malaysia",
+        "lastPortDepartureTime": "2020-01-18T19:09:08Z",
+        "lastPortLocode": "MYPKG"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "QC710",
+        "dimA": 11,
+        "dimB": 13,
+        "dimC": 4,
+        "dimD": 2,
+        "flag": "Qatar",
+        "imo": 2222222,
+        "length": 24,
+        "mmsi": 466100110,
+        "name": "QC 710",
+        "typeOfShipAndCargo": 35,
+        "updateTime": "2016-12-25T06:34:16Z",
+        "width": 6
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": null,
+        "draught": 1,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2016-12-25T06:34:16Z"
+      },
+      "geoDetails": {
+        "currentBerth": "Doha Port",
+        "currentPort": "Doha (QA)",
+        "currentPortLocode": "QADOH",
+        "portCountry": "Qatar",
+        "status": "moored",
+        "timeOfATChange": "2016-12-25T06:34:24Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Doha (QA)",
+        "lastPortCountry": "Qatar",
+        "lastPortDepartureTime": "2016-12-25T18:46:10Z",
+        "lastPortLocode": "QADOH"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "ADGJ",
+        "dimA": 0,
+        "dimB": 0,
+        "dimC": 0,
+        "dimD": 0,
+        "imo": 2222222,
+        "length": 0,
+        "name": "GJM",
+        "typeOfShipAndCargo": 0,
+        "updateTime": "2024-08-23T12:37:02Z",
+        "width": 0
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "",
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2017-06-20T02:15:30Z"
+      },
+      "geoDetails": {
+        "area": "Vietnam",
+        "status": "waiting",
+        "timeOfATChange": "2024-08-23T12:23:05Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "713",
+        "dimA": 13,
+        "dimB": 11,
+        "dimC": 2,
+        "dimD": 4,
+        "flag": "Qatar",
+        "imo": 2222222,
+        "length": 24,
+        "mmsi": 466100122,
+        "name": "QC713",
+        "typeOfShipAndCargo": 35,
+        "updateTime": "2017-07-03T23:41:42Z",
+        "width": 6
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "",
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2018-07-31T16:34:36Z"
+      },
+      "geoDetails": {
+        "area": "Persian Gulf",
+        "status": "waiting",
+        "timeOfATChange": "2018-01-27T18:22:57Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Halul Island",
+        "lastPortCountry": "Qatar",
+        "lastPortDepartureTime": "2018-08-01T07:14:23Z",
+        "lastPortLocode": "QAHAL"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "B",
+        "aisShiptype": "others",
+        "callsign": "",
+        "dimA": 0,
+        "dimB": 0,
+        "dimC": 0,
+        "dimD": 0,
+        "imo": 2222222,
+        "length": 0,
+        "mmsi": 999999977,
+        "name": "FRENCH WARSHIP",
+        "typeOfShipAndCargo": 35,
+        "updateTime": "2026-02-22T07:53:58Z",
+        "width": 0
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": null,
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2017-09-18T10:31:48Z"
+      },
+      "geoDetails": {
+        "area": "NORTH ATLANTIC OCEAN",
+        "status": "moving",
+        "timeOfATChange": "2024-08-26T17:16:32Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Busan",
+        "lastPortCountry": "South Korea",
+        "lastPortDepartureTime": "2024-08-26T17:16:32Z",
+        "lastPortLocode": "KRPUS"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "807",
+        "dimA": 22,
+        "dimB": 12,
+        "dimC": 1,
+        "dimD": 6,
+        "imo": 2222222,
+        "length": 34,
+        "mmsi": 446100116,
+        "name": "QC807",
+        "typeOfShipAndCargo": 35,
+        "updateTime": "2017-09-08T11:20:09Z",
+        "width": 7
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "",
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2020-07-08T10:26:37Z"
+      },
+      "geoDetails": {
+        "area": "Persian Gulf",
+        "status": "waiting",
+        "timeOfATChange": "2020-07-08T07:00:51Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Doha (QA)",
+        "lastPortCountry": "Qatar",
+        "lastPortDepartureTime": "2020-07-08T07:00:51Z",
+        "lastPortLocode": "QADOH"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "towing_vessels",
+        "callsign": "FGFG",
+        "dimA": 0,
+        "dimB": 0,
+        "dimC": 0,
+        "dimD": 0,
+        "flag": "Saint Kitts and Nevis",
+        "imo": 2222222,
+        "length": 0,
+        "mmsi": 341666666,
+        "name": "ANGEL",
+        "typeOfShipAndCargo": 32,
+        "updateTime": "2017-10-04T07:43:37Z",
+        "width": 0
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "",
+        "draught": 2,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2017-10-05T06:04:13Z"
+      },
+      "geoDetails": {
+        "area": "Iran",
+        "status": "waiting",
+        "timeOfATChange": "2017-10-04T07:44:34Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "812",
+        "dimA": 19,
+        "dimB": 15,
+        "dimC": 1,
+        "dimD": 6,
+        "flag": "Qatar",
+        "imo": 2222222,
+        "length": 34,
+        "mmsi": 466000812,
+        "name": "QC812",
+        "typeOfShipAndCargo": 35,
+        "updateTime": "2018-05-06T07:29:16Z",
+        "width": 7
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "",
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2018-05-06T09:23:23Z"
+      },
+      "geoDetails": {
+        "area": "Persian Gulf",
+        "status": "moving",
+        "timeOfATChange": "2018-05-06T08:06:47Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "B",
+        "aisShiptype": "others",
+        "callsign": "",
+        "dimA": 0,
+        "dimB": 1,
+        "dimC": 5,
+        "dimD": 5,
+        "imo": 2222222,
+        "length": 1,
+        "mmsi": 999999938,
+        "name": "ZHEDAIYU04376-45-55",
+        "typeOfShipAndCargo": 0,
+        "updateTime": "2026-08-29T07:37:03Z",
+        "width": 10
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": null,
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2025-12-10T05:35:31Z"
+      },
+      "geoDetails": {
+        "area": "East China Sea",
+        "status": "moving",
+        "timeOfATChange": "2025-12-05T05:04:18Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Beihai",
+        "lastPortCountry": "China",
+        "lastPortDepartureTime": "2020-02-03T09:16:18Z",
+        "lastPortLocode": "CNBHI"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "fishing_boats",
+        "callsign": "X3",
+        "dimA": 20,
+        "dimB": 5,
+        "dimC": 3,
+        "dimD": 2,
+        "imo": 2222222,
+        "length": 25,
+        "mmsi": 133333333,
+        "name": "MALAGA",
+        "typeOfShipAndCargo": 30,
+        "updateTime": "2019-07-31T11:34:55Z",
+        "width": 5
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "AGADIR",
+        "draught": 3,
+        "eta": "2019-08-01T15:15:00Z",
+        "source": "T-AIS",
+        "updateTime": "2019-07-31T14:21:46Z"
+      },
+      "geoDetails": {
+        "area": "NORTH ATLANTIC OCEAN",
+        "status": "moving",
+        "timeOfATChange": "2019-08-01T09:52:26Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "destination": "Agadir",
+        "lastPort": "Casablanca",
+        "lastPortCountry": "Morocco",
+        "lastPortDepartureTime": "2019-08-01T09:52:26Z",
+        "lastPortLocode": "MACAS",
+        "locode": "MAAGA",
+        "portCountry": "Morocco"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "fishing_boats",
+        "callsign": "EA243",
+        "dimA": 0,
+        "dimB": 0,
+        "dimC": 0,
+        "dimD": 0,
+        "imo": 2222222,
+        "length": 0,
+        "name": "EAGLE",
+        "typeOfShipAndCargo": 30,
+        "updateTime": "2024-06-17T13:45:01Z",
+        "width": 0
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "",
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2019-09-29T09:37:58Z"
+      },
+      "geoDetails": {
+        "area": "Persian Gulf",
+        "status": "moving",
+        "timeOfATChange": "2024-06-17T13:31:28Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "B",
+        "aisShiptype": "others",
+        "callsign": "8686",
+        "dimA": 8,
+        "dimB": 8,
+        "dimC": 2,
+        "dimD": 2,
+        "imo": 2222222,
+        "length": 16,
+        "mmsi": 999999985,
+        "name": "SUGANYU02286-75-06",
+        "typeOfShipAndCargo": 0,
+        "updateTime": "2026-04-28T07:01:47Z",
+        "width": 4
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": null,
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2024-11-19T10:05:22Z"
+      },
+      "geoDetails": {
+        "area": "China",
+        "status": "waiting",
+        "timeOfATChange": "2026-01-24T00:51:04Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Cai Mep",
+        "lastPortCountry": "Vietnam",
+        "lastPortDepartureTime": "2020-02-19T02:50:49Z",
+        "lastPortLocode": "VNCMT"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "FAGT",
+        "dimA": 0,
+        "dimB": 0,
+        "dimC": 0,
+        "dimD": 0,
+        "imo": 2222222,
+        "length": 0,
+        "mmsi": 121212121,
+        "name": "ATALANTA WARSHIP",
+        "typeOfShipAndCargo": 35,
+        "updateTime": "2021-07-07T03:52:00Z",
+        "width": 0
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "",
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2020-05-30T19:28:29Z"
+      },
+      "geoDetails": {
+        "area": "Gulf of Aden",
+        "status": "moving",
+        "timeOfATChange": "2020-05-30T19:05:05Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "B",
+        "aisShiptype": "pleasure_crafts",
+        "callsign": "",
+        "dimA": 16,
+        "dimB": 10,
+        "dimC": 4,
+        "dimD": 2,
+        "imo": 2222222,
+        "length": 26,
+        "mmsi": 123789456,
+        "name": "SH",
+        "typeOfShipAndCargo": 37,
+        "updateTime": "2026-06-21T13:51:07Z",
+        "width": 6
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": null,
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2026-06-22T12:21:41Z"
+      },
+      "geoDetails": {
+        "area": "Bo Hai",
+        "status": "moving",
+        "timeOfATChange": "2026-06-22T15:17:54Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Trondheim",
+        "lastPortCountry": "Norway",
+        "lastPortDepartureTime": "2026-05-01T08:03:00Z",
+        "lastPortLocode": "NOTRD"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "fishing_boats",
+        "callsign": "",
+        "dimA": 23,
+        "dimB": 11,
+        "dimC": 4,
+        "dimD": 3,
+        "imo": 2222222,
+        "length": 34,
+        "mmsi": 200000002,
+        "name": "LV02",
+        "typeOfShipAndCargo": 30,
+        "updateTime": "2021-12-25T08:08:41Z",
+        "width": 7
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "QUANG TRI",
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2024-08-26T22:47:48Z"
+      },
+      "geoDetails": {
+        "area": "South China Sea",
+        "currentBerth": "Tien Sa Container Terminal",
+        "currentPort": "Da Nang",
+        "currentPortLocode": "VNDAD",
+        "portCountry": "Vietnam",
+        "status": "moored",
+        "timeOfATChange": "2023-07-10T02:02:35Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Da Nang",
+        "lastPortCountry": "Vietnam",
+        "lastPortDepartureTime": "2023-07-10T17:09:58Z",
+        "lastPortLocode": "VNDAD"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "fishing_boats",
+        "callsign": "KH99981",
+        "dimA": 0,
+        "dimB": 0,
+        "dimC": 0,
+        "dimD": 0,
+        "flag": "Vietnam",
+        "imo": 2222222,
+        "length": 0,
+        "name": "KH99981",
+        "typeOfShipAndCargo": 30,
+        "updateTime": "2025-05-12T12:42:05Z",
+        "width": 0
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "",
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2022-01-18T03:32:04Z"
+      },
+      "geoDetails": {
+        "area": "South China Sea",
+        "currentBerth": "Cam Ranh Port",
+        "currentPort": "Cam Ranh",
+        "currentPortLocode": "VNCXR",
+        "portCountry": "Vietnam",
+        "status": "moored",
+        "timeOfATChange": "2022-01-18T03:18:31Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Cam Ranh",
+        "lastPortCountry": "Vietnam",
+        "lastPortDepartureTime": "2022-01-18T20:28:21Z",
+        "lastPortLocode": "VNCXR"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "fishing_boats",
+        "callsign": "KH",
+        "dimA": 23,
+        "dimB": 11,
+        "dimC": 4,
+        "dimD": 3,
+        "flag": "Vietnam",
+        "imo": 2222222,
+        "length": 34,
+        "mmsi": 574300097,
+        "name": "KH99981TS",
+        "typeOfShipAndCargo": 30,
+        "updateTime": "2025-12-31T12:18:43Z",
+        "width": 7
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "",
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2026-12-28T02:02:12Z"
+      },
+      "geoDetails": {
+        "area": "South China Sea",
+        "status": "moving",
+        "timeOfATChange": "2025-12-02T00:42:43Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Cam Ranh",
+        "lastPortCountry": "Vietnam",
+        "lastPortDepartureTime": "2025-11-23T14:14:07Z",
+        "lastPortLocode": "VNCXR"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "cargo_ships",
+        "callsign": "12345",
+        "dimA": 123,
+        "dimB": 45,
+        "dimC": 12,
+        "dimD": 12,
+        "flag": "Turkiye",
+        "imo": 2222222,
+        "length": 168,
+        "mmsi": 271090909,
+        "name": "TRC",
+        "typeOfShipAndCargo": 70,
+        "updateTime": "2023-02-07T09:18:01Z",
+        "width": 24
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "TUZLA",
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2023-02-07T12:11:03Z"
+      },
+      "geoDetails": {
+        "area": "Turkey",
+        "currentBerth": "Tuzla Port",
+        "currentPort": "Tuzla",
+        "currentPortLocode": "TRTUZ",
+        "portCountry": "Turkiye",
+        "status": "moored",
+        "timeOfATChange": "2022-12-08T11:49:48Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "destination": "Tuzla",
+        "lastPort": "Tuzla",
+        "lastPortCountry": "Turkiye",
+        "lastPortDepartureTime": "2023-02-08T00:16:07Z",
+        "lastPortLocode": "TRTUZ",
+        "locode": "TRTUZ",
+        "portCountry": "Turkiye"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "rescue_vessels",
+        "callsign": "ABC123",
+        "dimA": 15,
+        "dimB": 66,
+        "dimC": 14,
+        "dimD": 4,
+        "imo": 2222222,
+        "length": 81,
+        "name": "ZAYBXC",
+        "typeOfShipAndCargo": 51,
+        "updateTime": "2023-12-04T13:06:27Z",
+        "width": 18
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "",
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2022-06-30T11:00:10Z"
+      },
+      "geoDetails": {
+        "area": "Norwegian Sea",
+        "currentBerth": "Fugleskjarskaia",
+        "currentPort": "Floro",
+        "currentPortLocode": "NOFRO",
+        "portCountry": "Norway",
+        "status": "moored",
+        "timeOfATChange": "2022-06-30T10:58:41Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Floro",
+        "lastPortCountry": "Norway",
+        "lastPortDepartureTime": "2023-12-05T01:11:39Z",
+        "lastPortLocode": "NOFRO"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "fishing_boats",
+        "callsign": "5555555",
+        "dimA": 10,
+        "dimB": 0,
+        "dimC": 0,
+        "dimD": 0,
+        "imo": 2222222,
+        "length": 10,
+        "mmsi": 123456586,
+        "name": "LUOIDONG",
+        "typeOfShipAndCargo": 30,
+        "updateTime": "2026-12-24T02:53:24Z",
+        "width": 0
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "",
+        "draught": 0.5,
+        "eta": "2026-11-30T00:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2026-11-09T03:58:18Z"
+      },
+      "geoDetails": {
+        "area": "South China Sea",
+        "status": "moving",
+        "timeOfATChange": "2026-11-08T22:04:12Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Su Tu Den Offshore",
+        "lastPortCountry": "Vietnam",
+        "lastPortDepartureTime": "2026-10-22T00:50:39Z",
+        "lastPortLocode": "VNSTD"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "222222",
+        "dimA": 15,
+        "dimB": 5,
+        "dimC": 2,
+        "dimD": 2,
+        "flag": "Netherlands",
+        "imo": 2222222,
+        "length": 20,
+        "mmsi": 245472001,
+        "name": "FURTEST",
+        "typeOfShipAndCargo": 90,
+        "updateTime": "2023-07-25T09:51:51Z",
+        "width": 4
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "",
+        "draught": 1,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2023-07-25T10:23:29Z"
+      },
+      "geoDetails": {
+        "area": "North Sea",
+        "status": "moving",
+        "timeOfATChange": "2024-10-08T18:41:26Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "cargo_ships",
+        "callsign": "SAILOR",
+        "dimA": 1,
+        "dimB": 1,
+        "dimC": 1,
+        "dimD": 1,
+        "flag": "Russia",
+        "imo": 2222222,
+        "length": 2,
+        "mmsi": 273349850,
+        "name": "SAILOR",
+        "typeOfShipAndCargo": 70,
+        "updateTime": "2025-08-13T10:06:49Z",
+        "width": 2
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "ABCD",
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2025-08-13T11:55:08Z"
+      },
+      "geoDetails": {
+        "area": "Russia",
+        "status": "waiting",
+        "timeOfATChange": "2025-10-05T10:44:27Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "",
+        "dimA": 0,
+        "dimB": 0,
+        "dimC": 0,
+        "dimD": 0,
+        "flag": "France",
+        "imo": 2222222,
+        "length": 0,
+        "mmsi": 228803600,
+        "name": "EDO MTL",
+        "typeOfShipAndCargo": 35,
+        "updateTime": "2025-11-24T08:32:56Z",
+        "width": 0
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "",
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2025-11-24T08:37:42Z"
+      },
+      "geoDetails": {
+        "area": "Mediterranean Sea",
+        "status": "moving",
+        "timeOfATChange": "2025-12-02T09:47:06Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "others",
+        "callsign": "FW",
+        "dimA": 0,
+        "dimB": 0,
+        "dimC": 0,
+        "dimD": 0,
+        "imo": 2222222,
+        "length": 0,
+        "mmsi": 157900565,
+        "name": "FRENCH WARSHIP",
+        "typeOfShipAndCargo": 35,
+        "updateTime": "2026-02-20T21:47:28Z",
+        "width": 0
+      },
+      "aisVoyage": {
+        "cargotype": null,
+        "dest": null,
+        "draught": null,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": null
+      },
+      "geoDetails": {
+        "status": "moving",
+        "timeOfATChange": "2026-02-20T21:48:15Z"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "grossTonnage": null,
+        "shipDBName": null,
+        "shipType": null,
+        "sizeClass": null,
+        "teu": null
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "cargo_ships",
+        "callsign": "T7BW4",
+        "dimA": 60,
+        "dimB": 19,
+        "dimC": 2,
+        "dimD": 8,
+        "flag": "San Marino",
+        "imo": 8404496,
+        "length": 79,
+        "mmsi": 268251601,
+        "name": "JENNIFER",
+        "typeOfShipAndCargo": 70,
+        "updateTime": "2026-09-23T08:24:37Z",
+        "width": 10
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "SYTTS",
+        "draught": 2.4,
+        "eta": "2027-01-03T05:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2027-01-02T04:01:16Z"
+      },
+      "geoDetails": {
+        "area": "Mediterranean Sea",
+        "status": "moving",
+        "timeOfATChange": "2026-12-25T11:45:27Z"
+      },
+      "vesselDetails": {
+        "deadWeight": 1576,
+        "grossTonnage": 1172,
+        "shipDBName": "JENNIFER",
+        "shipType": "general_cargo_ship",
+        "sizeClass": null,
+        "teu": 72
+      },
+      "voyageDetails": {
+        "lastPort": "Aliaga",
+        "lastPortCountry": "Turkiye",
+        "lastPortDepartureTime": "2026-12-25T12:05:23Z",
+        "lastPortLocode": "TRALI"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "tankships",
+        "callsign": "OWAB2",
+        "dimA": 63,
+        "dimB": 16,
+        "dimC": 8,
+        "dimD": 5,
+        "flag": "Denmark",
+        "imo": 8416786,
+        "length": 79,
+        "mmsi": 220018000,
+        "name": "ORANESS",
+        "typeOfShipAndCargo": 82,
+        "updateTime": "2026-09-23T08:24:37Z",
+        "width": 13
+      },
+      "aisVoyage": {
+        "cargotype": 2,
+        "dest": "SESKO",
+        "draught": 4.5,
+        "eta": "2027-01-04T11:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2027-01-01T19:41:03Z"
+      },
+      "geoDetails": {
+        "area": "North Sea",
+        "status": "moving",
+        "timeOfATChange": "2027-01-01T06:28:20Z"
+      },
+      "vesselDetails": {
+        "deadWeight": 2586,
+        "grossTonnage": 1804,
+        "shipDBName": "ORANESS",
+        "shipType": "oil_and_chemical_tanker>chemical_tanker",
+        "sizeClass": null,
+        "teu": 126
+      },
+      "voyageDetails": {
+        "lastPort": "Rotterdam",
+        "lastPortCountry": "Netherlands",
+        "lastPortDepartureTime": "2027-01-01T07:52:35Z",
+        "lastPortLocode": "NLRTM"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "tankships",
+        "callsign": "JFYD",
+        "dimA": 218,
+        "dimB": 54,
+        "dimC": 24,
+        "dimD": 23,
+        "flag": "Japan",
+        "imo": 8701791,
+        "length": 272,
+        "mmsi": 431015000,
+        "name": "LNG MALEO",
+        "typeOfShipAndCargo": 84,
+        "updateTime": "2026-10-12T14:25:16Z",
+        "width": 47
+      },
+      "aisVoyage": {
+        "cargotype": 4,
+        "dest": "ID LUW",
+        "draught": 9.3,
+        "eta": "2027-01-09T23:00:00Z",
+        "source": "S-AIS",
+        "updateTime": "2026-12-29T01:17:43Z"
+      },
+      "geoDetails": {
+        "area": "Philippine Sea",
+        "status": "moving",
+        "timeOfATChange": "2026-12-27T03:41:43Z"
+      },
+      "vesselDetails": {
+        "deadWeight": 66892,
+        "grossTonnage": 106717,
+        "shipDBName": "LNG MALEO",
+        "shipType": "gas_tanker>lng_tanker",
+        "sizeClass": null,
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Kisarazu",
+        "lastPortCountry": "Japan",
+        "lastPortDepartureTime": "2026-12-27T03:50:32Z",
+        "lastPortLocode": "JPKZU"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "cargo_ships",
+        "callsign": "C6ES9",
+        "dimA": 131,
+        "dimB": 25,
+        "dimC": 18,
+        "dimD": 5,
+        "flag": "Bahamas",
+        "imo": 8802090,
+        "length": 156,
+        "mmsi": 311000992,
+        "name": "BALTIC SUMMER",
+        "typeOfShipAndCargo": 70,
+        "updateTime": "2026-09-23T08:24:37Z",
+        "width": 23
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "TANGA",
+        "draught": 8.7,
+        "eta": "2027-01-16T06:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2027-01-02T05:03:16Z"
+      },
+      "geoDetails": {
+        "area": "NORTH ATLANTIC OCEAN",
+        "status": "moving",
+        "timeOfATChange": "2026-12-30T19:18:16Z"
+      },
+      "vesselDetails": {
+        "deadWeight": 12350,
+        "grossTonnage": 10842,
+        "shipDBName": "BALTIC SUMMER",
+        "shipType": "general_cargo_ship>refrigerated_cargo_ship",
+        "sizeClass": null,
+        "teu": 260
+      },
+      "voyageDetails": {
+        "destination": "Tanga",
+        "lastPort": "Vistino",
+        "lastPortCountry": "Russia",
+        "lastPortDepartureTime": "2026-12-22T12:51:03Z",
+        "lastPortLocode": "RUXXX",
+        "locode": "TZTGT",
+        "portCountry": "Tanzania"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "cargo_ships",
+        "callsign": "8PAK3",
+        "dimA": 77,
+        "dimB": 11,
+        "dimC": 10,
+        "dimD": 4,
+        "flag": "Barbados",
+        "imo": 8908791,
+        "length": 88,
+        "mmsi": 314419000,
+        "name": "GLORY",
+        "typeOfShipAndCargo": 70,
+        "updateTime": "2026-10-12T14:25:16Z",
+        "width": 14
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "GRTSI",
+        "draught": 5,
+        "eta": "2027-01-01T20:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2027-01-01T06:25:22Z"
+      },
+      "geoDetails": {
+        "area": "Aegean Sea",
+        "status": "moving",
+        "timeOfATChange": "2026-12-29T17:40:57Z"
+      },
+      "vesselDetails": {
+        "deadWeight": 3504,
+        "grossTonnage": 1986,
+        "shipDBName": "TORPO",
+        "shipType": "general_cargo_ship",
+        "sizeClass": null,
+        "teu": 103
+      },
+      "voyageDetails": {
+        "lastPort": "Larnaca",
+        "lastPortCountry": "Cyprus",
+        "lastPortDepartureTime": "2026-12-24T03:29:04Z",
+        "lastPortLocode": "CYLCA"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "cargo_ships",
+        "callsign": "C6JQ9",
+        "dimA": 208,
+        "dimB": 42,
+        "dimC": 15,
+        "dimD": 23,
+        "flag": "Bahamas",
+        "imo": 8912297,
+        "length": 250,
+        "mmsi": 308918000,
+        "name": "YEOMAN BONTRUP",
+        "typeOfShipAndCargo": 70,
+        "updateTime": "2026-09-23T08:24:37Z",
+        "width": 38
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "NLAMS",
+        "draught": 13.7,
+        "eta": "2027-01-02T05:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2027-01-02T05:07:30Z"
+      },
+      "geoDetails": {
+        "area": "North Sea",
+        "currentAnchorage": "IJmuiden Anchorage",
+        "status": "anchorage",
+        "timeOfATChange": "2027-01-02T04:03:26Z"
+      },
+      "vesselDetails": {
+        "deadWeight": 96772,
+        "grossTonnage": 55695,
+        "shipDBName": "YEOMAN BONTRUP",
+        "shipType": "bulk_carrier>self_discharging_bulk_carrier",
+        "sizeClass": "Capesize",
+        "teu": null
+      },
+      "voyageDetails": {
+        "destination": "Amsterdam",
+        "lastPort": "Glensanda",
+        "lastPortCountry": "United Kingdom",
+        "lastPortDepartureTime": "2026-12-30T12:50:55Z",
+        "lastPortLocode": "GBGSA",
+        "locode": "NLAMS",
+        "portCountry": "Netherlands"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "tankships",
+        "callsign": "LDEB3",
+        "dimA": 78,
+        "dimB": 23,
+        "dimC": 9,
+        "dimD": 9,
+        "flag": "Norway",
+        "imo": 8913708,
+        "length": 101,
+        "mmsi": 257136000,
+        "name": "KEY FJORD",
+        "typeOfShipAndCargo": 84,
+        "updateTime": "2026-09-23T08:24:37Z",
+        "width": 18
+      },
+      "aisVoyage": {
+        "cargotype": 4,
+        "dest": "NO VAK",
+        "draught": 6.4,
+        "eta": "2027-01-03T03:30:00Z",
+        "source": "T-AIS",
+        "updateTime": "2027-01-02T05:10:56Z"
+      },
+      "geoDetails": {
+        "area": "Skagerrak",
+        "status": "moving",
+        "timeOfATChange": "2027-01-01T15:03:36Z"
+      },
+      "vesselDetails": {
+        "deadWeight": 6519,
+        "grossTonnage": 3998,
+        "shipDBName": "KEY FJORD",
+        "shipType": "oil_and_chemical_tanker>chemical_oil_products_tanker",
+        "sizeClass": "Small",
+        "teu": null
+      },
+      "voyageDetails": {
+        "lastPort": "Moss",
+        "lastPortCountry": "Norway",
+        "lastPortDepartureTime": "2027-01-01T15:12:42Z",
+        "lastPortLocode": "NOMSS"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "cargo_ships",
+        "callsign": "ONKP",
+        "dimA": 154,
+        "dimB": 17,
+        "dimC": 13,
+        "dimD": 13,
+        "flag": "Belgium",
+        "imo": 9386524,
+        "length": 171,
+        "mmsi": 205795000,
+        "name": "A LA MARINE",
+        "typeOfShipAndCargo": 74,
+        "updateTime": "2026-09-23T08:24:37Z",
+        "width": 26
+      },
+      "aisVoyage": {
+        "cargotype": 4,
+        "dest": "ESALG",
+        "draught": 9.7,
+        "eta": "2027-01-03T06:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2027-01-01T11:51:41Z"
+      },
+      "geoDetails": {
+        "area": "Alboran Sea",
+        "status": "moving",
+        "timeOfATChange": "2026-12-31T08:29:56Z"
+      },
+      "vesselDetails": {
+        "deadWeight": 20069,
+        "grossTonnage": 16023,
+        "shipDBName": "A LA MARINE",
+        "shipType": "container_ship",
+        "sizeClass": "Feeder",
+        "teu": 1440
+      },
+      "voyageDetails": {
+        "calculatedEta": "2026-11-26T01:24:46Z",
+        "destination": "Algeciras",
+        "lastPort": "Tanger Med",
+        "lastPortCountry": "Morocco",
+        "lastPortDepartureTime": "2026-12-29T13:05:14Z",
+        "lastPortLocode": "MAPTM",
+        "locode": "ESALG",
+        "portCountry": "Spain"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "cargo_ships",
+        "callsign": "D5YG4",
+        "dimA": 157,
+        "dimB": 23,
+        "dimC": 20,
+        "dimD": 12,
+        "flag": "Liberia",
+        "imo": 9910351,
+        "length": 180,
+        "mmsi": 636026290,
+        "name": "23 NISAN",
+        "typeOfShipAndCargo": 70,
+        "updateTime": "2026-09-23T08:24:37Z",
+        "width": 32
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "ESHUV",
+        "draught": 10.3,
+        "eta": null,
+        "source": "T-AIS",
+        "updateTime": "2026-12-31T19:21:41Z"
+      },
+      "geoDetails": {
+        "area": "Caribbean  Sea",
+        "status": "moving",
+        "timeOfATChange": "2026-12-31T14:01:05Z"
+      },
+      "msg27": {
+        "cog": 57,
+        "hdg": 511,
+        "lat": 12.231666666666667,
+        "lon": -76.50666666666666,
+        "navStatus": 0,
+        "rot": 128,
+        "sog": 11,
+        "src": "S-AIS",
+        "timeReceived": "2027-01-01T17:53:43Z"
+      },
+      "vesselDetails": {
+        "deadWeight": 40007,
+        "grossTonnage": 25859,
+        "shipDBName": "ROSTRUM AMERICA",
+        "shipType": "bulk_carrier",
+        "sizeClass": "Handymax",
+        "teu": null
+      },
+      "voyageDetails": {
+        "destination": "Huelva",
+        "lastPort": "Punta Rincon",
+        "lastPortCountry": "Panama",
+        "lastPortDepartureTime": "2026-12-31T15:13:42Z",
+        "lastPortLocode": "xxxxx",
+        "locode": "ESHUV",
+        "portCountry": "Spain"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "cargo_ships",
+        "callsign": "D5YG2",
+        "dimA": 157,
+        "dimB": 23,
+        "dimC": 23,
+        "dimD": 9,
+        "flag": "Liberia",
+        "imo": 9910363,
+        "length": 180,
+        "mmsi": 636026291,
+        "name": "19 MAYIS",
+        "typeOfShipAndCargo": 70,
+        "updateTime": "2026-09-23T08:24:37Z",
+        "width": 32
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "ES HUV",
+        "draught": 10.3,
+        "eta": "2027-01-04T12:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2027-01-02T05:06:09Z"
+      },
+      "geoDetails": {
+        "area": "NORTH ATLANTIC OCEAN",
+        "currentAnchorage": "Las Palmas Anchorage",
+        "status": "anchorage",
+        "timeOfATChange": "2027-01-01T07:52:15Z"
+      },
+      "vesselDetails": {
+        "deadWeight": 40010,
+        "grossTonnage": 25859,
+        "shipDBName": "ROSTRUM AFRICA",
+        "shipType": "bulk_carrier",
+        "sizeClass": "Handymax",
+        "teu": null
+      },
+      "voyageDetails": {
+        "destination": "Huelva",
+        "lastPort": "Salaverry",
+        "lastPortCountry": "Peru",
+        "lastPortDepartureTime": "2026-11-07T19:52:32Z",
+        "lastPortLocode": "PESVY",
+        "locode": "ESHUV",
+        "portCountry": "Spain"
+      }
+    },
+    {
+      "aisStatic": {
+        "aisClass": "A",
+        "aisShiptype": "cargo_ships",
+        "callsign": "5LEJ2",
+        "dimA": 180,
+        "dimB": 0,
+        "dimC": 16,
+        "dimD": 16,
+        "flag": "Liberia",
+        "imo": 9952658,
+        "length": 180,
+        "mmsi": 636026283,
+        "name": "29 EKIM",
+        "typeOfShipAndCargo": 70,
+        "updateTime": "2026-09-23T08:24:37Z",
+        "width": 32
+      },
+      "aisVoyage": {
+        "cargotype": 0,
+        "dest": "BRPNG",
+        "draught": 10.6,
+        "eta": "2027-01-20T05:00:00Z",
+        "source": "T-AIS",
+        "updateTime": "2027-01-02T04:55:36Z"
+      },
+      "geoDetails": {
+        "area": "English Channel",
+        "status": "moving",
+        "timeOfATChange": "2026-12-30T02:15:07Z"
+      },
+      "vesselDetails": {
+        "deadWeight": 40017,
+        "grossTonnage": 25859,
+        "shipDBName": "29 EKIM",
+        "shipType": "bulk_carrier",
+        "sizeClass": "Handymax",
+        "teu": null
+      },
+      "voyageDetails": {
+        "destination": "Paranagua",
+        "lastPort": "St. Petersburg",
+        "lastPortCountry": "Russia",
+        "lastPortDepartureTime": "2026-12-24T15:52:59Z",
+        "lastPortLocode": "RULED",
+        "locode": "BRPNG",
+        "portCountry": "Brazil"
+      }
+    }
+  ]
+}

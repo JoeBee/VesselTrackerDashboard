@@ -1,0 +1,2900 @@
+{
+  "version": 2,
+  "timestampIso": "2027-01-02T05:12:26.426Z",
+  "timestampNy": "Jan 02, 2027, 12:12:26 AM EST",
+  "timeZone": "America/New_York",
+  "mode": "aisData",
+  "dataFetchType": "aisData",
+  "aisDataDuration": 2078,
+  "imoSource": "google_sheet:IMOs",
+  "imoWarning": null,
+  "inputImosCount": 14,
+  "rawRecordCount": 124,
+  "validRecordCount": 6,
+  "displayedRecordCount": 6,
+  "portLookup": {
+    "totalRules": 28515,
+    "source": "Google Sheet (Port Lookup)",
+    "correctionsCount": 72
+  },
+  "validation": {
+    "removedVesselsString": "113 bad auto-removed. Bad IMOs (0), Invalid countries (112), Bad ETAs (62)",
+    "badCount": 113,
+    "badImosCount": 0,
+    "invalidCountriesCount": 112,
+    "badEtasCount": 62,
+    "distinctInvalidCountries": [
+      "China",
+      "Cote d'Ivoire",
+      "India",
+      "Indonesia",
+      "Morocco",
+      "N/A",
+      "Norway",
+      "Russia",
+      "Tanzania",
+      "Turkiye",
+      "Ukraine",
+      "United States"
+    ]
+  },
+  "exclusions": {
+    "portExclusionsActiveDefault": true,
+    "dateFiltersActiveDefault": true,
+    "enabledPortRulesCount": 187,
+    "portExcluded": [],
+    "dateExcluded": [],
+    "mutuallyExcluded": []
+  },
+  "notFoundImos": [
+    "9910351",
+    "8404496",
+    "8416786",
+    "8701791",
+    "8802090",
+    "8913708",
+    "1111111",
+    "2222222"
+  ],
+  "badPortCorrections": [
+    {
+      "imo": "1111111",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "1111111",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "1111111",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "1111111",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "1111111",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "1111111",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "1111111",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "1111111",
+      "badPort": "A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "1111111",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "1111111",
+      "badPort": "SEA",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "1111111",
+      "badPort": "LAS PALMAS",
+      "goodPort": "Las Palmas",
+      "goodCountry": "Spain"
+    },
+    {
+      "imo": "1111111",
+      "badPort": "TEST",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "1111111",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "1111111",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "1111111",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "1111111",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "1111111",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "1111111",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "1111111",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "1111111",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "1111111",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "1111111",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "1111111",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "1111111",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "1111111",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "1111111",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "1111111",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "1111111",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "1111111",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "1111111",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "1111111",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "1111111",
+      "badPort": "-",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "1111111",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "1111111",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "1111111",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "1111111",
+      "badPort": "?",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "1111111",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "1111111",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "1111111",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "1111111",
+      "badPort": "-",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "2222222",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "2222222",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "2222222",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "2222222",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "2222222",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "2222222",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "2222222",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "2222222",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "2222222",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "2222222",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "2222222",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "2222222",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "2222222",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "2222222",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "2222222",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "2222222",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "2222222",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "2222222",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "2222222",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "2222222",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "2222222",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "2222222",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "2222222",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "2222222",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "2222222",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "2222222",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "2222222",
+      "badPort": "N/A",
+      "goodPort": "ZZZ",
+      "goodCountry": "N/A"
+    },
+    {
+      "imo": "8701791",
+      "badPort": "ID LUW",
+      "goodPort": "Indonesia",
+      "goodCountry": "Indonesia"
+    },
+    {
+      "imo": "8908791",
+      "badPort": "GRTSI",
+      "goodPort": "Tsingeli",
+      "goodCountry": "Greece"
+    },
+    {
+      "imo": "8913708",
+      "badPort": "NO VAK",
+      "goodPort": "Norway",
+      "goodCountry": "Norway"
+    },
+    {
+      "imo": "9386524",
+      "badPort": "ESALG",
+      "goodPort": "Algeciras",
+      "goodCountry": "Spain"
+    },
+    {
+      "imo": "9910363",
+      "badPort": "ES HUV",
+      "goodPort": "Huelva",
+      "goodCountry": "Spain"
+    }
+  ],
+  "configRuleCounts": {
+    "country-lookup.json": 72,
+    "port-lookup.json": 72,
+    "port-aliases.json": 0,
+    "port-exclusions.json": 0,
+    "date-filters.json": 112
+  },
+  "portLookupCandidates": [
+    {
+      "port": "0",
+      "count": 2,
+      "imos": [
+        "1111111"
+      ]
+    },
+    {
+      "port": "AAAAAAA",
+      "count": 1,
+      "imos": [
+        "1111111"
+      ]
+    },
+    {
+      "port": "1111",
+      "count": 1,
+      "imos": [
+        "1111111"
+      ]
+    },
+    {
+      "port": "MAOPING",
+      "count": 1,
+      "imos": [
+        "1111111"
+      ]
+    },
+    {
+      "port": "DIQUE LUJAN",
+      "count": 1,
+      "imos": [
+        "1111111"
+      ]
+    },
+    {
+      "port": "KOLKATAA",
+      "count": 1,
+      "imos": [
+        "1111111"
+      ]
+    },
+    {
+      "port": "NAULAKHI",
+      "count": 1,
+      "imos": [
+        "1111111"
+      ]
+    },
+    {
+      "port": "ZAPOROZHYE",
+      "count": 1,
+      "imos": [
+        "1111111"
+      ]
+    },
+    {
+      "port": "\\",
+      "count": 1,
+      "imos": [
+        "1111111"
+      ]
+    },
+    {
+      "port": "2",
+      "count": 1,
+      "imos": [
+        "1111111"
+      ]
+    },
+    {
+      "port": "DENEME1",
+      "count": 1,
+      "imos": [
+        "1111111"
+      ]
+    },
+    {
+      "port": "RODBYHAV",
+      "count": 1,
+      "imos": [
+        "2222222"
+      ]
+    },
+    {
+      "port": "GZ",
+      "count": 1,
+      "imos": [
+        "2222222"
+      ]
+    },
+    {
+      "port": "TOR",
+      "count": 1,
+      "imos": [
+        "2222222"
+      ]
+    },
+    {
+      "port": "OSMAR MARINE",
+      "count": 1,
+      "imos": [
+        "2222222"
+      ]
+    },
+    {
+      "port": "QUANG TRI",
+      "count": 1,
+      "imos": [
+        "2222222"
+      ]
+    },
+    {
+      "port": "ABCD",
+      "count": 1,
+      "imos": [
+        "2222222"
+      ]
+    },
+    {
+      "port": "SYTTS",
+      "count": 1,
+      "imos": [
+        "8404496"
+      ]
+    },
+    {
+      "port": "SESKO",
+      "count": 1,
+      "imos": [
+        "8416786"
+      ]
+    }
+  ],
+  "badDataSet": [
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "GABRIELLE",
+        "flag": "Liberia"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "FSO PUTERICAKERAWALA",
+        "flag": "Malaysia"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "QQQQQQQQQQQQQQQQQ",
+        "flag": "N/A"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "SPANISH WARSHIP F85",
+        "flag": "Spain"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "9999--1",
+        "flag": "N/A"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "MM NET 2",
+        "flag": "N/A"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "SHARJAH OPS ROOM",
+        "flag": "N/A"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "NET-LX-D5-P1",
+        "flag": "N/A"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "PASCOE",
+        "flag": "N/A"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "TEST"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "service_ship>dredger"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "DANSTAR",
+        "flag": "N/A"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "ESN",
+        "flag": "N/A"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "DAVAO DE SUR",
+        "flag": "Indonesia"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "TAN CANG P4",
+        "flag": "N/A"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "EDEL",
+        "flag": "Turkiye"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "M.V.AAI",
+        "flag": "India"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "KOLKATA"
+      },
+      "voyageDetails": {
+        "destination": "Kolkata",
+        "portCountry": "India"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "SISCO2",
+        "flag": "Jordan"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "EE",
+        "flag": "Ukraine"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "TITAN",
+        "flag": "Morocco"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "ASTAKOS",
+        "flag": "N/A"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "HSI 325",
+        "flag": "N/A"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "\\"
+      },
+      "voyageDetails": {
+        "destination": "N/A",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "FORTALEZA",
+        "flag": "Argentina"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "CORPUS"
+      },
+      "voyageDetails": {
+        "destination": "Corpus Christi",
+        "portCountry": "United States"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "KHASAB",
+        "flag": "Oman"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "PROBA",
+        "flag": "Ukraine"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "01002....4582",
+        "flag": "N/A"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "US GOVT VESSEL",
+        "flag": "United States"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "TURK HARP GEMISI",
+        "flag": "Turkiye"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "-"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "MD141650",
+        "flag": "Hong Kong"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "TCG ISTANBUL",
+        "flag": "Turkiye"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "ZHELINGYU58195",
+        "flag": "China"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "FRENCH WARSHIP",
+        "flag": "France"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "?"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "AP CEUTA",
+        "flag": "Spain"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "AAA",
+        "flag": "Japan"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 2222222,
+        "name": "SPERRY",
+        "flag": "United States"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "other"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 2222222,
+        "name": "SUGANYU02206-59-98%",
+        "flag": "N/A"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 2222222,
+        "name": "SPERRY",
+        "flag": "United States"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 2222222,
+        "name": "258",
+        "flag": "N/A"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 2222222,
+        "name": "QC714",
+        "flag": "Qatar"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 2222222,
+        "name": "DA 02-D29",
+        "flag": "N/A"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "general_cargo_ship"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 2222222,
+        "name": "BAYRAK",
+        "flag": "Somalia"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "OSMAR MARINE"
+      },
+      "voyageDetails": {
+        "destination": "N/A",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 2222222,
+        "name": "RADII 6536",
+        "flag": "N/A"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 2222222,
+        "name": "QC 710",
+        "flag": "Qatar"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 2222222,
+        "name": "GJM",
+        "flag": "N/A"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 2222222,
+        "name": "QC713",
+        "flag": "Qatar"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 2222222,
+        "name": "FRENCH WARSHIP",
+        "flag": "N/A"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 2222222,
+        "name": "QC807",
+        "flag": "N/A"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 2222222,
+        "name": "ANGEL",
+        "flag": "Saint Kitts and Nevis"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 2222222,
+        "name": "QC812",
+        "flag": "Qatar"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 2222222,
+        "name": "ZHEDAIYU04376-45-55",
+        "flag": "N/A"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 2222222,
+        "name": "EAGLE",
+        "flag": "N/A"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 2222222,
+        "name": "SUGANYU02286-75-06",
+        "flag": "N/A"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 2222222,
+        "name": "ATALANTA WARSHIP",
+        "flag": "N/A"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 2222222,
+        "name": "SH",
+        "flag": "N/A"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 2222222,
+        "name": "LV02",
+        "flag": "N/A"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "QUANG TRI"
+      },
+      "voyageDetails": {
+        "destination": "N/A",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 2222222,
+        "name": "KH99981",
+        "flag": "Vietnam"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 2222222,
+        "name": "KH99981TS",
+        "flag": "Vietnam"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 2222222,
+        "name": "TRC",
+        "flag": "Turkiye"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "TUZLA"
+      },
+      "voyageDetails": {
+        "destination": "Tuzla",
+        "portCountry": "Turkiye"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 2222222,
+        "name": "ZAYBXC",
+        "flag": "N/A"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 2222222,
+        "name": "FURTEST",
+        "flag": "Netherlands"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 2222222,
+        "name": "SAILOR",
+        "flag": "Russia"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "ABCD"
+      },
+      "voyageDetails": {
+        "destination": "N/A",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 2222222,
+        "name": "EDO MTL",
+        "flag": "France"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 2222222,
+        "name": "FRENCH WARSHIP",
+        "flag": "N/A"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 9910351,
+        "name": "23 NISAN",
+        "flag": "Liberia"
+      },
+      "aisVoyage": {
+        "eta": null,
+        "dest": "ESHUV"
+      },
+      "voyageDetails": {
+        "destination": "Huelva",
+        "portCountry": "Spain"
+      },
+      "vesselDetails": {
+        "deadWeight": 40007,
+        "shipType": "bulk_carrier"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "AAAAA",
+        "flag": "Bahamas"
+      },
+      "aisVoyage": {
+        "eta": "2026-11-26T11:00:00Z",
+        "dest": "AAAAAAA"
+      },
+      "voyageDetails": {
+        "destination": "N/A",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "LUHAIYU68865",
+        "flag": "China"
+      },
+      "aisVoyage": {
+        "eta": "2026-08-17T00:00:00Z",
+        "dest": "1111"
+      },
+      "voyageDetails": {
+        "destination": "N/A",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "NB258",
+        "flag": "Turkiye"
+      },
+      "aisVoyage": {
+        "eta": "2026-12-21T16:30:00Z",
+        "dest": "TUZLA"
+      },
+      "voyageDetails": {
+        "destination": "Tuzla",
+        "portCountry": "Turkiye"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "HMCS OTTAWA",
+        "flag": "Canada"
+      },
+      "aisVoyage": {
+        "eta": "2018-07-11T10:00:00Z",
+        "dest": "A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "BAIDE663",
+        "flag": "China"
+      },
+      "aisVoyage": {
+        "eta": "2026-12-02T05:00:00Z",
+        "dest": "DONG GUAN"
+      },
+      "voyageDetails": {
+        "destination": "Dongguan",
+        "portCountry": "China"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "CHUTIANCHANJIANGRUGE",
+        "flag": "China"
+      },
+      "aisVoyage": {
+        "eta": "2027-01-02T23:30:00Z",
+        "dest": "MAOPING"
+      },
+      "voyageDetails": {
+        "destination": "N/A",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "HAIXUN15036",
+        "flag": "China"
+      },
+      "aisVoyage": {
+        "eta": "2026-12-16T17:30:00Z",
+        "dest": "HUANG HUA"
+      },
+      "voyageDetails": {
+        "destination": "Huanghua",
+        "portCountry": "China"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "GODAVARI",
+        "flag": "N/A"
+      },
+      "aisVoyage": {
+        "eta": "2018-01-04T00:00:00Z",
+        "dest": "MUM"
+      },
+      "voyageDetails": {
+        "destination": "Mumbai",
+        "portCountry": "India"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "BRAVATTEN",
+        "flag": "Ukraine"
+      },
+      "aisVoyage": {
+        "eta": "2022-12-31T12:00:00Z",
+        "dest": "KHERSON"
+      },
+      "voyageDetails": {
+        "destination": "Kherson",
+        "portCountry": "Ukraine"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "SANT GYANESHWAR",
+        "flag": "India"
+      },
+      "aisVoyage": {
+        "eta": "2016-01-04T00:00:00Z",
+        "dest": "MUM"
+      },
+      "voyageDetails": {
+        "destination": "Mumbai",
+        "portCountry": "India"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "SB-738",
+        "flag": "Russia"
+      },
+      "aisVoyage": {
+        "eta": "2019-07-19T15:00:00Z",
+        "dest": "SEA"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "PARANA",
+        "flag": "Argentina"
+      },
+      "aisVoyage": {
+        "eta": "2027-02-01T13:00:00Z",
+        "dest": "DIQUE LUJAN"
+      },
+      "voyageDetails": {
+        "destination": "N/A",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "M.V.RIVER PEARL 2",
+        "flag": "India"
+      },
+      "aisVoyage": {
+        "eta": "2022-01-07T08:00:00Z",
+        "dest": "KOLKATAA"
+      },
+      "voyageDetails": {
+        "destination": "N/A",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "M.V. ABHISHREE",
+        "flag": "India"
+      },
+      "aisVoyage": {
+        "eta": "2019-11-14T06:29:00Z",
+        "dest": "NAULAKHI"
+      },
+      "voyageDetails": {
+        "destination": "N/A",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "FRENCH WARSHIP",
+        "flag": "N/A"
+      },
+      "aisVoyage": {
+        "eta": "2018-01-01T00:00:00Z",
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "OM DATTA JALARANI",
+        "flag": "N/A"
+      },
+      "aisVoyage": {
+        "eta": "2017-05-24T00:00:00Z",
+        "dest": "SIKKA"
+      },
+      "voyageDetails": {
+        "destination": "Sikka",
+        "portCountry": "India"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "M.V. JAL KAMAL",
+        "flag": "N/A"
+      },
+      "aisVoyage": {
+        "eta": "2018-01-22T00:00:00Z",
+        "dest": "MUMBAI"
+      },
+      "voyageDetails": {
+        "destination": "Mumbai",
+        "portCountry": "India"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "THU MUA DUY A 30",
+        "flag": "Vietnam"
+      },
+      "aisVoyage": {
+        "eta": "2026-12-31T00:00:00Z",
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "JEET-II",
+        "flag": "India"
+      },
+      "aisVoyage": {
+        "eta": "2018-01-14T07:06:00Z",
+        "dest": "MUM"
+      },
+      "voyageDetails": {
+        "destination": "Mumbai",
+        "portCountry": "India"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "MALDAR III",
+        "flag": "N/A"
+      },
+      "aisVoyage": {
+        "eta": "2020-03-17T08:00:00Z",
+        "dest": "MUMBAI"
+      },
+      "voyageDetails": {
+        "destination": "Mumbai",
+        "portCountry": "India"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "YARD413",
+        "flag": "Turkiye"
+      },
+      "aisVoyage": {
+        "eta": "2020-01-01T01:01:00Z",
+        "dest": "IZMIR"
+      },
+      "voyageDetails": {
+        "destination": "Izmir",
+        "portCountry": "Turkiye"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "SVYATIY.PETRO",
+        "flag": "N/A"
+      },
+      "aisVoyage": {
+        "eta": "2019-11-15T00:00:00Z",
+        "dest": "ZAPOROZHYE"
+      },
+      "voyageDetails": {
+        "destination": "N/A",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "NOT DEFINED",
+        "flag": "Russia"
+      },
+      "aisVoyage": {
+        "eta": "2021-01-01T01:01:00Z",
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "J186",
+        "flag": "India"
+      },
+      "aisVoyage": {
+        "eta": "2023-03-23T00:00:00Z",
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "TURKISH WARSHIP 1",
+        "flag": "Turkiye"
+      },
+      "aisVoyage": {
+        "eta": "2026-01-01T01:00:00Z",
+        "dest": "0"
+      },
+      "voyageDetails": {
+        "destination": "N/A",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "SL NAVY SHIP P702",
+        "flag": "Germany"
+      },
+      "aisVoyage": {
+        "eta": "2023-01-01T01:01:00Z",
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "SLNS SAYURA",
+        "flag": "Germany"
+      },
+      "aisVoyage": {
+        "eta": "2025-01-01T01:01:00Z",
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "MILGEM",
+        "flag": "Pakistan"
+      },
+      "aisVoyage": {
+        "eta": "2023-12-05T10:00:00Z",
+        "dest": "IZMIR"
+      },
+      "voyageDetails": {
+        "destination": "Izmir",
+        "portCountry": "Turkiye"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "AAAAAAAAAA",
+        "flag": "South Korea"
+      },
+      "aisVoyage": {
+        "eta": "2023-11-08T17:00:00Z",
+        "dest": "ABIDJAN"
+      },
+      "voyageDetails": {
+        "destination": "Abidjan",
+        "portCountry": "Cote d'Ivoire"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "TTESTT",
+        "flag": "Russia"
+      },
+      "aisVoyage": {
+        "eta": "2024-10-05T03:00:00Z",
+        "dest": "ST.PETERSBURG"
+      },
+      "voyageDetails": {
+        "destination": "St. Petersburg",
+        "portCountry": "Russia"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "T111",
+        "flag": "India"
+      },
+      "aisVoyage": {
+        "eta": "2025-06-28T10:47:00Z",
+        "dest": "2"
+      },
+      "voyageDetails": {
+        "destination": "N/A",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "DENEMEE",
+        "flag": "N/A"
+      },
+      "aisVoyage": {
+        "eta": "2024-11-14T20:00:00Z",
+        "dest": "DENEME1"
+      },
+      "voyageDetails": {
+        "destination": "N/A",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "TURKISH SUBMARINE 8",
+        "flag": "N/A"
+      },
+      "aisVoyage": {
+        "eta": "2025-01-03T21:00:00Z",
+        "dest": "GOLCUK"
+      },
+      "voyageDetails": {
+        "destination": "Golcuk",
+        "portCountry": "Turkiye"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "QIONGLINYU11060",
+        "flag": "China"
+      },
+      "aisVoyage": {
+        "eta": "2025-12-31T00:00:00Z",
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "ORUCREIS",
+        "flag": "Turkiye"
+      },
+      "aisVoyage": {
+        "eta": "2026-09-27T21:10:00Z",
+        "dest": "-"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "NB254",
+        "flag": "Turkiye"
+      },
+      "aisVoyage": {
+        "eta": "2026-06-05T17:00:00Z",
+        "dest": "TUZLA"
+      },
+      "voyageDetails": {
+        "destination": "Tuzla",
+        "portCountry": "Turkiye"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "NB255",
+        "flag": "Turkiye"
+      },
+      "aisVoyage": {
+        "eta": "2026-04-28T19:00:00Z",
+        "dest": "TUZLA"
+      },
+      "voyageDetails": {
+        "destination": "Tuzla",
+        "portCountry": "Turkiye"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "NB256",
+        "flag": "N/A"
+      },
+      "aisVoyage": {
+        "eta": "2026-07-09T18:00:00Z",
+        "dest": "TUZLA"
+      },
+      "voyageDetails": {
+        "destination": "Tuzla",
+        "portCountry": "Turkiye"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1111111,
+        "name": "TCG GAZIANTEP",
+        "flag": "Turkiye"
+      },
+      "aisVoyage": {
+        "eta": "2027-01-01T01:00:00Z",
+        "dest": "0"
+      },
+      "voyageDetails": {
+        "destination": "N/A",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 2222222,
+        "name": "IVY2",
+        "flag": "Denmark"
+      },
+      "aisVoyage": {
+        "eta": "2026-12-31T02:00:00Z",
+        "dest": "RODBYHAV"
+      },
+      "voyageDetails": {
+        "destination": "N/A",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 2222222,
+        "name": "XINJININ6",
+        "flag": "China"
+      },
+      "aisVoyage": {
+        "eta": "2020-12-31T00:00:00Z",
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "general_cargo_ship"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 2222222,
+        "name": "KANGQI68",
+        "flag": "China"
+      },
+      "aisVoyage": {
+        "eta": "2026-12-29T13:00:00Z",
+        "dest": "GZ"
+      },
+      "voyageDetails": {
+        "destination": "N/A",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "general_cargo_ship"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 2222222,
+        "name": "DAEDONG NO.5",
+        "flag": "N/A"
+      },
+      "aisVoyage": {
+        "eta": "2014-04-22T10:00:00Z",
+        "dest": "BHAVNAGAR"
+      },
+      "voyageDetails": {
+        "destination": "Bhavnagar",
+        "portCountry": "India"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 2222222,
+        "name": "NAVICO",
+        "flag": "United States"
+      },
+      "aisVoyage": {
+        "eta": "2015-01-01T00:00:00Z",
+        "dest": "TOR"
+      },
+      "voyageDetails": {
+        "destination": "N/A",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 2222222,
+        "name": "MALAGA",
+        "flag": "N/A"
+      },
+      "aisVoyage": {
+        "eta": "2019-08-01T15:15:00Z",
+        "dest": "AGADIR"
+      },
+      "voyageDetails": {
+        "destination": "Agadir",
+        "portCountry": "Morocco"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 2222222,
+        "name": "LUOIDONG",
+        "flag": "N/A"
+      },
+      "aisVoyage": {
+        "eta": "2026-11-30T00:00:00Z",
+        "dest": "N/A"
+      },
+      "voyageDetails": {
+        "destination": "ZZZ",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": null,
+        "shipType": "N/A"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 8404496,
+        "name": "JENNIFER",
+        "flag": "San Marino"
+      },
+      "aisVoyage": {
+        "eta": "2027-01-03T05:00:00Z",
+        "dest": "SYTTS"
+      },
+      "voyageDetails": {
+        "destination": "N/A",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": 1576,
+        "shipType": "general_cargo_ship"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 8416786,
+        "name": "ORANESS",
+        "flag": "Denmark"
+      },
+      "aisVoyage": {
+        "eta": "2027-01-04T11:00:00Z",
+        "dest": "SESKO"
+      },
+      "voyageDetails": {
+        "destination": "N/A",
+        "portCountry": "N/A"
+      },
+      "vesselDetails": {
+        "deadWeight": 2586,
+        "shipType": "oil_and_chemical_tanker>chemical_tanker"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 8701791,
+        "name": "LNG MALEO",
+        "flag": "Japan"
+      },
+      "aisVoyage": {
+        "eta": "2027-01-09T23:00:00Z",
+        "dest": "ID LUW"
+      },
+      "voyageDetails": {
+        "destination": "Indonesia",
+        "portCountry": "Indonesia"
+      },
+      "vesselDetails": {
+        "deadWeight": 66892,
+        "shipType": "gas_tanker>lng_tanker"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 8802090,
+        "name": "BALTIC SUMMER",
+        "flag": "Bahamas"
+      },
+      "aisVoyage": {
+        "eta": "2027-01-16T06:00:00Z",
+        "dest": "TANGA"
+      },
+      "voyageDetails": {
+        "destination": "Tanga",
+        "portCountry": "Tanzania"
+      },
+      "vesselDetails": {
+        "deadWeight": 12350,
+        "shipType": "general_cargo_ship>refrigerated_cargo_ship"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 8913708,
+        "name": "KEY FJORD",
+        "flag": "Norway"
+      },
+      "aisVoyage": {
+        "eta": "2027-01-03T03:30:00Z",
+        "dest": "NO VAK"
+      },
+      "voyageDetails": {
+        "destination": "Norway",
+        "portCountry": "Norway"
+      },
+      "vesselDetails": {
+        "deadWeight": 6519,
+        "shipType": "oil_and_chemical_tanker>chemical_oil_products_tanker"
+      }
+    }
+  ],
+  "validVessels": [
+    {
+      "aisStatic": {
+        "imo": 9910363,
+        "name": "19 MAYIS",
+        "flag": "Liberia"
+      },
+      "aisVoyage": {
+        "eta": "2027-01-04T12:00:00Z",
+        "dest": "ES HUV"
+      },
+      "voyageDetails": {
+        "destination": "Huelva",
+        "portCountry": "Spain"
+      },
+      "vesselDetails": {
+        "deadWeight": 40010,
+        "shipType": "bulk_carrier"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 9952658,
+        "name": "29 EKIM",
+        "flag": "Liberia"
+      },
+      "aisVoyage": {
+        "eta": "2027-01-20T05:00:00Z",
+        "dest": "BRPNG"
+      },
+      "voyageDetails": {
+        "destination": "Paranagua",
+        "portCountry": "Brazil"
+      },
+      "vesselDetails": {
+        "deadWeight": 40017,
+        "shipType": "bulk_carrier"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 9386524,
+        "name": "A LA MARINE",
+        "flag": "Belgium"
+      },
+      "aisVoyage": {
+        "eta": "2027-01-03T06:00:00Z",
+        "dest": "ESALG"
+      },
+      "voyageDetails": {
+        "destination": "Algeciras",
+        "portCountry": "Spain"
+      },
+      "vesselDetails": {
+        "deadWeight": 20069,
+        "shipType": "container_ship"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 8908791,
+        "name": "GLORY",
+        "flag": "Barbados"
+      },
+      "aisVoyage": {
+        "eta": "2027-01-01T20:00:00Z",
+        "dest": "GRTSI"
+      },
+      "voyageDetails": {
+        "destination": "Tsingeli",
+        "portCountry": "Greece"
+      },
+      "vesselDetails": {
+        "deadWeight": 3504,
+        "shipType": "general_cargo_ship"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 1045227,
+        "name": "JNS RIVER",
+        "flag": "Hong Kong"
+      },
+      "aisVoyage": {
+        "eta": "2026-12-25T22:30:00Z",
+        "dest": "COATZACOALCOS"
+      },
+      "voyageDetails": {
+        "destination": "Coatzacoalcos",
+        "portCountry": "Mexico"
+      },
+      "vesselDetails": {
+        "deadWeight": 40503,
+        "shipType": "bulk_carrier"
+      }
+    },
+    {
+      "aisStatic": {
+        "imo": 8912297,
+        "name": "YEOMAN BONTRUP",
+        "flag": "Bahamas"
+      },
+      "aisVoyage": {
+        "eta": "2027-01-02T05:00:00Z",
+        "dest": "NLAMS"
+      },
+      "voyageDetails": {
+        "destination": "Amsterdam",
+        "portCountry": "Netherlands"
+      },
+      "vesselDetails": {
+        "deadWeight": 96772,
+        "shipType": "bulk_carrier>self_discharging_bulk_carrier"
+      }
+    }
+  ]
+}

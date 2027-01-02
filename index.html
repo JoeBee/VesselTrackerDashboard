@@ -1,0 +1,1139 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vessel Tracker Auto Dashboard</title>
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAARhSURBVFhHvZdtTBt1HMf7cq9sy3Et0MVXS8REFxITX5PoC32nOBGNLhgfNrOJRCeDTeFYx5oVJ2O6IQRbmdMSTFx8YcycQ7dAlkx0MZtBnnq9Xq/Xdh1teWrXbnzN/67X9loovSbjm/xe3Iv28/3/nu5/Ot0mopxCrX5YbNYPigwJ44DIGM8KcnwhMMb+dPQJjPGUwFAkenmGOpkOG89QPTxDWXmGPsY1012+unxGoZzsDr0jYDMMB+KGYRGGIRGGQRHGr0QYz/lhPOuH8Us/Ks74UdEvoKJPQMXnAqhTAqheHyi7D9RJHyptPlSe4FF5nEellQd9jAfNeEF3eUF3ci66i63KR+v0zmCd3hGYNnwdwMODe2H61AvTEU40H2Xrs3Qnu+MRR4DdFvhRjhiAqZ2L0IfSmdA7ggPbCu/gYDrsganN84t0+nJq/vg5EQNTy5jgEnD+vYLnRoJa4TAdYqHTDwXryoFHEw+Qq0RqHfVDAU1w00eSAaFVC5yk/ftbqxnwlYU4onHZzI+3VzXBzR8SA4MiowVOaj4bTklA1z8rUtpPTy5Jz95IShPc3OqWDWiBk4b7eSYuAYPL92G/GsMtMSk9T/H3NMHNH7ihkzacBjjp9sbRO5kS5OrdH8Ka4OYWYkBar6XDlVHbOxZGeFWu/VpyHe9fvKsZXnVQMaARroya6+aKZGCCTZQFrzqwAB15sZQCJ2m3X4tJNZfij2ztvZH76L0SleO3KHovR9EyFt4SXvUeMdAvMFvBLXafNOda9fwZf1F41X7FQBG4knYyahOehJRuJcgUEJE9MLkQz8Z8HBdvruDRNk9RePU+YqBPYLaCb7ZeXX/JPUCgpdY8F179zjx06cuEZjhpOJWBMuDVb89DJ99ktMNJt6sMlAGvfosYINeoTeDfTK1gce0Bun+NYtcJX8GouaaWZQPz8Q3hB8+H4I+kcG16bUN4zZvEgHSHK4S/MBLKdDMRmYLjlyKqOXf9mTWQC2/5LoRgTG5QRZ1j4QJ4TfOcbCAfvssuZDo8V97FlGrJqAzknHxyVn5X5CqRXMez3bwKXrOXGLDxTH7NX7mgPj2RO5xCoyOo6nbXjbSBubiq5s/YeEwL9zK/TaZ3SOfoHRW85g1ioIdnNmo46+Uoms6HMJh+1RJNcQk8YeUzDTeaayAN393hwfi/2fvC6OSSdPLPflpE7QG3Cm55nRiw8kw+fLNuV0SWzL5vQxifXpOeb7gT2O8MYvT6EmJr2ZvS+O1VPNbiLki7Are8Ngsd1c21F4MrNSe7PZrz58VE6n34Qqig4fLhlleJAStfvxVcqflTPTx6L0XgvSvfiPI1JyYxcjWGp9s9JcEtTbPQ6btYQynw/Dl/8hMODf1+NJz2o6HPj91tng3nvBh8Z+MspO8CutP7uxZ4KRuuFPjOPTOsZIDqYmvpI1x8W+Evz8Dy0nT288zcwTbR7Vx82+Av/teagSuiOtha+mPP9YcJt+yZEXNP/j/7t0yieTMlrgAAAABJRU5ErkJggg=="
+    />
+    <link rel="shortcut icon" href="./favicon.ico?v=4" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=4" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <meta name="theme-color" content="#0b1320" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="topbar-main">
+          <div class="brand">
+            <a href="./" class="brand-icon brand-home-link" title="Go to Vessel Tracker Auto Home" aria-label="Vessel Tracker Auto Home">⚓</a>
+            <div>
+              <h1><a href="./" class="brand-title-link">Vessel Tracker Auto</a></h1>
+              <p class="subtitle">AIS Data Monitor · New York Time · Automated Scheduler</p>
+            </div>
+          </div>
+          <div class="topbar-auth-group">
+            <div id="presenceBar" class="presence-bar" aria-label="Active users"></div>
+            <button id="btnAdminUnlock" class="btn btn-secondary hidden" title="Log in to edit schedule, IMOs, and trigger API fetches">
+              Log In
+            </button>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <button id="timerBadgeBtn" class="badge badge-muted badge-btn" title="Open Schedule &amp; Timer controls">
+            Timer: Loading...
+          </button>
+          <span id="modeBadge" class="badge badge-muted">Connecting...</span>
+          <div class="topbar-sheet-links" aria-label="Google Sheets workbooks">
+            <a
+              id="topLinkInputsSheet"
+              class="btn btn-secondary btn-xs topbar-sheet-link"
+              href="https://docs.google.com/spreadsheets/d/1X_5HdJU6aWOE2yrSuUlgQzl84fa8cfm7R5hHrrnYoAc/edit?gid=0#gid=0"
+              target="_blank"
+              rel="noopener noreferrer"
+              title="This sheet includes IMO inputs and some configuration settings."
+            >
+              Inputs Workbook ↗
+            </a>
+            <a
+              id="topLinkDataSheet"
+              class="btn btn-secondary btn-xs topbar-sheet-link"
+              href="https://docs.google.com/spreadsheets/d/1OQpSAGPNgwy3PM2GUsgOnlRQ4bfwijq2tJyEAZ1GsYY/edit?gid=0#gid=0"
+              target="_blank"
+              rel="noopener noreferrer"
+              title="All fetched data goes here."
+            >
+              Data Workbook ↗
+            </a>
+          </div>
+        </div>
+      </header>
+
+      <nav class="tabs" role="tablist">
+        <button class="tab active" data-tab="data" role="tab" aria-selected="true">Retrieve Data</button>
+        <button class="tab" data-tab="fleet" role="tab" aria-selected="false">Fleet Management</button>
+        <button class="tab" data-tab="configs" role="tab" aria-selected="false">Config Data</button>
+        <button class="tab" data-tab="schedule" role="tab" aria-selected="false">Schedule &amp; Timer</button>
+        <button class="tab" data-tab="history" role="tab" aria-selected="false">History</button>
+        <button class="tab tab-devinfo" data-tab="devinfo" role="tab" aria-selected="false">Developer Info</button>
+        <button class="tab" data-tab="settings" role="tab" aria-selected="false">Settings &amp; Integration</button>
+      </nav>
+
+      <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+      <div id="globalFetchBanner" class="fetch-banner hidden" role="status" aria-live="polite">
+        <div class="fetch-banner-top">
+          <span class="spinner" aria-hidden="true"></span>
+          <span id="globalFetchLabel">Fetching AIS data...</span>
+          <a id="globalFetchRunLink" class="fetch-run-link hidden" target="_blank" rel="noopener noreferrer">View Run ↗</a>
+          <span id="globalFetchElapsed" class="fetch-elapsed">0.0s</span>
+        </div>
+        <div id="globalFetchStages" class="fetch-stages"></div>
+      </div>
+
+      <!-- DATA TAB -->
+      <section id="tab-data" class="tab-panel active">
+        <div class="data-tab-fetch-bar">
+          <div id="fleetFetchGroup" class="fleet-fetch-group hidden">
+            <button id="btnRunFleetFetch" class="btn btn-primary" title="Fetch entire VesselTracker fleet (max once per hour)">
+              Get Entire Fleet Data
+            </button>
+            <div id="fleetCooldownNote" class="fleet-cooldown-note">
+              <span>Last run: Never</span>
+              <span>Next run: Available now</span>
+            </div>
+          </div>
+          <div id="aisFetchGroup" class="ais-fetch-group hidden">
+            <button id="btnRunFetch" class="btn btn-primary" title="Trigger a live API fetch now (reads IMOs from Google Sheet)">
+              Get AIS Data
+            </button>
+            <a id="btnOpenInputsSheet" class="btn btn-secondary btn-sm hidden" target="_blank" rel="noopener noreferrer">
+              Inputs Workbook ↗
+            </a>
+            <a id="btnOpenSheet" class="btn btn-secondary btn-sm hidden" target="_blank" rel="noopener noreferrer">
+              Data Workbook ↗
+            </a>
+          </div>
+          <div id="sheetTabOptionsWrap" class="sheet-tab-options hidden">
+            <label
+              id="deleteOldTabsWrap"
+              class="delete-old-tabs-option"
+              title="When checked, deletes all previous tabs in the Data Workbook after creating the new tab."
+            >
+              <input id="chkDeleteOldTabs" type="checkbox" checked />
+              <span>Delete old tabs in Data Workbook</span>
+            </label>
+            <div class="data-tab-option-row">
+              <label class="data-tab-option-label" for="chkDataTabOption">
+                <input id="chkDataTabOption" type="checkbox" />
+                <span>Merge into worksheet:</span>
+              </label>
+              <select
+                id="dataWorkbookTabSelect"
+                class="data-workbook-tab-select"
+                aria-label="Tabs in Data Workbook"
+                title="Tabs in the Data Workbook"
+              >
+                <option value="">Loading tabs...</option>
+              </select>
+              <button
+                type="button"
+                id="btnMergeDuplicatesBadge"
+                class="info-icon-btn excluded-icon-btn is-zero hidden"
+                title="Duplicate IMOs removed on last merge — click for details"
+                aria-label="Duplicate IMOs removed on last merge"
+              >0</button>
+            </div>
+          </div>
+        </div>
+
+        <details id="runSummaryBox" class="card run-summary-box">
+          <summary class="run-summary-header">
+            <div class="run-summary-title-group">
+              <span class="run-summary-title">Run Summary</span>
+              <span id="runSummaryInline" class="muted">No snapshot loaded yet</span>
+            </div>
+            <span class="dev-panel-chevron" aria-hidden="true">⌄</span>
+          </summary>
+          <div class="run-summary-grid">
+            <div class="run-summary-item">
+              <span class="kpi-label">Button Pressed</span>
+              <strong id="kpiButtonPressed" class="kpi-value kpi-small">—</strong>
+            </div>
+            <div class="run-summary-item">
+              <span class="kpi-label">Date / Time Pressed</span>
+              <strong id="kpiTimestampPressed" class="kpi-value kpi-small">—</strong>
+            </div>
+            <div class="run-summary-item">
+              <span class="kpi-label">Records</span>
+              <span class="run-summary-metric">Displayed: <strong id="kpiRecordsFiltered">0</strong></span>
+              <span class="run-summary-metric">Total Records: <strong id="kpiRecordsRetrieved">0</strong></span>
+            </div>
+            <div class="run-summary-item">
+              <span class="kpi-label">Columns</span>
+              <span class="run-summary-metric">Displayed: <strong id="kpiColumnsFiltered">0</strong></span>
+              <span class="run-summary-metric">Total Columns: <strong id="kpiColumnsRetrieved">0</strong></span>
+            </div>
+          </div>
+        </details>
+
+        <div class="card toolbar-card">
+          <div class="toolbar-row data-toolbar-row">
+            <div class="field-inline data-filter-field">
+              <label for="searchInput">Filter Rows</label>
+              <input id="searchInput" type="search" placeholder="Search vessel name, IMO, MMSI, destination..." />
+            </div>
+            <div class="data-toolbar-right">
+              <div class="toolbar-copy-row">
+                <button id="btnCopyTableFull" class="btn btn-secondary copy-table-btn" title="Copy visible table rows to clipboard">
+                  <span>Copy Table</span>
+                  <span id="copyTableColsNote" class="copy-btn-sub">10 columns</span>
+                </button>
+                <div class="copy-all-stack">
+                  <button type="button" id="btnCopyAllUntrimmed" class="link-btn copy-all-link" title="Copy every downloaded vessel record and all fields without exclusions or column trimming">
+                    Copy All Data (Not Trimmed)
+                  </button>
+                  <span id="copyAllUntrimmedCount" class="copy-all-count">0 records</span>
+                </div>
+              </div>
+              <details id="csvDownloadBox" class="csv-download-box">
+                <summary class="csv-download-toggle" title="Expand or collapse CSV download and snapshots">
+                  <span class="csv-toggle-label">CSV</span>
+                  <span class="csv-toggle-chevron" aria-hidden="true">‹</span>
+                </summary>
+                <div class="csv-download-content">
+                  <button id="btnDownloadCsv" class="btn btn-secondary">Download CSV</button>
+                  <div class="field-inline csv-snapshot-field">
+                    <label for="snapshotSelect">CSV Snapshot</label>
+                    <select id="snapshotSelect">
+                      <option value="">No saved snapshots yet</option>
+                    </select>
+                  </div>
+                </div>
+              </details>
+            </div>
+          </div>
+        </div>
+
+        <div id="pipelineBar" class="card pipeline-bar hidden">
+          <div class="pipeline-row">
+            <div class="pipeline-stats">
+              <span id="pipelineCountBadge" class="pill pill-ok">AIS Data (0/0)</span>
+              <span id="pipelineDurationBadge" class="pill pill-muted hidden">0.00s</span>
+              <button type="button" id="btnCopyBadData" class="pill pill-btn pill-warn" title="Copy auto-removed bad records to clipboard">
+                Bad Removed: 0
+              </button>
+              <span id="pipelinePortFixesBadge" class="pill pill-muted">Port Fixes: 0</span>
+              <button type="button" id="btnCopyCandidates" class="pill pill-btn pill-muted" title="Copy unmatched port lookup candidates to clipboard">
+                Candidates: 0
+              </button>
+              <button type="button" id="btnCopyNotFound" class="pill pill-btn pill-muted" title="Copy Not Found IMOs to clipboard">
+                Not Found: 0
+              </button>
+            </div>
+          </div>
+
+          <div id="aisExclusionsPanel" class="ais-exclusions-panel hidden">
+            <div class="ais-exclusions-grid">
+              <div class="ais-excl-card">
+                <label class="ais-excl-check" title="Apply port exclusions">
+                  <input id="chkPortExclusions" type="checkbox" checked />
+                  <span id="lblPortExclusions">AIS Port Excl. (0)</span>
+                </label>
+                <strong id="portExcludedCount" class="ais-excl-count">0 port exclusions</strong>
+                <div id="portExclCopyActions" class="ais-excl-actions">
+                  <button type="button" id="btnCopyPortExclTable" class="btn btn-secondary btn-xs" title="(Ports) Copy excluded table to clipboard">▦</button>
+                  <button type="button" id="btnCopyPortExclImos" class="btn btn-secondary btn-xs" title="(Ports) Copy excluded IMOs to clipboard">🧾</button>
+                </div>
+              </div>
+
+              <div class="ais-excl-card">
+                <label class="ais-excl-check" title="Apply AIS date filters (-14 day offset auto-applied)">
+                  <input id="chkDateFilters" type="checkbox" checked />
+                  <span class="ais-excl-label-stack">
+                    <span>AIS Date Filters</span>
+                    <em>-14 day offset auto-applied</em>
+                  </span>
+                </label>
+                <strong id="dateExcludedCount" class="ais-excl-count">0 date exclusions</strong>
+                <div id="dateExclCopyActions" class="ais-excl-actions">
+                  <button type="button" id="btnCopyDateExclTable" class="btn btn-secondary btn-xs" title="(Dates) Copy excluded table to clipboard">▦</button>
+                  <button type="button" id="btnCopyDateExclImos" class="btn btn-secondary btn-xs" title="(Dates) Copy excluded IMOs to clipboard">🧾</button>
+                </div>
+              </div>
+            </div>
+
+            <div id="mutualExclusionGroup" class="ais-mutual-bar">
+              <strong id="mutualExcludedCount">Mutually excluded count 0</strong>
+              <div class="ais-excl-actions">
+                <button type="button" id="btnCopyMutualTable" class="btn btn-secondary btn-xs" title="Copy Mutually Excluded Table">▦</button>
+                <button type="button" id="btnCopyMutualImos" class="btn btn-secondary btn-xs" title="Copy Mutually Excluded IMOs">🧾</button>
+              </div>
+            </div>
+          </div>
+
+          <div id="pipelineWarnings" class="pipeline-warnings hidden"></div>
+        </div>
+
+        <div class="card table-card">
+          <div id="tableLoadingOverlay" class="table-loading-overlay hidden" role="status" aria-live="polite">
+            <div class="table-loading-bar"></div>
+            <div class="table-loading-box">
+              <span class="spinner spinner-lg" aria-hidden="true"></span>
+              <div>
+                <div id="tableLoadingLabel" class="table-loading-title">Fetching AIS data...</div>
+                <div id="tableLoadingElapsed" class="table-loading-sub">Elapsed: 0.0s</div>
+              </div>
+            </div>
+          </div>
+          <div id="tableEmpty" class="empty-state">
+            <h3>No AIS snapshot loaded yet</h3>
+            <p>
+              Click <strong>Get AIS Data</strong> to read IMOs from your private Google Sheet, fetch AIS data, and update
+              the <strong>AIS Export</strong> tab.
+            </p>
+          </div>
+          <div id="tableWrapper" class="table-wrapper hidden">
+            <table id="dataTable">
+              <thead id="tableHead"></thead>
+              <tbody id="tableBody"></tbody>
+            </table>
+          </div>
+          <div id="dataPagerRow" class="config-pager hidden">
+            <span id="dataPagerInfo" class="muted">Showing 0–0 of 0</span>
+            <div class="toolbar-buttons" style="align-items: center">
+              <label for="dataPageSizeSelect" class="muted" style="font-size: 0.8rem">Rows:</label>
+              <select id="dataPageSizeSelect" style="width: auto; padding: 4px 8px">
+                <option value="15">15</option>
+                <option value="25" selected>25</option>
+                <option value="50">50</option>
+                <option value="100">100</option>
+                <option value="0">All</option>
+              </select>
+              <button type="button" id="btnDataPrevPage" class="btn btn-secondary btn-sm">← Prev</button>
+              <button type="button" id="btnDataNextPage" class="btn btn-secondary btn-sm">Next →</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- HISTORY TAB -->
+      <section id="tab-history" class="tab-panel">
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <span class="kpi-label">Last Run (NY Time)</span>
+            <strong id="histLastRun" class="kpi-value kpi-small">None yet</strong>
+            <span id="histLastRunRel" class="helper-text" style="margin-top: 0">—</span>
+          </div>
+        </div>
+
+        <div class="card toolbar-card">
+          <div class="toolbar-row" style="justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px">
+            <div class="preset-row" role="group" aria-label="Filter history">
+              <button type="button" class="chip active" data-hist-filter="all">All</button>
+              <button type="button" class="chip" data-hist-filter="scheduled">Scheduled</button>
+              <button type="button" class="chip" data-hist-filter="manual">Manual</button>
+              <button type="button" class="chip" data-hist-filter="activity">User Activity</button>
+              <button type="button" class="chip" data-hist-filter="error">Errors</button>
+            </div>
+            <div class="field-inline grow" style="min-width: 220px">
+              <input id="activitySearchInput" type="search" placeholder="Search user, time zone, or button clicked..." />
+            </div>
+            <div class="toolbar-buttons">
+              <button id="btnPullGitHub" class="btn btn-primary">Pull Latest from GitHub</button>
+              <button id="btnRefreshHistory" class="btn btn-secondary">Refresh</button>
+              <button type="button" id="btnClearActivity" class="btn btn-secondary">Clear Activity</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card table-card">
+          <div id="historyEmpty" class="empty-state">
+            <h3>No history recorded yet</h3>
+            <p>Click buttons, trigger <strong>Get AIS Data</strong>, or <strong>Pull Latest from GitHub</strong> to view history.</p>
+          </div>
+          <div id="historyTableWrapper" class="table-wrapper hidden">
+            <table>
+              <thead>
+                <tr>
+                  <th>Time (New York)</th>
+                  <th>When</th>
+                  <th>Status</th>
+                  <th>Trigger</th>
+                  <th>Mode</th>
+                  <th>User</th>
+                  <th>Time Zone</th>
+                  <th>Button / Action</th>
+                  <th>Records</th>
+                  <th>Duration</th>
+                  <th>Snapshot / Actions</th>
+                </tr>
+              </thead>
+              <tbody id="historyTableBody"></tbody>
+            </table>
+          </div>
+          <div id="historyPagerRow" class="config-pager hidden">
+            <span id="historyPagerInfo" class="muted">Showing 0–0 of 0</span>
+            <div class="toolbar-buttons" style="align-items: center">
+              <label for="historyPageSizeSelect" class="muted" style="font-size: 0.8rem">Rows:</label>
+              <select id="historyPageSizeSelect" style="width: auto; padding: 4px 8px">
+                <option value="15">15</option>
+                <option value="25" selected>25</option>
+                <option value="50">50</option>
+                <option value="100">100</option>
+              </select>
+              <button type="button" id="btnHistoryPrevPage" class="btn btn-secondary btn-sm">← Prev</button>
+              <button type="button" id="btnHistoryNextPage" class="btn btn-secondary btn-sm">Next →</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SCHEDULE & TIMER TAB -->
+      <section id="tab-schedule" class="tab-panel">
+        <div class="settings-grid">
+          <div class="card">
+            <div class="timer-header">
+              <div>
+                <h2>Timer &amp; Schedule Control</h2>
+                <p class="muted">
+                  Turn automated runs ON or OFF and configure specific times of day.
+                </p>
+              </div>
+              <label class="switch" title="Turn automated timer ON or OFF">
+                <input id="timerEnabledToggle" type="checkbox" checked />
+                <span class="slider"></span>
+                <span id="timerToggleText" class="switch-label">Timer ON</span>
+              </label>
+            </div>
+
+            <div id="scheduleReadOnlyNotice" class="readonly-banner hidden">
+              <span>Read-only view — click <strong>Log In</strong> in the top bar to change and save the timer or schedule.</span>
+            </div>
+
+            <div id="scheduleControlsBody" class="form-stack">
+              <!-- SPECIFIC TIMES OF DAY CONTROLS -->
+              <div id="dailySection" class="sub-panel">
+                <div class="card-header">
+                  <div>
+                    <label>Run At Specific Times (<span id="dailyTzLabel">America/New_York</span>)</label>
+                    <p class="helper-text" style="margin-top: 2px">
+                      Set the time, action, and whether to delete old tabs for each scheduled run.
+                    </p>
+                  </div>
+                  <button type="button" id="btnAddTime" class="btn btn-secondary">+ Add Time</button>
+                </div>
+                <div id="dailyTimesList" class="times-list"></div>
+              </div>
+
+              <!-- DAYS OF WEEK -->
+              <div class="field">
+                <div class="days-header">
+                  <label>Days of Week</label>
+                  <div class="quick-links">
+                    <button type="button" id="btnAllDays" class="link-btn">Every day</button>
+                    <button type="button" id="btnWeekdays" class="link-btn">Weekdays only</button>
+                  </div>
+                </div>
+                <div id="daysOfWeekRow" class="days-row">
+                  <button type="button" class="day-pill active" data-day="0">Sun</button>
+                  <button type="button" class="day-pill active" data-day="1">Mon</button>
+                  <button type="button" class="day-pill active" data-day="2">Tue</button>
+                  <button type="button" class="day-pill active" data-day="3">Wed</button>
+                  <button type="button" class="day-pill active" data-day="4">Thu</button>
+                  <button type="button" class="day-pill active" data-day="5">Fri</button>
+                  <button type="button" class="day-pill active" data-day="6">Sat</button>
+                </div>
+              </div>
+
+              <!-- TIMEZONE -->
+              <div class="field">
+                <label for="scheduleTimeZoneSelect">Timezone</label>
+                <select id="scheduleTimeZoneSelect">
+                  <option value="America/New_York">America/New_York (Eastern Time)</option>
+                  <option value="America/Chicago">America/Chicago (Central Time)</option>
+                  <option value="America/Denver">America/Denver (Mountain Time)</option>
+                  <option value="America/Los_Angeles">America/Los_Angeles (Pacific Time)</option>
+                  <option value="UTC">UTC</option>
+                </select>
+              </div>
+
+              <div class="toolbar-buttons" style="margin-top: 6px">
+                <button type="button" id="btnSaveSchedule" class="btn btn-primary">
+                  Save Timer &amp; Update Schedule
+                </button>
+                <button type="button" id="btnPushSchedule" class="btn btn-secondary">
+                  Push Schedule to Cloud
+                </button>
+              </div>
+              <span class="helper-text">
+                Automatically keeps the latest 2 CSV snapshots after each run while preserving History.
+              </span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h2>Scheduler Status</h2>
+            <p class="muted">
+              Live overview from your saved schedule in <code>config/settings.json</code> and
+              persisted run history (local + GitHub Actions).
+            </p>
+            <h3 style="margin-bottom: 0.4rem;">Next Run</h3>
+            <ul class="status-list">
+              <li><span>Timer Status</span><span id="timerStatePill" class="pill pill-muted">Loading...</span></li>
+              <li><span>Active Rule</span><span id="timerSummaryValue" class="status-val">—</span></li>
+              <li><span>Next Scheduled Run</span><span id="timerNextRunValue" class="status-val">—</span></li>
+              <li><span>Scheduled Action</span><span id="timerNextActionValue" class="status-val">—</span></li>
+              <li><span>Delete Old Tabs</span><span id="timerDeleteOldTabsValue" class="pill pill-muted">—</span></li>
+            </ul>
+
+            <hr class="divider" />
+            <div style="display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; margin-bottom: 0.4rem;">
+              <h3 style="margin: 0;">Recent Runs (Last 5)</h3>
+              <button type="button" id="btnRefreshRecentRuns" class="btn btn-secondary btn-sm">Refresh</button>
+            </div>
+            <div id="recentRunsList" style="display: grid; gap: 0.4rem;">
+              <span class="muted">No runs recorded yet.</span>
+            </div>
+            <div style="margin-top: 0.65rem;">
+              <a
+                id="recentRunsSheetLink"
+                class="btn btn-secondary btn-sm hidden"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+              >Open Data Workbook (Google Sheet) ↗</a>
+            </div>
+
+            <div id="scheduleAppsScriptSection" class="hidden">
+              <hr class="divider" />
+              <h3 style="margin-bottom: 0.4rem;">Google Apps Script</h3>
+              <p class="muted" style="margin-bottom: 0.5rem;">
+                Checks <code>config/settings.json</code> every 5 minutes and triggers GitHub Actions reliably.
+              </p>
+              <div class="toolbar-buttons">
+                <a
+                  class="btn btn-secondary btn-sm"
+                  href="https://script.google.com/home/projects/1vw4I4nHWwg9I8vbdNhW9amdSQwOg13OFWrrz8aCEZBDuwaygEAYB1Nmi/edit"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >Open VesselTrackerAutoRun ↗</a>
+                <a
+                  class="btn btn-secondary btn-sm"
+                  href="https://script.google.com/home/projects/1vw4I4nHWwg9I8vbdNhW9amdSQwOg13OFWrrz8aCEZBDuwaygEAYB1Nmi/executions"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >Executions Log ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONFIG FILES TAB -->
+      <section id="tab-configs" class="tab-panel">
+        <div class="card toolbar-card" style="padding: 12px 16px;">
+          <div class="muted" style="font-size: 0.875rem; line-height: 1.6;">
+            <div><strong>Pipeline Defaults (<code>config/settings.json</code>):</strong></div>
+            <div><code>aisDataDateOffsetDays</code> = <code id="cfgNoteAisOffset">-14</code> — UTC day offset used for <code>aisData</code> date filtering instead of <code>date-filters.json</code> <code>selectedValue</code></div>
+            <div><code>defaultUpdatedSince</code> = <code id="cfgNoteUpdatedSince">2018-12-18T12:00:00+0200</code> — default <code>updatedSince</code> query parameter for <code>userlist</code> requests</div>
+          </div>
+          <div class="config-card-apply-order">Applied First</div>
+          <div id="cfgNoteLastRunMode" class="config-card-last-applied">Last run mode: —</div>
+        </div>
+
+        <div id="configFileCards" class="config-cards-grid" role="tablist" aria-label="Configuration JSON files"></div>
+
+        <div class="card toolbar-card">
+          <div class="toolbar-row">
+            <div class="config-meta-header">
+              <h2 id="configViewerTitle" style="margin: 0">Select a config file</h2>
+              <span id="configViewerSubtitle" class="muted">Click any file above to inspect it.</span>
+            </div>
+            <div class="field-inline grow">
+              <label for="configSearchInput">Search</label>
+              <input id="configSearchInput" type="search" placeholder="Filter keys, ports, country codes, values..." />
+            </div>
+            <div class="segmented" role="group" aria-label="Config view mode">
+              <button type="button" id="btnConfigViewFriendly" class="seg-btn active">Friendly View</button>
+              <button type="button" id="btnConfigViewRaw" class="seg-btn">Raw JSON</button>
+            </div>
+          </div>
+          <div id="configPagerRow" class="config-pager hidden">
+            <span id="configPagerInfo" class="muted">Showing 0–0 of 0</span>
+            <div class="toolbar-buttons">
+              <button type="button" id="btnConfigPrevPage" class="btn btn-secondary btn-sm">← Prev</button>
+              <button type="button" id="btnConfigNextPage" class="btn btn-secondary btn-sm">Next →</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card config-viewer-card">
+          <div id="configViewerSheetBanner" class="config-viewer-sheet-banner hidden">
+            <span id="configViewerSheetLabel">Live data from Google Sheet</span>
+            <a
+              id="configViewerSheetLink"
+              class="config-sheet-link"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+            >Open Google Sheet ↗</a>
+          </div>
+          <div id="configViewerContent" class="config-viewer-body">
+            <div class="empty-state">
+              <h3>Loading configuration files...</h3>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONFIG INFO MODAL -->
+      <div id="configInfoModalBackdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="configInfoModalTitle">
+        <div class="modal-card config-info-modal">
+          <div class="modal-header">
+            <div>
+              <h2 id="configInfoModalTitle" style="margin: 0">Configuration Info</h2>
+              <div id="configInfoModalFile" class="config-card-file" style="margin-top: 2px"></div>
+            </div>
+            <button type="button" id="btnCloseConfigInfoModal" class="btn btn-ghost modal-close-btn" aria-label="Close">✕</button>
+          </div>
+          <div id="configInfoModalBody" class="config-info-body"></div>
+        </div>
+      </div>
+
+      <!-- SETTINGS TAB -->
+      <section id="tab-settings" class="tab-panel">
+        <div class="settings-grid">
+          <div class="card">
+            <h2>Google Sheets Integration (Optional)</h2>
+            <p class="muted">
+              Connect a Google Sheet later to automatically append each scheduled CSV snapshot and load live sheet data
+              right in this dashboard.
+            </p>
+            <form id="settingsForm" class="form-stack">
+              <div class="field">
+                <label for="googleSheetUrl">Inputs Workbook URL (IMOs &amp; Port Lookup)</label>
+                <input
+                  id="googleSheetUrl"
+                  type="url"
+                  placeholder="https://docs.google.com/spreadsheets/d/YOUR_INPUTS_SHEET_ID/edit"
+                />
+                <span class="helper-text">Sheet ID is extracted automatically from the URL.</span>
+              </div>
+              <div class="field-row">
+                <div class="field">
+                  <label for="googleSheetId">Inputs Workbook ID</label>
+                  <input id="googleSheetId" type="text" placeholder="Auto-filled from URL" />
+                </div>
+                <div class="field">
+                  <label for="googleSheetImosTab">IMOs Source Tab Name (Read on every fetch)</label>
+                  <input id="googleSheetImosTab" type="text" value="IMOs" placeholder="IMOs" />
+                </div>
+              </div>
+              <div class="field">
+                <label for="googleDataSheetUrl">Data Workbook URL (Outputs — new tab per fetch)</label>
+                <input
+                  id="googleDataSheetUrl"
+                  type="url"
+                  placeholder="https://docs.google.com/spreadsheets/d/YOUR_DATA_SHEET_ID/edit"
+                />
+                <span class="helper-text">Each &quot;Get AIS Data&quot; and &quot;Get Entire Fleet Data&quot; fetch adds a new timestamped tab here using the same service account.</span>
+              </div>
+              <div class="field-row">
+                <div class="field">
+                  <label for="googleDataSheetId">Data Workbook ID</label>
+                  <input id="googleDataSheetId" type="text" placeholder="Auto-filled from URL" />
+                </div>
+                <div class="field">
+                  <label for="googleSheetTab">AIS Export Tab Prefix</label>
+                  <input id="googleSheetTab" type="text" value="AIS Export" placeholder="AIS Export" />
+                </div>
+              </div>
+              <div class="field">
+                <label for="googleSheetsCsvExportUrl">Published Sheet CSV URL (Optional — for static GitHub Pages)</label>
+                <input
+                  id="googleSheetsCsvExportUrl"
+                  type="url"
+                  placeholder="File -> Share -> Publish to web -> CSV link"
+                />
+              </div>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary" id="btnSaveSettings">Save Sheet Settings</button>
+              </div>
+            </form>
+          </div>
+
+          <div class="card">
+            <h2>Environment &amp; Secrets Status</h2>
+            <p class="muted">Secret values are never exposed to the browser; only their configured state is shown.</p>
+            <ul id="envStatusList" class="status-list">
+              <li><span>VESSELTRACKER_API_KEY</span><span class="pill pill-muted">Checking...</span></li>
+              <li><span>GOOGLE_SHEETS_WEBHOOK_URL</span><span class="pill pill-muted">Checking...</span></li>
+              <li><span>GOOGLE_SERVICE_ACCOUNT_JSON</span><span class="pill pill-muted">Checking...</span></li>
+            </ul>
+
+            <hr class="divider" />
+            <h3>Private Google Sheet Setup (Service Account — Recommended)</h3>
+            <ol class="setup-steps">
+              <li>Keep your Google Sheet set to <strong>Restricted</strong> (only your chosen users can access it).</li>
+              <li>
+                In Google Cloud Console, enable the <strong>Google Sheets API</strong>, create a
+                <strong>Service Account</strong>, and download its JSON key.
+              </li>
+              <li>
+                In your Google Sheet, click <strong>Share</strong> and add the service account email
+                (<code>...@...iam.gserviceaccount.com</code>) as <strong>Editor</strong> (reads <code>IMOs</code> and
+                appends to <code>AIS Export</code>).
+              </li>
+              <li>
+                Save the JSON key locally as <code>config/google-service-account.json</code> (gitignored) and set
+                <code>GOOGLE_SERVICE_ACCOUNT_KEY_FILE=config/google-service-account.json</code> in <code>.env</code>,
+                and add the full JSON contents as <code>GOOGLE_SERVICE_ACCOUNT_JSON</code> in GitHub
+                <strong>Settings → Secrets and variables → Actions</strong>.
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+      <!-- FLEET MANAGEMENT TAB -->
+      <section id="tab-fleet" class="tab-panel">
+        <div id="fleetReadOnlyNotice" class="readonly-banner hidden">
+          <span>Read-only view — click <strong>Log In</strong> in the top bar to add or remove vessels from your tracked fleet.</span>
+        </div>
+
+        <div class="settings-grid">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h2>Manage Tracked Fleet</h2>
+                <p class="muted">
+                  Add or remove vessels on your VesselTracker userlist by IMO number.
+                </p>
+              </div>
+              <span id="fleetImoCount" class="pill pill-muted">0 IMOs</span>
+            </div>
+
+            <div class="form-stack">
+              <div class="field">
+                <div class="fleet-imo-label-row">
+                  <label for="fleetImoInput">IMO Numbers <span class="muted" style="font-weight: 400">(one per line, or comma/space separated)</span></label>
+                  <button type="button" id="btnFleetClearImos" class="link-btn">Clear</button>
+                </div>
+                <textarea
+                  id="fleetImoInput"
+                  class="fleet-imo-textarea"
+                  rows="8"
+                  placeholder="9321483&#10;9454436&#10;9618274"
+                  spellcheck="false"
+                ></textarea>
+              </div>
+
+              <div class="field">
+                <label for="fleetDuplicateImos">Duplicate IMOs <span class="muted" style="font-weight: 400">(automatically deduplicated on submit)</span></label>
+                <input
+                  id="fleetDuplicateImos"
+                  type="text"
+                  readonly
+                  placeholder="None detected"
+                />
+              </div>
+
+              <div id="fleetInvalidImosNote" class="fleet-invalid-note hidden"></div>
+
+              <div class="toolbar-buttons fleet-action-buttons">
+                <button type="button" id="btnFleetAdd" class="btn btn-primary" disabled>
+                  Add Vessels
+                </button>
+                <button type="button" id="btnFleetRemove" class="btn btn-danger" disabled>
+                  Remove Vessels
+                </button>
+              </div>
+
+              <details class="fleet-api-hint">
+                <summary class="fleet-api-hint-summary">
+                  <strong>Endpoints used</strong>
+                  <span class="dev-panel-chevron" aria-hidden="true">⌄</span>
+                </summary>
+                <div class="fleet-api-hint-body">
+                  <div><code>POST https://api.vesseltracker.com/api/v1/vessels/userlist/add</code></div>
+                  <div><code>POST https://api.vesseltracker.com/api/v1/vessels/userlist/remove</code></div>
+                  <div class="muted" style="margin-top: 4px">
+                    Both endpoints accept JSON <code>{ "imo": [number, ...] }</code> with the server's <code>VESSELTRACKER_API_KEY</code>.
+                  </div>
+                </div>
+              </details>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h2>API Response &amp; Status</h2>
+                <p class="muted">Result from the most recent Add or Remove Vessels request.</p>
+              </div>
+              <span id="fleetResultDuration" class="pill pill-muted hidden">0.00s</span>
+            </div>
+
+            <div id="fleetActionLoading" class="fleet-loading-box hidden" role="status" aria-live="polite">
+              <span class="spinner spinner-lg" aria-hidden="true"></span>
+              <div>
+                <div id="fleetActionLoadingLabel" class="table-loading-title">Updating fleet...</div>
+                <div id="fleetActionElapsed" class="table-loading-sub">Elapsed: 0:00</div>
+              </div>
+            </div>
+
+            <div id="fleetActionEmpty" class="empty-state">
+              <h3>Waiting for add or remove result...</h3>
+              <p>Enter one or more IMO numbers and click <strong>Add Vessels</strong> or <strong>Remove Vessels</strong>.</p>
+            </div>
+
+            <div id="fleetActionResult" class="hidden">
+              <div class="fleet-result-meta">
+                <span id="fleetResultBadge" class="pill pill-ok">Added</span>
+                <span id="fleetResultSummary" class="muted"></span>
+              </div>
+              <pre id="fleetResultJson" class="dev-info-pre dev-json-pre"></pre>
+            </div>
+
+            <div id="fleetActionError" class="fleet-error-box hidden" role="alert">
+              <strong id="fleetErrorTitle">Request Failed</strong>
+              <p id="fleetErrorMessage" style="margin: 6px 0 0"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- DEVELOPER INFO TAB -->
+      <section id="tab-devinfo" class="tab-panel">
+        <div class="dev-info-controls">
+          <button type="button" id="btnDevExpandAll" class="btn btn-secondary">⇅ Expand All</button>
+          <button type="button" id="btnDevCollapseAll" class="btn btn-secondary">⇵ Collapse All</button>
+        </div>
+
+        <div class="dev-accordion">
+          <!-- UN/LOCODE -->
+          <details class="dev-panel" open>
+            <summary class="dev-panel-summary">
+              <span class="dev-panel-title">UN/LOCODE</span>
+              <span class="dev-panel-desc">Lookup port codes by country</span>
+              <span class="dev-panel-chevron" aria-hidden="true">⌄</span>
+            </summary>
+            <div class="dev-panel-body">
+              <div class="dev-unlocode-row">
+                <select id="devCountrySelect" class="dev-country-select" aria-label="Select a country">
+                  <option value="">Select a country...</option>
+                </select>
+                <a
+                  id="devUnlocodeLink"
+                  class="dev-ext-link hidden"
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Open UN/LOCODE Site ↗
+                </a>
+              </div>
+            </div>
+          </details>
+
+          <!-- Ordered Steps -->
+          <details class="dev-panel">
+            <summary class="dev-panel-summary">
+              <span class="dev-panel-title">Ordered Steps</span>
+              <span class="dev-panel-desc">Port lookup, exclusions, date exclusions &amp; filtering workflow</span>
+              <span class="dev-panel-chevron" aria-hidden="true">⌄</span>
+            </summary>
+            <div class="dev-panel-body">
+              <pre class="dev-info-pre">Ordered Steps:
+
+* Set 'Port Lookup'
+  Add country code for non-standard ports that usually have no country listed. (lookup column: aisVoyage.dest)
+  This country will then be applied immediately during data 'gets'.
+  - Applied to: voyageDetails.portCountry and voyageDetails.destination
+  - Port Lookup: aisVoyage.dest *** voyageDetails.destination *** voyageDetails.portCountry
+    (BadPort, GoodPort, GoodCountryCode)
+
+  1. dest = aisVoyage.dest (AKA BadPort) from original data
+  2. If dest contains a '&gt;' then dest = the text after the '&gt;'
+     Otherwise dest = original .dest
+  3. If dest exists in portlookupdata.badPort then replace original data with
+     voyageDetails.destination with (AKA GoodPort)
+     voyageDetails.portCountry with (AKA GoodCountry)
+
+  Notes: 'Port Lookup' data should not contain '&gt;'
+  Warning: If a matching 'badPort' is found in aisVoyage?.dest then
+  voyageDetails?.destination and voyageDetails?.portCountry will be overwritten.
+
+<b>-&gt; Port Exclusions and Date Exclusions are run automatically when fetching data from either
+   '<u>Vessel Positions</u>' or '<u>AIS Data</u>'
+
+   Firebase Quota (Requires Permission):
+   https://console.firebase.google.com/u/0/project/vesseltracker-29fef/usage</b>
+
+<b>-&gt; When "voyageDetails.destination" == "Los Angeles - Long Beach_mini" this is replaced with "Los Angeles"
+   For both 'Vessel Positions' and 'AIS Data'</b>
+
+* Set 'Excluded Ports'
+  (voyageDetails.portCountryCode) = Country Code (Country Code looked up)
+  (voyageDetails.destination) = Port
+
+* Set 'Date Exclusions'
+  Select countries and check relevant "Vessels" or "AIS Data" boxes.
+  For Vessel Positions, select 'Days Offset' (aisVoyage.eta)
+  * -14 is automatically-set for AIS Data
+  * Days offset is used for Vessel Positions
+
+* 'Dashboard' - Get Data, Press "Vessels" or "AIS Data" button
+  Bad Data - Initial filtering done:
+  - IMOs (aisStatic.imo)
+    Remove null, undefined or 'N/A'.
+  - ETAs (aisVoyage.eta)
+    Remove null, undefined or 'N/A'.
+  - Countries (voyageDetails.portCountry)
+    Remove null, undefined or 'N/A' OR any countries not listed and
+    checked on 'Date Exclusions' for this 'get'.
+    ... All countries not checked on 'Date Exclusions' for this 'get'
+    are deemed invalid and removed on Initial filtering.
+    --&gt; Day offset filters are NOT applied on Initial filtering.
+
+* 'Dashboard' - Check 'Port Excl.'
+  All ports listed in 'Excluded Ports' are removed from remaining data.
+
+* 'Dashboard' - Check 'Date Filters' (aisVoyage.eta)
+  All data that doesn't fit the date constraints on 'Date Exclusions' tab
+  for this 'get' type are removed from remaining data.
+  Note: Countries not listed and checked for this 'get' type were already
+  removed during Initial filtering.</pre>
+            </div>
+          </details>
+
+          <!-- Ports -->
+          <details class="dev-panel">
+            <summary class="dev-panel-summary">
+              <span class="dev-panel-title">Ports</span>
+              <span class="dev-panel-desc">External port vessel schedule links</span>
+              <span class="dev-panel-chevron" aria-hidden="true">⌄</span>
+            </summary>
+            <div class="dev-panel-body">
+              <ul class="dev-ports-list">
+                <li><a class="dev-ext-link" href="https://www.portsamerica.com/our-locations/schedules/baltimore-md" target="_blank" rel="noopener noreferrer">Baltimore</a></li>
+                <li><a class="dev-ext-link" href="https://www.massport.com/conley-terminal/vessel-schedule" target="_blank" rel="noopener noreferrer">Boston</a></li>
+                <li><a class="dev-ext-link" href="https://porthouston.com/toolbox/container-terminals/schedules-arrivals/" target="_blank" rel="noopener noreferrer">Houston</a></li>
+                <li><a class="dev-ext-link" href="https://www.jaxport.com/cargo/resources//vessel-schedule" target="_blank" rel="noopener noreferrer">Jacksonville</a></li>
+                <li><a class="dev-ext-link" href="https://www.contecon.mx/trafico-de-naves" target="_blank" rel="noopener noreferrer">Manzanillo, MX</a></li>
+                <li><a class="dev-ext-link" href="https://wwwx.miamidade.gov/Apps/Seaport/dailydock/Default.aspx" target="_blank" rel="noopener noreferrer">Miami</a></li>
+                <li><a class="dev-ext-link" href="https://www.alports.com/harbormaster/" target="_blank" rel="noopener noreferrer">Mobile</a></li>
+                <li><a class="dev-ext-link" href="https://www.vit.org/WebReports/vesselschedule.aspx?terminal=NIT" target="_blank" rel="noopener noreferrer">Norfolk</a></li>
+                <li><a class="dev-ext-link" href="https://portpascagoula.com/" target="_blank" rel="noopener noreferrer">Pascagoula</a></li>
+                <li><a class="dev-ext-link" href="https://pevvesseltraffic.broward.org/webx/" target="_blank" rel="noopener noreferrer">Port Everglades</a></li>
+                <li><a class="dev-ext-link" href="https://gaports.com/vessel-schedule/" target="_blank" rel="noopener noreferrer">Savannah</a></li>
+                <li><a class="dev-ext-link" href="https://www.nwseaportalliance.com/cargo-operations/vessel-schedules-and-calendar" target="_blank" rel="noopener noreferrer">Seattle and Tacoma</a></li>
+                <li><a class="dev-ext-link" href="https://www.puertodeveracruz.com.mx/wordpress/tramites-y-servicios/programacion-de-buques/" target="_blank" rel="noopener noreferrer">Veracruz, MX</a></li>
+                <li><a class="dev-ext-link" href="https://berthapplication.ncports.com/sailing-schedule" target="_blank" rel="noopener noreferrer">Wilmington NC</a></li>
+              </ul>
+            </div>
+          </details>
+
+          <!-- API -->
+          <details class="dev-panel">
+            <summary class="dev-panel-summary">
+              <span class="dev-panel-title">API</span>
+              <span class="dev-panel-desc">VesselTracker API documentation &amp; reference</span>
+              <span class="dev-panel-chevron" aria-hidden="true">⌄</span>
+            </summary>
+            <div class="dev-panel-body">
+              <div class="dev-api-section">
+                <a
+                  class="dev-ext-link"
+                  href="https://api.vesseltracker.com/api/v1/api-docs/index.html#/Uservessels/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  VesselTracker API Documentation ↗
+                </a>
+                <img src="./VesselTrackerApi.png" alt="VesselTracker API" class="dev-api-image" />
+              </div>
+            </div>
+          </details>
+
+          <!-- JSON (Abbreviated) -->
+          <details class="dev-panel">
+            <summary class="dev-panel-summary">
+              <span class="dev-panel-title">JSON (Abbreviated)</span>
+              <span class="dev-panel-desc">Sample VesselTracker API payload &amp; field mapping</span>
+              <span class="dev-panel-chevron" aria-hidden="true">⌄</span>
+            </summary>
+            <div class="dev-panel-body">
+              <pre class="dev-info-pre dev-json-pre">{
+  "vessels": [
+    {
+      "aisStatic": {
+        "imo": 123456789,
+        "name": "Vessel Name",
+        "flag": "US"
+      },
+      "aisVoyage": {
+        "eta": "2024-01-15T10:30:00Z",          &lt;--- [Date Exclusions]
+        "dest": "BR SSZ &gt; SG SIN"               &lt;--- *** Used for port lookup
+      },
+      "voyageDetails": {
+        "LOOKUP_PORT_DESTINATION": "Port Name", &lt;--- Added for port lookup
+        "LOOKUP_PORT_COUNTRY": "South Korea",   &lt;--- Added for port lookup
+        "destination": "Port Name",             &lt;--- *** Original port name [Port Exclusions #1]
+        "portCountry": "South Korea",           &lt;--- *** Country Full Name  [Port Exclusions #2]
+        "calculatedEta": "2024-01-15T10:30:00Z"
+      },
+      "vesselDetails": {
+        "deadWeight": 50000,
+        "shipType": "Container Ship"
+      }
+    }
+  ]
+}</pre>
+            </div>
+          </details>
+
+          <!-- Auto-Running Scheduler -->
+          <details class="dev-panel">
+            <summary class="dev-panel-summary">
+              <span class="dev-panel-title">Auto-Running Scheduler</span>
+              <span class="dev-panel-desc">Google Apps Script 5-minute trigger procedure</span>
+              <span class="dev-panel-chevron" aria-hidden="true">⌄</span>
+            </summary>
+            <div class="dev-panel-body">
+              <div style="display: grid; gap: 1rem;">
+                <div>
+                  <h4 style="margin: 0 0 0.35rem;">Overview &amp; Script Location</h4>
+                  <ul class="dev-bullet-list" style="margin: 0; padding-left: 1.25rem; line-height: 1.65;">
+                    <li><strong>Why:</strong> GitHub Actions' built-in cron can be delayed or skipped, so Google Apps Script acts as the reliable alarm clock (respects <code>America/New_York</code> and DST automatically).</li>
+                    <li><strong>Live script:</strong> Standalone project <strong>VesselTrackerAutoRun</strong> at <a class="dev-ext-link" href="https://script.google.com/home/projects/1vw4I4nHWwg9I8vbdNhW9amdSQwOg13OFWrrz8aCEZBDuwaygEAYB1Nmi/edit" target="_blank" rel="noopener noreferrer">script.google.com ↗</a> (or open <code>script.google.com</code> → <strong>My Projects</strong>).</li>
+                    <li><strong>Local backup / docs:</strong> <code>google-apps-script/scheduler.gs</code> and <code>google-apps-script/SCHEDULER_SETUP.md</code> in this repo.</li>
+                    <li><strong>Triggers (clock icon):</strong> Single 5-minute time-driven trigger running <code>checkAndTriggerScheduledFetch</code> (~12 GitHub reads/hr, ~5–10 min/day vs. 90 min/day free Apps Script quota).</li>
+                    <li><strong>Day-to-day changes:</strong> Change times, days, ON/OFF, <code>fetchMode</code> (<strong>Get AIS Data</strong> / <strong>Get Entire Fleet Data</strong>), or <code>deleteOldTabs</code> in <strong>Schedule &amp; Timer</strong> and save/push to GitHub—no need to edit Apps Script.</li>
+                  </ul>
+                </div>
+
+                <div>
+                  <h4 style="margin: 0 0 0.35rem;">GitHub Personal Access Token (PAT) Setup</h4>
+                  <ul class="dev-bullet-list" style="margin: 0; padding-left: 1.25rem; line-height: 1.65;">
+                    <li>Open <a class="dev-ext-link" href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">GitHub Fine-grained Tokens ↗</a> (<em>Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token</em>).</li>
+                    <li><strong>Repository access:</strong> <em>Only select repositories</em> → <code>JoeBee/VesselTrackerAuto</code>.</li>
+                    <li><strong>Repository permissions:</strong> <strong>Actions</strong> = <code>Read and write</code>, <strong>Contents</strong> = <code>Read-only</code>, <strong>Metadata</strong> = <code>Read-only</code>.</li>
+                    <li><strong>Where to store it:</strong> In Apps Script → <strong>Project Settings</strong> (gear icon) → <strong>Script Properties</strong> → add property <code>GITHUB_TOKEN</code> (with underscore) and paste the token.</li>
+                    <li><strong>Helper functions in <code>Code.gs</code>:</strong> <code>checkAndTriggerScheduledFetch</code> (5-min check), <code>setupFiveMinuteTrigger</code> (installs trigger), <code>testDispatchNow</code> (manual test run), <code>removeSchedulerTriggers</code> (cleanup).</li>
+                  </ul>
+                </div>
+
+                <div>
+                  <h4 style="margin: 0 0 0.35rem;">Debugging Issues</h4>
+                  <ul class="dev-bullet-list" style="margin: 0; padding-left: 1.25rem; line-height: 1.65;">
+                    <li><strong>Didn't trigger at all:</strong> Open Apps Script → <strong>Executions</strong> (list icon) to inspect 5-minute logs (<code>Timer is OFF</code>, <code>No scheduled slot due</code>, <code>Already triggered slot</code>, <code>Dispatched...</code>, or HTTP errors).</li>
+                    <li><strong>HTTP 401 / 403 error:</strong> Token expired, missing underscore in <code>GITHUB_TOKEN</code>, or missing <strong>Actions: Read and write</strong> / <strong>Contents: Read-only</strong> permissions.</li>
+                    <li><strong>Check the trigger exists:</strong> Open Apps Script → <strong>Triggers</strong> (clock icon) and confirm <code>checkAndTriggerScheduledFetch</code> is set to run <strong>Every 5 minutes</strong>.</li>
+                    <li><strong>Duplicate-run guard:</strong> Script Property <code>LAST_TRIGGERED_SLOT</code> (e.g. <code>2026-12-30@00:00</code>) prevents firing twice for the same slot; clear it if you need to re-test that exact minute.</li>
+                    <li><strong>Workflow ran but data/sheet failed:</strong> Check the dashboard <strong>History</strong> tab and click its GitHub Actions run link for full step logs.</li>
+                    <li><strong>Force a quick test:</strong> In Apps Script Editor, select <code>testDispatchNow</code> and click <strong>Run</strong> to confirm GitHub receives the dispatch immediately.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </details>
+        </div>
+      </section>
+    </div>
+
+    <!-- SIMPLE PASSWORD LOGIN MODAL -->
+    <div id="adminModalBackdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="adminModalTitle">
+      <div class="modal-card" style="max-width: 440px">
+        <div class="card-header">
+          <div>
+            <h2 id="adminModalTitle">Log In</h2>
+            <p class="muted">
+              Enter the shared password to manage the timer, edit IMOs, and run API fetches.
+            </p>
+          </div>
+          <button type="button" id="btnCloseAdminModal" class="btn btn-ghost modal-close-btn" aria-label="Close">✕</button>
+        </div>
+
+        <form id="adminUnlockForm" class="form-stack">
+          <div class="field">
+            <label for="adminPasswordInput">Password</label>
+            <input
+              id="adminPasswordInput"
+              type="password"
+              autocomplete="current-password"
+              placeholder="Enter password..."
+            />
+            <span id="adminDetectedStatus" class="helper-text"></span>
+          </div>
+
+          <label class="remember-row">
+            <input id="adminRememberCheckbox" type="checkbox" checked />
+            <span>Stay logged in on this device</span>
+          </label>
+
+          <div class="toolbar-buttons">
+            <button type="submit" id="btnUnlockSubmit" class="btn btn-primary">Log In</button>
+            <button type="button" id="btnClearAdminCreds" class="btn btn-ghost hidden">Log Out</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- ENTIRE FLEET RATE LIMIT MODAL (shown only if VesselTracker API returns 429) -->
+    <div id="fleetConfirmBackdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="fleetConfirmTitle">
+      <div class="modal-card" style="max-width: 480px">
+        <div class="card-header">
+          <div>
+            <h2 id="fleetConfirmTitle">Entire Fleet Rate Limit</h2>
+            <p class="muted">
+              VesselTracker API declined the request due to its hourly limit.
+            </p>
+          </div>
+          <button type="button" id="btnCloseFleetConfirm" class="btn btn-ghost modal-close-btn" aria-label="Close">✕</button>
+        </div>
+
+        <div class="form-stack">
+          <div id="fleetConfirmMessage" style="margin: 0; line-height: 1.55"></div>
+          <div class="toolbar-buttons">
+            <button type="button" id="btnCancelFleetConfirm" class="btn btn-primary">OK</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FLEET MANAGEMENT CONFIRMATION MODAL -->
+    <div id="fleetManageConfirmBackdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="fleetManageConfirmTitle">
+      <div class="modal-card" style="max-width: 480px">
+        <div class="card-header">
+          <div>
+            <h2 id="fleetManageConfirmTitle">Confirm Action</h2>
+            <p class="muted" id="fleetManageConfirmSubtitle">VesselTracker Userlist API</p>
+          </div>
+          <button type="button" id="btnCloseFleetManageConfirm" class="btn btn-ghost modal-close-btn" aria-label="Close">✕</button>
+        </div>
+
+        <div class="form-stack">
+          <p id="fleetManageConfirmMessage" style="margin: 0; line-height: 1.55"></p>
+          <pre id="fleetManageConfirmPreview" class="dev-info-pre" style="max-height: 140px; margin-top: 0"></pre>
+          <div class="toolbar-buttons">
+            <button type="button" id="btnConfirmFleetManage" class="btn btn-primary">Confirm</button>
+            <button type="button" id="btnCancelFleetManage" class="btn btn-secondary">Cancel</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FETCH PROGRESS MODAL (shown while Get AIS Data or Get Entire Fleet Data runs) -->
+    <div id="fetchProgressModalBackdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="fetchProgressModalTitle">
+      <div class="modal-card fetch-progress-modal">
+        <div class="fetch-progress-header">
+          <span class="spinner spinner-lg" aria-hidden="true"></span>
+          <div class="fetch-progress-title-group">
+            <h2 id="fetchProgressModalTitle" style="margin: 0">Fetching Data...</h2>
+            <p id="fetchProgressModalStep" class="muted" style="margin: 4px 0 0">Starting...</p>
+          </div>
+          <span id="fetchProgressModalElapsed" class="fetch-elapsed">0.0s</span>
+        </div>
+        <div id="fetchProgressModalStages" class="fetch-stages fetch-progress-stages"></div>
+      </div>
+    </div>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,44 @@
+{
+  "timeZone": "America/New_York",
+  "maxSnapshotsToKeep": 2,
+  "aisDataDateOffsetDays": -14,
+  "defaultUpdatedSince": "2018-12-18T12:00:00+0200",
+  "scheduleCron": "1 5 * * *; 6 5 * * *",
+  "scheduleLabel": "Every day at 12:01 AM, 12:06 AM EST (America/New_York)",
+  "scheduleEnabled": true,
+  "schedule": {
+    "enabled": true,
+    "mode": "daily",
+    "fetchMode": "userlist",
+    "deleteOldTabs": true,
+    "mergeIntoTab": "",
+    "intervalMinutes": 60,
+    "dailyTimes": [
+      "00:01",
+      "00:06"
+    ],
+    "dailyRules": [
+      {
+        "time": "00:01",
+        "fetchMode": "userlist",
+        "deleteOldTabs": true
+      },
+      {
+        "time": "00:06",
+        "fetchMode": "aisData",
+        "deleteOldTabs": false
+      }
+    ],
+    "daysOfWeek": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "timeZone": "America/New_York"
+  },
+  "updatedAt": "2027-01-02T05:12:32.239Z"
+}

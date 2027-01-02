@@ -1,0 +1,15 @@
+{
+  "updatedAt": "2027-01-02T05:12:32.235Z",
+  "snapshots": [
+    {
+      "file": "ais-2027-01-02_00-12-26_EST.csv",
+      "label": "ais-2027-01-02_00-12-26_EST.csv",
+      "metaFile": "ais-2027-01-02_00-12-26_EST.meta.json"
+    },
+    {
+      "file": "ais-2027-01-02_00-02-28_EST.csv",
+      "label": "ais-2027-01-02_00-02-28_EST.csv",
+      "metaFile": "ais-2027-01-02_00-02-28_EST.meta.json"
+    }
+  ]
+}
